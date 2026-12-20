@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="en" data-part="6">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 264 · Heart Failure: Pathophysiology and Diagnosis — Harrison’s 22e · Part 6</title>
+<meta name="description" content="Heart failure definitions, EF phenotypes, causes, epidemiology and the mechanisms of progression, from Harrison’s 22e Chapter 264.">
+<meta name="theme-color" content="#f3ede1">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch264-s1.js"></script>
+<style>
+#w-udef .u-grp, #w-ef .u-grp { margin: 0 0 12px; }
+#w-udef .u-grp > b, #w-ef .u-grp > b { display: block; margin-bottom: 6px; }
+.sorter .s-item { font-family: var(--serif); font-size: 1.1rem; font-weight: 650; margin: 4px 0 12px; color: var(--ink); }
+.sorter .s-count, .sorter .s-score { font-family: var(--mono); font-size: .85rem; color: var(--muted); }
+.sorter .s-btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.sorter .s-btns button:disabled { opacity: .55; }
+.sorter .btn { white-space: normal; max-width: 100%; height: auto; min-height: 44px; padding-top: 8px; padding-bottom: 8px; line-height: 1.3; text-align: left; }
+.sorter .s-next { margin-top: 12px; }
+.sorter .s-next[hidden] { display: none; }
+#w-ef .ef-scale { position: relative; display: flex; height: 30px; border: 1px solid var(--line-strong); border-radius: 6px; overflow: hidden; margin: 10px 0 24px; }
+#w-ef .ef-scale span { display: grid; place-items: center; font: 600 .75rem var(--mono); color: var(--ink-soft); min-width: 0; padding: 0 2px; white-space: nowrap; }
+@media (max-width: 360px) { #w-ef .ef-scale span { font-size: .64rem; padding: 0; } }
+#w-ef .ef-scale span:nth-child(1) { background: var(--accent-soft); }
+#w-ef .ef-scale span:nth-child(2) { background: var(--surface-3); }
+#w-ef .ef-scale span:nth-child(3) { background: var(--surface-2); }
+#w-ef .ef-mark { position: absolute; top: -4px; bottom: -4px; width: 4px; margin-left: -2px; background: var(--ink); border-radius: 2px; }
+#w-outcomes .o-bar { position: relative; height: 26px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--surface); margin: 8px 0 4px; overflow: hidden; }
+#w-outcomes .o-band { position: absolute; top: 0; bottom: 0; background: var(--accent-soft); border-left: 2px solid var(--accent); border-right: 2px solid var(--accent); }
+#w-outcomes .o-you { position: absolute; top: 0; bottom: 0; width: 4px; margin-left: -2px; background: var(--ink); }
+#w-outcomes .o-axis { display: flex; justify-content: space-between; font: .75rem var(--mono); color: var(--muted); }
+#w-par .par-bars[hidden] { display: none; }
+#w-cascade ol { list-style: none; margin: 0 0 12px; padding: 0; }
+#w-cascade li { padding: 8px 10px; margin: 0 0 6px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px; background: var(--surface); color: var(--ink); }
+#w-cascade li b { display: block; font-family: var(--mono); font-size: .8rem; color: var(--accent); }
+#w-cascade li.next { border-style: dashed; color: var(--muted); }
+</style>
+
+</head>
+<body data-ch="264" data-section="ch264-s1" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="264">
+    <p class="eyebrow">Part 6 · Chapter 264 · Page 1 of 2</p>
+    <h1>Heart Failure: Pathophysiology and Diagnosis</h1>
+    <p class="authors">Heart Failure - Pathophysiology and Diagnosis · Michael M. Givertz, Mandeep R. Mehra</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~40 min</span>
+      <span class="chip">7 figures</span>
+      <span class="chip">3 tables</span>
+      <span class="chip">8 interactive tools</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">Heart failure is where most chronic cardiovascular disease ends up, so you will meet it on every ward and in every clinic. This page gives you the definition and EF phenotypes used to label a patient, the causes to look for, and the mechanisms that explain why heart failure keeps progressing.</p>
+    <div class="hero-trace" aria-hidden="true">
+      <svg viewBox="0 0 1200 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+        <path d="M0 44 H70 l8-9 9 9 H150 l6 2 5-24 9 52 7-40 5 10 H330 l8-10 9 10 H430 l6 2 5-24 9 52 7-40 5 10 H620 l8-10 9 10 H720 l6 2 5-24 9 52 7-40 5 10 H920 l8-10 9 10 H1020 l6 2 5-24 9 52 7-40 5 10 H1200"/>
+      </svg>
+    </div>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Apply the universal definition of heart failure: symptoms and signs plus natriuretic peptide or objective congestion.</li>
+    <li>Classify a patient as HFrEF, HFmrEF, HFpEF or HFrecEF from the EF, the history and the filling-pressure evidence.</li>
+    <li>Match causes to the HFrEF, HFpEF and high-output lists of Table 264-2.</li>
+    <li>Explain how remodeling, neurohormonal activation, cardiorenal and gut interactions make heart failure progressive.</li>
+    <li>Recall the key prevalence, outcome and cost figures and the independent predictors of adverse outcomes.</li>
+    <li>Decide which targets (RAAS and SNS, SGLT-2, endothelin, resynchronization, mitral repair) have shown benefit and which have not.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>Heart failure is a clinical syndrome: symptoms and/or signs from a structural or functional cardiac abnormality, corroborated by elevated natriuretic peptide levels or objective congestion.</li>
+      <li>EF defines the phenotype: HFrEF ≤40%, HFmrEF 41–49%, HFpEF ≥50%, and HFrecEF when treated HFrEF improves to the normal range. The old terms systolic and diastolic HF are abandoned.</li>
+      <li>HF is common, deadly and costly: about one in four people will develop it, 5-year survival is ~50%, and each admission raises the risk of death.</li>
+      <li>HFrEF progresses through an index event, ventricular remodeling and neurohormonal activation. These compensations help at first and then drive decline; blocking RAAS and SNS reduces mortality, whereas endothelin blockade has not been shown to slow left ventricular HF.</li>
+      <li>HF is systemic: venous congestion affects the kidney, and gut congestion and the microbiome feed inflammation. High-output states can precipitate HF when heart disease is already present.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="clinical-definitions-epidemiology-and" data-toc="Definitions, epidemiology, phenotypes">
+    <h2>Clinical Definitions, Epidemiology, and Phenotypes</h2>
+    <h3 id="definitions">DEFINITIONS</h3>
+<aside class="callout key"><p class="callout-title">Lead with this</p><p>Heart failure (HF) is a common final pathway for most chronic cardiovascular diseases including hypertension, coronary artery disease, and valvular heart disease.</p></aside>
+<p class="w-note">Three bodies define it in slightly different words. Open each tab, then compare.</p>
+<div class="tabs"><div class="tab" data-label="AHA/ACC/HFSA"><p>The American Heart Association/American College of Cardiology/Heart Failure Society (AHA/ACC/HFSA) guideline defines HF as a complex clinical syndrome with symptoms and signs that result from any structural or functional impairment of ventricular filling or ejection of blood.</p></div><div class="tab" data-label="ESC"><p>The European Society of Cardiology’s (ESC) definition emphasizes cardinal symptoms (e.g., breathlessness, ankle swelling, and fatigue) that may be accompanied by signs (e.g., elevated jugular venous pressure, pulmonary crackles, and peripheral edema) due to a structural and/or functional abnormality of the heart that results in elevated intracardiac pressures and/or inadequate cardiac output at rest and/or during exercise.</p></div><div class="tab" data-label="Universal definition"><p>An international consensus conference proposed a universal definition of HF that is comprehensive and practical enough to encompass formal disease stages, with universal applicability, prognostic and therapeutic validity, and acceptable sensitivity and specificity (Fig. 264-1).</p></div></div>
+    <figure class="fig" id="fig-264-1">
+      <img src="../assets/img/ch264/fig264-1.png" alt="A vertical flow diagram on a light blue background. The top box reads “Symptoms and/or signs of HF caused by a structural and/or functional cardiac abnormality”; a dashed arrow labelled “and corroborated by at least one of the following” leads to a lower box offering “Elevated natriuretic peptide levels” or “Objective evidence of cardiogenic pulmonary or systemic congestion”." width="369" height="635">
+      <figcaption><b>Figure 264-1</b> Universal definition of heart failure (HF). This contemporary universal definition of HF is simple but conceptually comprehensive, with near universal applicability, prognostic and therapeutic validity, and acceptable sensitivity and specificity. (Reproduced with permission from B Bozkurt et al: Universal Definition and Classification of Heart Failure. J Card Fail 27:387, 2021.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Read top to bottom. The top box is the clinical syndrome: symptoms and/or signs of HF caused by a structural and/or functional cardiac abnormality. The dashed arrow says that it must be corroborated by at least one of two things: elevated natriuretic peptide levels, or objective evidence of cardiogenic pulmonary or systemic congestion.</p></aside>
+    </figure>
+<div class="widget" id="w-udef"><div class="w-head"><span class="w-badge">Interactive</span><h4>Does this patient meet the universal definition?</h4></div><div class="w-body"><p class="w-note">Tick what the patient has. The checklist follows Figure 264-1.</p></div></div>
+<p>Cardiomyopathy and left ventricular dysfunction are more general terms that describe disorders of myocardial structure and/or function, which may lead to HF. In pathophysiologic terms, HF has been defined as a syndrome characterized by elevated cardiac filling pressure and/or inadequate peripheral oxygen delivery, at rest or during stress, caused by cardiac dysfunction.</p>
+<div class="reveal" data-q="Why does the book prefer the term “heart failure” to the older term “congestive heart failure”?"><p>Because some patients present without signs or symptoms of volume overload, the term heart failure is preferred over the older term congestive heart failure.</p></div>
+<div class="cards"><div class="card"><span class="tag">Longstanding</span><h4>Chronic heart failure</h4><p>Chronic heart failure describes patients with longstanding (e.g., months to years) symptoms and/or signs of HF typically treated with medical and device therapy as described in <a href="ch265-s1.html">Chap. 265</a>.</p></div><div class="card"><span class="tag">Rapid onset or worsening</span><h4>Acute heart failure</h4><p>Acute heart failure, previously termed acute decompensated HF, refers to the rapid onset or worsening of symptoms of HF.</p></div><div class="card"><span class="tag">Left heart filling pressures</span><h4>Acute pulmonary edema in HF</h4><p>Similarly, acute pulmonary edema in HF describes a clinical scenario in which a patient presents with rapidly worsening signs and symptoms of pulmonary congestion, typically due to severe elevation of left heart filling pressures.</p></div></div>
+<div class="reveal" data-q="An episode of worsening HF in a patient with chronic HF has resolved. Which label does the book prefer to “stable HF”, and why?"><p>Such patients are at risk of worsening heart failure, and when the episode resolves, the use of the term remission rather than stable HF is preferred, since these patients continue to retain the risk for further decompensation and sudden death.</p></div>
+<div class="reveal" data-q="Is most acute HF a first presentation or a worsening of chronic HF? Estimate the new-onset share and name settings that cause it."><p>Most episodes of acute HF result from worsening of chronic HF, but ~20% are due to new-onset HF that can occur in the setting of acute coronary syndrome, acute valvular dysfunction, hypertensive urgency, or postcardiotomy syndrome.</p></div>
+    <h3 id="epidemiology">EPIDEMIOLOGY</h3>
+    <h4>Global Incidence and Prevalence</h4>
+<p>HF is a major cause of morbidity and mortality worldwide.</p>
+<div class="stats">
+      <div class="stat"><span class="n">6.7 million</span><span class="l">American adults treated for HF</span></div>
+      <div class="stat"><span class="n">56.2 million</span><span class="l">people living with HF globally</span></div>
+      <div class="stat"><span class="n">24%</span><span class="l">lifetime risk of HF, about one in four</span></div>
+      <div class="stat"><span class="n">8.5 million</span><span class="l">Americans projected to have HF by 2030</span></div>
+    </div>
+<div class="reveal" data-q="Before you read the numbers: what prevalence of HF would you expect at ages 40–49 and in adults over 80, and which group (Black, Hispanic, white or Chinese Americans) carries the highest risk of developing HF? Rank all four."><p>The prevalence of HF increases significantly with age, occurring in 1–2% of the population aged 40–49 years and 10% or more in adults &gt;80 years old (Fig. 264-2).</p><p>In community-based studies, black individuals have the highest risk of developing HF, followed by Hispanic, white, and Chinese Americans.</p></div>
+<div class="tabs"><div class="tab" data-label="Counts"><ul><li>An estimated 6.7 million American adults are being treated for HF, with &gt;600,000 new cases diagnosed each year.</li><li>Globally, it is estimated that 56.2 million people are living with HF with prevalence varying greatly by country.</li><li>The lifetime risk of HF has increased to 24%; approximately one in four persons will develop HF in their lifetime.</li><li>Projections based on National Health and Nutrition Examination Survey and U.S. Census Bureau data show that the prevalence of HF is expected to rise to 8.5 million Americans by 2030.</li></ul></div><div class="tab" data-label="Trends"><ul><li>According to the Nationwide Readmission Database, rates of HF hospitalizations in the United States declined from 2010 to 2014, followed by an increase from 2014 to 2017.</li><li>HF readmissions after index hospitalization followed a similar trend.</li><li>While prevalence of HF continues to rise, incidence may be decreasing due to improved recognition and treatment of cardiovascular disease and its comorbidities as well as disease prevention.</li><li>However, as rates of obesity rise globally, these favorable trends in HF incidence may reverse.</li></ul></div><div class="tab" data-label="Race and ethnicity"><ul><li>There are distinct racial and ethnic differences in HF epidemiology (Fig. 264-3).</li><li>These differences are attributed to disparities in cardiometabolic risk factors (e.g., obesity, hypertension, diabetes) as well as social determinants of health including socioeconomic status and access to health care.</li><li>Similarly, studies have shown that age-adjusted rates of HF hospitalization are highest for black men, followed by black women, white men, and white women.</li></ul></div><div class="tab" data-label="Emerging nations"><ul><li>Accurate data on HF prevalence from emerging nations are lacking.</li><li>As developing nations undergo socioeconomic development, the epidemiology of HF is becoming like that of Western Europe and North America, with coronary artery disease emerging as the most common cause of HF, although hypertension remains the highest population attributable risk for HF occurrence.</li></ul></div></div>
+    <figure class="fig" id="fig-264-2">
+      <img src="../assets/img/ch264/fig264-2.png" alt="A bar chart of HF prevalence by age category: age groups 20–39, 40–49, 60–69, 70–79, and 80+ years along the x-axis and Percent (0 to 16) on the y-axis. Five bars rise stepwise from 0.35% (20–39) through 1.73%, 4.93%, and 6.96% to 10.14% (80+), each with an error bar." width="485" height="331">
+      <figcaption><b>Figure 264-2</b> Heart failure prevalence by age categories. Prevalence of heart failure among U.S. adults ≥20 years of age by age, from the National Health and Nutrition Examination Survey (NHANES), 2017–2020. (Reproduced with permission from B Bozkurt et al: J Card Fail 29:1412, 2023.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>The x-axis is age group (the artwork labels 20–39, 40–49, 60–69, 70–79 and 80+) and the y-axis is percent of U.S. adults with HF (NHANES, 2017–2020). Each bar carries its printed value, from 0.35% to 10.14%, with an error bar. Prevalence climbs at every step of age.</p></aside>
+    </figure>
+    <figure class="fig" id="fig-264-3">
+      <img src="../assets/img/ch264/fig264-3.png" alt="A bar chart of HF incidence (per 1000 person-years, y-axis 0 to 5.0) by race/ethnicity on the x-axis: Black 4.6, Hispanic 3.5, White 2.4, and Chinese 1.0. A note reads “Median follow-up: 4.0 years (log-rank test: P=0.01)”." width="556" height="429">
+      <figcaption><b>Figure 264-3</b> Incidence of heart failure (HF). HF incidence rates by race/ethnicity in the United States. (Reproduced with permission from IL Pina et al: J Am Coll Cardiol 78:2589, 2021.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Bars show HF incidence by group, with the values printed on them: Black 4.6, Hispanic 3.5, White 2.4 and Chinese 1.0. The y-axis is incidence of HF per 1,000 person-years (0 to 5.0); the end of its printed label is cut off in the artwork. The printed note gives a median follow-up of 4.0 years (log-rank test: P=0.01).</p></aside>
+    </figure>
+    <h4>Morbidity and Mortality</h4>
+<div class="stats">
+      <div class="stat"><span class="n">~50%</span><span class="l">overall 5-year survival following the diagnosis of HF in primary care</span></div>
+      <div class="stat"><span class="n">up to 40%</span><span class="l">1-year mortality in severe HF (may be as high as this)</span></div>
+      <div class="stat"><span class="n">1 in 8</span><span class="l">deaths in the United States list HF on the death certificate</span></div>
+    </div>
+<p>The majority of these patients die of cardiovascular causes, most commonly progressive HF or sudden cardiac death.</p>
+<div class="widget" id="w-outcomes"><div class="w-head"><span class="w-badge">Predict</span><h4>How bad is the course after an HF diagnosis?</h4></div><div class="w-body"><p class="w-note">Choose a measure, set your estimate, then compare it with the printed value.</p></div></div>
+<aside class="callout note"><p class="callout-title">Table 264-1</p><p>A number of clinical and laboratory parameters are independent predictors of mortality (Table 264-1).</p></aside>
+<ul><li>In a population-based study, hospitalizations were common after an HF diagnosis, with 83% hospitalized at least once, and 67%, 54%, and 43% hospitalized at least two, three, and four times, respectively.</li><li>Following an HF admission, mortality rates range from 8–14% at 30 days to 26–37% at 1 year to up to 75% at 5 years.</li><li>Readmission with HF is also common, ranging from 20–25% at 60 days to nearly 50% at 6 months.</li><li>With each subsequent admission, the risk of death rises.</li><li>There are racial disparities in outcomes, with black patients having higher case–fatality rates compared to white patients.</li><li>Men have higher age-adjusted mortality rates for death related to HF than women; and in the United States, mortality rate from HF varies by region (highest in Midwest) and population density (highest in rural areas).</li><li>Despite these statistics, the overall prognosis for patients with HF is improving due to treatment of risk factors and increased use of guideline-directed therapies.</li></ul>
+<div class="reveal" data-q="Table 264-1 groups the independent predictors of adverse outcomes. How many groups are there, and what are they? Try to name one predictor from each before you open the table."><p>Five groups: Clinical, Structural, Hemodynamic, Biochemical and Electrophysiologic.</p><p>One from each: advanced NYHA class, reduced left ventricular ejection fraction, elevated pulmonary capillary wedge pressure, hyponatremia, and widened QRS interval or LBBB.</p></div>
+    <div class="table-block" id="table-264-1">
+      <p class="table-cap"><span class="t-label">Table 264-1</span><span class="t-title">Independent Predictors of Adverse Outcomes in Heart Failure</span></p>
+      <table class="data">
+      <tbody>
+      <tr>
+      <th scope="rowgroup" rowspan="10">Clinical</th>
+      <td>Male sex</td>
+      </tr>
+      <tr><td>Older age</td></tr>
+      <tr><td>Diabetes mellitus</td></tr>
+      <tr><td>Chronic kidney disease</td></tr>
+      <tr><td>Coronary artery disease</td></tr>
+      <tr><td>Advanced NYHA class<sup>a</sup></td></tr>
+      <tr><td>Presence of third heart sound or elevated JVP</td></tr>
+      <tr><td>Decreased exercise capacity</td></tr>
+      <tr><td>Cardiac cachexia</td></tr>
+      <tr><td>Depression</td></tr>
+      <tr>
+      <th scope="rowgroup" rowspan="4">Structural</th>
+      <td>Reduced left ventricular ejection fraction</td>
+      </tr>
+      <tr><td>Reduced right ventricular ejection fraction</td></tr>
+      <tr><td>Increased ventricular volumes and mass</td></tr>
+      <tr><td>Secondary mitral or tricuspid regurgitation</td></tr>
+      <tr>
+      <th scope="rowgroup" rowspan="5">Hemodynamic</th>
+      <td>Elevated pulmonary capillary wedge pressure</td>
+      </tr>
+      <tr><td>Reduced cardiac index</td></tr>
+      <tr><td>Reduced peak oxygen consumption</td></tr>
+      <tr><td>Pulmonary hypertension</td></tr>
+      <tr><td>Diastolic dysfunction</td></tr>
+      <tr>
+      <th scope="rowgroup" rowspan="5">Biochemical</th>
+      <td>Worsening renal function</td>
+      </tr>
+      <tr><td>Hyponatremia</td></tr>
+      <tr><td>Hyperuricemia</td></tr>
+      <tr><td>Elevated cardiac biomarkers (troponin and natriuretic peptides)</td></tr>
+      <tr><td>Elevated plasma neurohormones (norepinephrine, renin, aldosterone, and endothelin-1)</td></tr>
+      <tr>
+      <th scope="rowgroup" rowspan="5">Electrophysiologic</th>
+      <td>Tachycardia</td>
+      </tr>
+      <tr><td>Widened QRS interval or LBBB</td></tr>
+      <tr><td>Atrial fibrillation</td></tr>
+      <tr><td>Ventricular ectopic activity</td></tr>
+      <tr><td>Ventricular tachycardia and sudden death</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>See <a href="ch264-s2.html#table-264-4">Table 264-4</a>. Abbreviations: JVP, jugular venous pressure; LBBB, left bundle branch block; NYHA, New York Heart Association.</p>
+    </div>
+    <h4>Costs</h4>
+<ul><li>The overall cost of HF care is high (estimated $22.3 billion in the United States in 2018) and rising.</li><li>The global economic burden of HF in 2012 was estimated at $108 billion, with direct costs accounting for 60%.</li><li>For pediatric patients with acute HF, inpatient costs are estimated at $1 billion annually and rising.</li></ul>
+<div class="reveal" data-q="HF care in the United States cost an estimated $22.3 billion in 2018. Estimate what hospitalization alone is projected to cost by 2030, and how indirect costs compare with that."><p>Projections for 2030 are that hospitalization costs for HF in the United States will increase to $70 billion.</p><p>Indirect costs due to lost work and productivity may equal or exceed this amount.</p></div>
+    <h3 id="phenotypes-and-causes">PHENOTYPES AND CAUSES</h3>
+    <h4>HF with Reduced Versus Preserved Ejection Fraction</h4>
+<p>Epidemiologic studies have shown that approximately one-half of patients who develop HF have reduced left ventricular ejection fraction (EF; ≤40%), while the other half have near normal or preserved EF (≥50%) or are classified as having HF with mildly reduced EF (41–49%).</p>
+<aside class="callout pitfall"><p class="callout-title">Retired terms</p><p>Because most patients with HF (regardless of EF) have abnormalities in both systolic and diastolic function, the older terms of systolic heart failure and diastolic heart failure have been abandoned.</p></aside>
+<p>Classifying patients based on their EF (HF with reduced EF [HFrEF], HF with mildly reduced EF [HFmrEF], or HF with preserved EF [HFpEF]) is important due to differences in demographics, comorbidities, and response to therapies (<a href="ch265-s1.html">Chap. 265</a>).</p>
+<div class="widget" id="w-ef"><div class="w-head"><span class="w-badge">Classifier</span><h4>Name the phenotype from the EF and the history</h4></div><div class="w-body"><p class="w-note">Move the EF slider and tick the history. The cut-offs are the book’s: HFrEF ≤40%, HFmrEF 41–49%, HFpEF ≥50%.</p></div></div>
+<p>Underlying causes of HF may be associated with reduced or preserved EF and include disorders of the coronary arteries, myocardium, pericardium, heart valves, and great vessels (Table 264-2).</p>
+    <div class="table-block" id="table-264-2">
+      <p class="table-cap"><span class="t-label">Table 264-2</span><span class="t-title">Selected Causes of Heart Failure</span></p>
+      <table class="data">
+      <tbody>
+      <tr class="group"><th colspan="2" scope="colgroup">Heart Failure with Reduced Ejection Fraction</th></tr>
+      <tr>
+      <td>Coronary artery disease<div style="padding-left:1em">Myocardial infarction</div><div style="padding-left:1em">Myocardial ischemia</div></td>
+      <td>Nonischemic cardiomyopathy<div style="padding-left:1em">Infiltrative disorders</div><div style="padding-left:1em">Familial disorders</div><div style="padding-left:1em">Tachycardia induced</div></td>
+      </tr>
+      <tr>
+      <td>Valvular heart disease<div style="padding-left:1em">Aortic stenosis or regurgitation</div><div style="padding-left:1em">Mitral or tricuspid regurgitation</div></td>
+      <td>Toxic cardiomyopathy<div style="padding-left:1em">Chemotherapy, immunotherapy</div><div style="padding-left:1em">Drugs such as hydroxychloroquine</div><div style="padding-left:1em">Alcohol, cocaine</div></td>
+      </tr>
+      <tr>
+      <td>Congenital heart disease<div style="padding-left:1em">Intracardiac shunts</div><div style="padding-left:1em">Repaired defects</div><div style="padding-left:1em">Systemic right ventricular failure</div></td>
+      <td>Chronic lung/pulmonary vascular disease<div style="padding-left:1em">Cor pulmonale</div><div style="padding-left:1em">Pulmonary arterial hypertension</div></td>
+      </tr>
+      <tr>
+      <td>Infectious<div style="padding-left:1em">Chagas</div><div style="padding-left:1em">HIV</div></td>
+      <td>Autoimmune disease<div style="padding-left:1em">Giant cell myocarditis</div><div style="padding-left:1em">Lupus myocarditis</div></td>
+      </tr>
+      <tr class="group"><th colspan="2" scope="colgroup">Heart Failure with Preserved Ejection Fraction</th></tr>
+      <tr>
+      <td>Hypertension</td>
+      <td>Coronary artery disease</td>
+      </tr>
+      <tr>
+      <td>Valvular heart disease<div style="padding-left:1em">Aortic stenosis</div><div style="padding-left:1em">Mitral stenosis</div></td>
+      <td>Restrictive cardiomyopathy<div style="padding-left:1em">Amyloidosis</div><div style="padding-left:1em">Sarcoidosis</div><div style="padding-left:1em">Hemochromatosis</div><div style="padding-left:1em">Glycogen storage disease</div></td>
+      </tr>
+      <tr>
+      <td>Hypertrophic cardiomyopathy</td>
+      <td>Radiation therapy</td>
+      </tr>
+      <tr>
+      <td>Constrictive pericarditis</td>
+      <td>Aging</td>
+      </tr>
+      <tr>
+      <td>Myocarditis</td>
+      <td>Endomyocardial fibroelastosis</td>
+      </tr>
+      <tr>
+      <td>Obesity</td>
+      <td>End-stage renal disease</td>
+      </tr>
+      <tr class="group"><th colspan="2" scope="colgroup">High-Output Heart Failure</th></tr>
+      <tr>
+      <td>Thyrotoxicosis</td>
+      <td>Arteriovenous shunt</td>
+      </tr>
+      <tr>
+      <td>Obesity</td>
+      <td>Cirrhosis</td>
+      </tr>
+      <tr>
+      <td>Anemia</td>
+      <td>Vitamin B deficiency (beriberi)</td>
+      </tr>
+      <tr>
+      <td>Chronic lung disease</td>
+      <td>Myeloproliferative disorder</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviation: HIV, human immunodeficiency virus.</p>
+    </div>
+<div class="widget" id="w-causes"><div class="w-head"><span class="w-badge">Sorter</span><h4>Which list does this cause belong to?</h4></div><div class="w-body"><p class="w-note">Sort causes from Table 264-2 into HFrEF, HFpEF or high-output HF.</p></div></div>
+<aside class="callout pearl"><p class="callout-title">Clinical pearl</p><p>The diagnosis of HFpEF is often more challenging due to the need to rule out noncardiac causes of shortness of breath and/or fluid retention.</p></aside>
+    <h4>HF with Recovered EF</h4>
+<p>A subgroup of patients who are diagnosed with HFrEF and treated with guideline-directed therapy have rapid or gradual improvement in EF to the normal range and are referred to as having HF with recovered EF (HFrecEF).</p>
+<div class="reveal" data-q="Which patient is more likely to recover their EF: someone older with long-standing ischemic HF, large ventricles and myocardial fibrosis, or someone younger with short-duration nonischemic HF and small ventricles? State the predictors."><p>Predictors of HFrecEF include younger age, shorter duration of HF, nonischemic etiology, smaller ventricular volumes, and absence of myocardial fibrosis.</p></div>
+<div class="cards"><div class="card"><span class="tag">Examples</span><h4>Clinical settings</h4><p>Specific clinical examples include fulminant myocarditis, stress cardiomyopathy, peripartum cardiomyopathy, and tachycardia-induced cardiomyopathy, as well as reversible toxin exposures such as chemotherapy, immunotherapy, or alcohol.</p></div><div class="card"><span class="tag">Still symptomatic</span><h4>Despite recovered EF</h4><p>Despite recovery of EF, patients may remain symptomatic due to persistent abnormalities in diastolic function, exercise-induced pulmonary hypertension, or related comorbidities (e.g., obesity).</p></div><div class="card"><span class="tag">Outlook</span><h4>Prognosis</h4><p>In general, prognosis of patients with HFrecEF is superior to that of patients with either HFrEF or HFpEF.</p></div></div>
+<div class="reveal" data-q="A patient with recovered EF has become asymptomatic. Is it safe to withdraw disease-modifying therapy?"><p>For patients who become asymptomatic, withdrawal of disease-modifying therapy can lead to recurrence of HF symptoms and decrease in EF in up to half of such patients within 6 months.</p></div>
+    <h4>HF with Mildly Reduced EF (HFmrEF)</h4>
+<p>Patients with HF and an EF between 40 and 50% represent an intermediate group that are often treated for risk factors and comorbidities and with guideline-directed medical therapy similar to patients with HFrEF. They are felt to have primarily mild systolic dysfunction, but with features of diastolic dysfunction.</p>
+<p>They may also include either patients with reduced EF who experience partial improvement in their EF or those with initially preserved EF who suffer a decline in their systolic performance.</p>
+<aside class="callout key"><p class="callout-title">Key point</p><p>The AHA/ACC/HFSA guideline requires evidence of spontaneous or provokable increased left ventricular filling pressures in their classification of HFmrEF.</p></aside>
+    <h4>Acquired Versus Familial, Congenital, and Other Disorders</h4>
+<p>In developed countries, coronary artery disease is responsible for approximately two-thirds of the cases of HF, with hypertension as a principal contributor in up to 75% and diabetes mellitus in 10–40% (Fig. 264-4).</p>
+<div class="reveal" data-q="Look at Figure 264-4 only after predicting: in the Framingham data, which risk factor dominates the population attributable risk of HF in women, and how does prior myocardial infarction compare between men and women?"><p>Hypertension: 59% of the PAR in women versus 39% in men. Myocardial infarction: 13% in women versus 34% in men (percentages printed on Figure 264-4).</p></div>
+    <figure class="fig" id="fig-264-4">
+      <img src="../assets/img/ch264/fig264-4.png" alt="Two side-by-side pie charts of population attributable risk of HF, men on the left and women on the right, with wedges labelled Hypertension, Myocardial infarction, Angina pectoris, Diabetes, LVH and Valvular disease. In men: hypertension 39%, myocardial infarction 34%, angina pectoris 5%, diabetes 6%, LVH 4%, valvular disease 7%. In women: hypertension 59%, myocardial infarction 13%, angina pectoris 5%, diabetes 12%, LVH 5%, valvular disease 8%." width="1001" height="442">
+      <figcaption><b>Figure 264-4</b> Population attributable risk of heart failure (HF) incidence. Based on longitudinal data from the Framingham Heart Study, the risk factors contributing most significantly to the population attributable risk (PAR) of HF in men were previous myocardial infarction and hypertension (in men, both represented equal contributions to HF PAR). In contrast, hypertension was the risk factor accounting for the majority of total PAR in women. In women, previous myocardial infarction accounted for only 13% of the PAR of HF compared with 34% in men. PAR values are developed based on individual calculations for each variable using hazard ratio and prevalence statistics. Thus, they may not, in aggregate, equal 100%. LVH, left ventricular hypertrophy. (Reproduced with permission from Givertz MM and Colucci WS. Heart failure. In: Libby P, editor. Essential Atlas of Cardiovascular Disease. Philadelphia: Current Medicine; 2009.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Each pie is one sex. Find the largest wedge, hypertension (39% in men, 59% in women), then compare the myocardial infarction wedge (34% in men, 13% in women). Each wedge is calculated on its own from hazard ratio and prevalence, so the wedges need not add to 100%.</p></aside>
+    </figure>
+<p>Notably, population attributable risk for hypertension, obesity, diabetes mellitus, and coronary artery disease varies according to sex, race, and ethnicity (Fig. 264-5).</p>
+    <figure class="fig" id="fig-264-5">
+      <img src="../assets/img/ch264/fig264-5.png" alt="Two grouped bar chart panels, A for HFpEF and B for HFrEF, each plotting PAR% (y-axis 0.0 to 60.0) for four race/ethnicity groups (Overall, Caucasian, African American, Hispanic). Each group has four bars for CHD, Diabetes, Hypertension, and Obesity; the hypertension bar is the tallest in every group, and an asterisked note states that the sum of PAR% within race/ethnicity may exceed 100% because incidence rates are not adjusted for other risk factors." width="1229" height="1301">
+      <figcaption><b>Figure 264-5</b> Population attributable risk (PAR) for heart failure (HF) by race and ethnicity. PAR* by race and ethnicity for (A) HF with preserved ejection fraction (HFpEF) and (B) HF with reduced ejection fraction (HFrEF). *Sum of PAR% within race/ethnicity may be &gt;100% as incidence rates are not adjusted for other risk factors. CHD, coronary heart disease. (Reproduced with permission from CB Eaton, M Pettinger, J Rossouw, LW Martin et al: Risk factors for incident hospitalized heart failure with preserved versus reduced ejection fraction in a multiracial cohort of postmenopausal women. Circ Heart Fail 9(10): e002883, 2016.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Panel A is HFpEF and panel B is HFrEF. Within each group of four bars (CHD, diabetes, hypertension, obesity) the hypertension bar is the tallest; the printed values are the PAR%. Compare the obesity bars between the two panels (overall 25.8 in A versus 7.1 in B). A group’s bars may sum to more than 100%.</p></aside>
+    </figure>
+<div class="widget" id="w-par"><div class="w-head"><span class="w-badge">Predict</span><h4>After hypertension, which risk factor counts most?</h4></div><div class="w-body"><p class="w-note">Hypertension has the highest PAR in every group of Figure 264-5. Pick a phenotype and a group, then name the runner-up.</p></div></div>
+<p>While most cardiovascular disease underlying HF is acquired in mid and later life (Chaps. <a href="ch272-s1.html">272</a>, <a href="ch284-s1.html">284</a>, and <a href="ch288-s1.html">288</a>), a wide range of congenital and inherited disorders leading to HF may be diagnosed in children and younger adults. It is currently estimated that 13.3 million people globally and approximately 467,000 U.S. adults are living with congenital heart disease (CHD).</p>
+<aside class="beyond" data-kind="correction" data-label="Correction">
+  <p>The book prints <span class="book-as-printed">approximately 467,000 U.S. adults</span>; that estimate (466,566 in 2017) is for all ages, and 60% of those people were younger than 20 years.</p>
+  <a class="source" href="https://professional.heart.org/-/media/PHD-Files-2/Science-News/2/2022-Heart-and-Stroke-Stat-Update/2022-Stat-Update-factsheet-Congenital-Cardiovascular-Defects.pdf?sc_lang=en">Congenital Cardiovascular Defects fact sheet, 2022 Heart Disease and Stroke Statistics Update, American Heart Association, 2022</a>
+</aside>
+<div class="reveal" data-q="Adults with congenital heart disease who develop HF fall into how many pathophysiologic groups, and which are they?"><p>In general, adults with CHD who develop HF can be divided into one of three pathophysiologic groups: uncorrected defects with late presentation due to missed diagnosis, nonintervention, or lack of access to care; repaired or palliated defects with late valvular and/or ventricular failure; or failing single-ventricle physiology.</p></div>
+<p>In addition, each adult with CHD often presents with unique anatomic and physiologic challenges that affect HF and its treatment.</p>
+<p>Inherited cardiomyopathies are also increasingly recognized in adults presenting with HF. These include more common disorders, such as hypertrophic and arrhythmogenic cardiomyopathies, and lesser known heart muscle disease related to pathogenic variants in genes encoding lamin and titin, muscular dystrophies, and mitochondrial disease.</p>
+<div class="reveal" data-q="You suspect a familial cardiomyopathy in an adult with new HF. Which inheritance pattern is most likely, and what do society guidelines stress in the work-up?"><p>Most forms of familial cardiomyopathy are inherited in an autosomal dominant fashion.</p><p>Society guidelines have been published documenting the importance of taking a detailed three-generational family history and indications for (and limitations of) clinical genetic testing.</p></div>
+<div class="tabs"><div class="tab" data-label="Systemic disease and toxins"><p>A myriad of systemic diseases with cardiac and extracardiac manifestations (e.g., amyloidosis, sarcoidosis), autoimmune disorders (e.g., systemic lupus erythematosus, rheumatoid arthritis), infectious diseases (e.g., Chagas, HIV), and drug toxicities (chemotherapy, other prescribed or illicit agents) can result in HF with either reduced or preserved EF.</p></div><div class="tab" data-label="Africa and Asia"><p>In Africa and Asia, rheumatic heart disease remains a major cause of HF, especially in the young.</p></div><div class="tab" data-label="High-output states"><p>Finally, disorders associated with a high cardiac output state (e.g., anemia, thyrotoxicosis) are seldom associated with HF in the absence of underlying structural heart disease.</p></div></div>
+<div class="reveal" data-q="High-output HF is missed when nobody considers it. Which predisposing conditions should put it on your differential diagnosis? Try to name five."><p>However, diagnosis and treatment of high-output HF will be missed if not considered in the differential diagnosis of patients with predisposing conditions (e.g., severe obesity, severe anemia, cirrhosis, end-stage renal disease with arteriovenous fistula, Paget’s disease, or nutritional deficiency such as beriberi).</p></div>
+  </section>
+
+  <section class="sec" id="pathophysiology">
+    <h2>Pathophysiology</h2>
+    <h3 id="progressive-disease">PROGRESSIVE DISEASE</h3>
+<p>HFrEF is a progressive disease that typically involves an index event followed by months to years of structural and functional cardiovascular remodeling (Fig. 264-6).</p>
+    <figure class="fig" id="fig-264-6">
+      <img src="../assets/img/ch264/fig264-6.png" alt="A flow diagram on a light blue background. A box headed “Remodeling stimuli” lists Wall stress, Cytokines, Neurohormonal, and Oxidative stress; arrows lead to myocyte hypertrophy and altered interstitial matrix (converging on ventricular enlargement) and to fetal gene expression, altered calcium-handling proteins, and myocyte death (converging on systolic or diastolic dysfunction). Arrows from both outcomes feed back to a box labelled “Increased wall stress”." width="690" height="654">
+      <figcaption><b>Figure 264-6</b> Remodeling stimuli in heart failure. Chronic hemodynamic stimuli such as pressure and volume overload lead to ventricular remodeling through increases in myocardial wall stress, inflammatory cytokines, signaling peptides, neuroendocrine signals, and oxidative stress. The myocardium responds with adaptive as well as maladaptive changes. Reexpression of fetal contractile proteins and calcium handling proteins may contribute to impaired contraction and relaxation. Myocytes unable to adapt might be triggered to undergo programmed cell death (apoptosis). The net result of these changes is further impairment in pump function and increased wall stress, thus completing a vicious cycle that leads to further progression of myocardial dysfunction. (Reproduced with permission from Givertz MM and Colucci WS. Heart failure. In: Libby P, editor. Essential Atlas of Cardiovascular Disease. Philadelphia: Current Medicine; 2009.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Start at “Remodeling stimuli” (wall stress, cytokines, neurohormonal, oxidative stress). One arm runs through myocyte hypertrophy and an altered interstitial matrix to ventricular enlargement; the other through fetal gene expression, altered calcium-handling proteins and myocyte death to systolic or diastolic dysfunction. Arrows from both outcomes return to increased wall stress: the vicious cycle.</p></aside>
+    </figure>
+<p>The primary event may be sudden in onset, such as an acute myocardial infarction; more gradual, as occurs in the setting of chronic pressure or volume overload (with valvular heart disease); inherited, as seen with genetic cardiomyopathies; or congenital disease in origin.</p>
+<div class="reveal" data-q="The index event has already reduced cardiac performance. Why can the patient still be asymptomatic or only mildly symptomatic for a long time?"><p>Despite an initial reduction in cardiac performance, patients may be asymptomatic or mildly symptomatic for prolonged periods due to the activation of compensatory mechanisms (described below) that ultimately contribute to disease progression.</p></div>
+    <h4>Ventricular Remodeling</h4>
+<p>As demonstrated in both animal and human studies, different patterns of ventricular remodeling occur in response to excess cardiac workload.</p>
+<div class="compare"><div><h4>Concentric hypertrophy</h4><p>Concentric hypertrophy, in which increased mass is out of proportion to chamber volume, effectively reduces wall stress under conditions of pressure overload (e.g., hypertension, aortic stenosis).</p></div><div><h4>Eccentric hypertrophy</h4><p>By contrast, an increase in cavity size or volume (eccentric hypertrophy) occurs in volume overload conditions (e.g., aortic regurgitation, mitral regurgitation).</p></div></div>
+<div class="widget" id="w-remodel"><div class="w-head"><span class="w-badge">Sorter</span><h4>Which pattern of remodeling?</h4></div><div class="w-body"><p class="w-note">Sort each condition or description into the pattern it produces.</p></div></div>
+<p>In both forms of remodeling, an increase in ventricular mass is accompanied by changes at the cellular level with myocyte hypertrophy and interstitial fibrosis, at the protein level with alterations in calcium-handling and cytoskeletal protein abundance and/or function, and at the molecular level by reexpression of fetal genes (Table 264-3).</p>
+    <div class="table-block" id="table-264-3">
+      <p class="table-cap"><span class="t-label">Table 264-3</span><span class="t-title">Mechanisms of Ventricular Remodeling</span></p>
+      <table class="data">
+      <tbody>
+      <tr class="group"><th colspan="2" scope="colgroup">Changes in Myocyte Biology</th></tr>
+      <tr><td colspan="2">Abnormal excitation-contraction coupling and crossbridge interaction</td></tr>
+      <tr><td colspan="2">Fetal gene expression (e.g., β-myosin heavy chain)</td></tr>
+      <tr><td colspan="2">β-Adrenergic receptor desensitization</td></tr>
+      <tr><td colspan="2">Myocyte hypertrophy</td></tr>
+      <tr><td colspan="2">Impaired cytoskeletal proteins</td></tr>
+      <tr class="group"><th colspan="2" scope="colgroup">Changes in Myocardial Composition</th></tr>
+      <tr><td colspan="2">Myocyte necrosis, apoptosis, and autophagy</td></tr>
+      <tr><td colspan="2">Interstitial and perivascular fibrosis</td></tr>
+      <tr><td colspan="2">Matrix degradation</td></tr>
+      <tr class="group"><th colspan="2" scope="colgroup">Changes in Ventricular Geometry</th></tr>
+      <tr><td colspan="2">Ventricular dilation and wall thinning</td></tr>
+      <tr><td colspan="2">Increased sphericity and displacement of papillary muscles</td></tr>
+      <tr><td colspan="2">Atrioventricular valve regurgitation</td></tr>
+      </tbody>
+      </table>
+    </div>
+<ol class="steps"><li><b>Cells lost or adapting</b>In addition to cell loss from necrosis, myocytes that are unable to adapt to remodeling stimuli may be triggered to undergo apoptosis or programmed cell death.</li><li><b>Afterload mismatch</b>Further impairment in pump function and increased wall stress in the face of systemic vasoconstriction and loss of neurohormonal adaptation (discussed below) can lead to afterload mismatch.</li><li><b>The cycle closes</b>These events feed back on remodeling stimuli, setting up a cycle of deleterious processes resulting in clinical HF.</li></ol>
+<p>While our understanding of ventricular remodeling in HFrEF is well supported by animal and human studies, the mechanisms underlying HFpEF are less clear.</p>
+<div class="tabs"><div class="tab" data-label="Original description"><p>The original descriptions of HFpEF focused on diastolic dysfunction as the primary mediator of HF signs and symptoms as exemplified in older women with hypertension. At the myocyte level, impaired uptake of cytosolic calcium into the sarcoplasmic reticulum by reductions in adenosine triphosphate explained abnormalities in myocardial relaxation.</p></div><div class="tab" data-label="Autophagy"><p>Autophagy is a natural process that removes unwanted cellular components by forming autophagosomes that fuse with lysosomes. While autophagy is deemed cytoprotective and adaptive, unchecked induction of autophagy may be maladaptive and a target by which disease-modifying therapy may exert beneficial effects.</p></div></div>
+<div class="reveal" data-q="Beyond diastolic dysfunction, which processes have been implicated in HFpEF as its phenotypes emerged, and which biologic alterations may play a role?"><p>As different phenotypes of HFpEF have emerged, many pathophysiologic processes that work in concert with each other, beyond diastolic dysfunction, have been implicated in disease progression, including vascular stiffness, renal dysfunction, sodium avidity, and inflammation related to regional adiposity.</p><p>Furthermore, biologic alterations including oxidative stress, impaired nitric oxide signaling leading to nitrosative stress, and insulin resistance may play a role in disease activity and inform future therapies.</p></div>
+    <h3 id="mechanisms-of-disease-progression">MECHANISMS OF DISEASE PROGRESSION</h3>
+<p>Several compensatory mechanisms become activated during the development of HF and contribute to disease progression. Our understanding of these mechanisms derives from preclinical studies, in vivo human studies, and randomized clinical trials demonstrating benefit of therapies targeted to attenuating or reversing these biologic processes.</p>
+    <h4>Neurohormonal Activation</h4>
+<p>Activation of the sympathetic nervous system (SNS) and renin-angiotensin-aldosterone system (RAAS) plays a critical role in the development and progression of HF.</p>
+<div class="compare"><div><h4>Initially</h4><p>Initially, neurohormonal activation leads to increases in heart rate, blood pressure, and cardiac contractility and retention of sodium and water to augment preload and maintain cardiac output at rest and during exercise.</p></div><div><h4>Over time</h4><p>Over time, these unchecked compensatory responses lead to excessive vasoconstriction and volume retention, electrolyte and renal abnormalities, baroreceptor dysfunction, direct myocardial toxicity, and cardiac arrhythmias.</p></div></div>
+<p>At the tissue level, neurohormonal activation contributes to remodeling of the heart, blood vessels (atherosclerosis), kidneys, and other organs (Fig. 264-7) and the development of symptomatic HF.</p>
+<div class="widget" id="w-cascade"><div class="w-head"><span class="w-badge">Step through</span><h4>From falling output to salt and water retention</h4></div><div class="w-body"><p class="w-note">Predict each next link, then reveal it. The chain follows Figure 264-7.</p></div></div>
+    <figure class="fig" id="fig-264-7">
+      <img src="../assets/img/ch264/fig264-7.png" alt="A schematic linking the heart, brain, kidney, and peripheral circulation. Baroreceptor dysfunction with reduced afferent inhibitory signals increases sympathetic nervous system activity and vasopressin secretion; sympathetic stimulation raises renin secretion and angiotensin II, with increased aldosterone secretion, sodium and water reabsorption, and reduced renal blood flow; reduced limb blood flow is also shown." width="909" height="681">
+      <figcaption><b>Figure 264-7</b> Activation of neurohormonal systems in heart failure. Decreased cardiac output in heart failure (HF) results in an “unloading” of high-pressure baroreceptors (circles) in the left ventricle, carotid sinus, and aortic arch, which in turn causes reduced parasympathetic tone. This decrease in afferent inhibition results in a generalized increase in efferent sympathetic tone and nonosmotic release of arginine vasopressin from the pituitary. Vasopressin is a powerful vasoconstrictor that also leads to reabsorption of free water by the kidney. Afferent signals to the central nervous system also activate sympathetic innervation of the heart, kidney, peripheral vasculature, and skeletal muscles. Sympathetic stimulation of the kidney leads to the release of renin, with a resultant increase in circulating levels of angiotensin II and aldosterone. The activation of the renin-angiotensin-aldosterone system promotes salt and water retention, peripheral vasoconstriction, myocyte hypertrophy, cell death, and myocardial fibrosis. Although these neurohormonal mechanisms facilitate short-term adaptation by maintaining blood pressure and organ perfusion, they also result in end-organ changes in the heart and circulation. (Modified from A Nohria et al: Atlas of Heart Failure: Cardiac Function and Dysfunction, 4th ed, WS Colucci [ed]. Philadelphia, Current Medicine Group, 2002, p. 104, and J Hartupee, DL Mann: Nat Rev Cardiol 14:30, 2017.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Follow the arrows from “Baroreceptor dysfunction” and reduced afferent inhibitory signals to the vasomotor center. Two outputs follow: raised sympathetic nervous system activity (with reduced limb blood flow) and raised vasopressin secretion. Both act on the kidney, where raised renin secretion drives angiotensin II, and the kidney box lists reduced renal blood flow with raised aldosterone secretion and sodium and water reabsorption.</p></aside>
+    </figure>
+<div class="reveal" data-q="RAAS and SNS activation is compensatory. Why, then, do drugs that block them improve outcomes?"><p>Landmark clinical trials in HF have demonstrated that antagonism of the RAAS and SNS with renin-angiotensin system inhibitors, mineralocorticoid receptor antagonists, and beta blockers attenuates or reverses ventricular and vascular remodeling and reduces morbidity and mortality (<a href="ch265-s1.html">Chap. 265</a>).</p></div>
+    <h4>Vasodilatory Hormones</h4>
+<p>While RAAS and SNS activation contributes to disease progression in HF, a number of counterregulatory hormones are upregulated and exert beneficial effects on the heart, kidney, and vasculature.</p>
+<p>These include the natriuretic peptides (atrial natriuretic peptide [ANP] and B-type natriuretic peptide [BNP]), prostaglandins (prostaglandin E1 [PGE1] and prostacyclin [PGI2]), bradykinin, adrenomedullin, and nitric oxide.</p>
+<ul><li>ANP and BNP are stored and released primarily from the atria and ventricles, respectively, in response to increased stretch or pressure.</li><li>Beneficial actions are mediated through stimulation of guanylate cyclase and include systemic and pulmonary vasodilation, increased sodium and water excretion, inhibition of renin and aldosterone, and baroreceptor modulation.</li></ul>
+<div class="reveal" data-q="Bradykinin and the natriuretic peptides are both inactivated by neprilysin. What does that predict about the effect of inhibiting neprilysin?"><p>Bradykinin and natriuretic peptides are inactivated by neprilysin, a membrane-bound peptidase, which explains in part the beneficial clinical impact of angiotensin receptor–neprilysin inhibition in HF (<a href="ch265-s1.html">Chap. 265</a>).</p></div>
+<aside class="callout pearl"><p class="callout-title">Clinical pearl</p><p>As described below, natriuretic peptide levels can be used to assist in the diagnosis and risk stratification of patients with HF.</p></aside>
+    <h4>Endothelin, Inflammatory Cytokines, and Oxidative Stress</h4>
+<ul><li>Endothelin is a potent vasoconstrictor peptide with growth-promoting effects that may play an important role in pulmonary hypertension and right ventricular failure.</li><li>Endothelin is released from a variety of vascular and inflammatory cells within the pulmonary circulation and myocardium in response to increased pressure and has direct deleterious effects on the heart, leading to myocyte hypertrophy and interstitial fibrosis.</li></ul>
+<div class="reveal" data-q="Endothelin is a potent vasoconstrictor with direct deleterious effects on the heart. Would you expect endothelin blockade to slow left ventricular HF the way RAAS and SNS inhibition does?"><p>Unlike RAAS and SNS inhibition, however, endothelin blockade has not been shown to slow the progression of clinical HF due to left ventricular failure but is beneficial for treatment of pulmonary arterial hypertension and consequent right HF (<a href="ch294-s1.html">Chap. 294</a>).</p></div>
+<p>Other factors that have the potential to cause or contribute to ventricular remodeling in HF include inflammatory cytokines such as tumor necrosis factor (TNF) α and interleukin (IL) 1β and reactive oxygen species such as superoxide and peroxynitrite. Potential sources of these biologically active substances are the liver and gastrointestinal tract, as described below.</p>
+<aside class="callout note"><p class="callout-title">Unproven</p><p>The role of anti-inflammatory and antioxidant therapies remains unproven.</p></aside>
+    <h4>Novel Biologic Targets</h4>
+<div class="compare"><div><h4>SGLT-2</h4><ul><li>Sodium-glucose cotransporter 2 (SGLT-2) is a protein located on the proximal tubule of the kidney that is responsible for reabsorption of up to 90% of filtered glucose.</li><li>In patients with HF, activity of SGLT-2 contributes to sodium and water retention, endothelial dysfunction, abnormal myocardial metabolism, and impaired calcium handling.</li><li>Inhibitors of SGLT-2 were developed for the treatment of type 2 diabetes mellitus to take advantage of their glycosuric and metabolic effects (Chap. 416).</li><li>Subsequent large clinical trials in cardiovascular disease including HF (with or without diabetes mellitus) have demonstrated not only safety of these agents (as required by the U.S. Food and Drug Administration) but also, more importantly, beneficial effects on morbidity and mortality.</li></ul></div><div><h4>cGMP pathway</h4><ul><li>Another pathway that is downregulated in HF and contributes to endothelial dysfunction involves cyclic guanosine monophosphate (cGMP).</li><li>Oral soluble guanylate cyclase stimulators enhance the cGMP pathway and exert beneficial myocardial and vascular effects in experimental and clinical HF.</li></ul></div></div>
+<div class="reveal" data-q="SGLT-2 inhibitors clearly reduce morbidity and mortality in HF. Is it settled how they do it?"><p>Whether benefits of SGLT-2 inhibitors in HF are due primarily to diuretic effects or to effects on cardiac and vascular remodeling, proarrhythmia, renal function, and/or metabolic function, inflammation or dysregulated autophagy remains to be conclusively determined.</p></div>
+    <h4>Dyssynchrony and Electrical Instability</h4>
+<ul><li>In up to one-third of patients with HF, disease progression is associated with prolongation of the QRS interval.</li><li>Electrical dyssynchrony in the form of left bundle branch block (LBBB) or intraventricular conduction delay results in abnormal ventricular contraction.</li><li>As discussed in <a href="ch265-s1.html">Chap. 265</a>, correction of electrical dyssynchrony with left or biventricular pacing can improve contractile function, decrease mitral regurgitation, and reverse ventricular remodeling.</li></ul>
+<div class="reveal" data-q="Which patient with symptomatic HFrEF is suggested to receive cardiac resynchronization therapy or an alternative form of pacing?"><p>In patients with symptomatic HFrEF and LBBB on guideline-directed medical therapy, cardiac resynchronization therapy or LBBB (or His bundle) pacing is suggested to reduce morbidity and mortality.</p>
+<aside class="beyond" data-kind="correction" data-label="Correction">
+  <p>The book prints <span class="book-as-printed">LBBB (or His bundle) pacing</span>; LBBB is the conduction disorder being treated. The pacing technique is called left bundle branch area pacing.</p>
+  <a class="source" href="https://hsrc.himmelfarb.gwu.edu/gwhpubs/3666">2023 HRS/APHRS/LAHRS guideline on cardiac physiologic pacing for the avoidance and mitigation of heart failure, 2023</a>
+</aside></div>
+<p>Other forms of electrical instability, including atrial fibrillation with inadequate rate control and frequent premature ventricular complexes, can also contribute to worsening HF. In addition to the direct impact of tachycardia and irregular rhythm on disease progression, the link between these arrhythmias and cardiac remodeling (atrial and ventricular) involves increased wall stress, neurohormonal activation, and inflammation.</p>
+    <h4>Secondary Mitral Regurgitation</h4>
+<p>A large number of patients with HFrEF demonstrate evidence of mitral regurgitation.</p>
+<div class="reveal" data-q="Why does the mitral valve leak in HFrEF? Work through the ventricle, the leaflets, the annulus and the left atrium, and name what distorts the apparatus."><p>This occurs due to a distortion in the mitral valve apparatus and includes the effects of various pathophysiologic mechanisms including reduced contractile force, which leads to decreased coaptation of the leaflets, a spherical shape of the ventricle that influences length and function of the chordal-papillary muscle structure, increased dimension of the mitral annulus (and inability of the annulus to contract during systole) with reduced leaflet alignment, and dilation of the posterior wall of the left atrium, which distorts the posterior leaflet of the valve.</p></div>
+<p>This worsening in regurgitant volume contributes to progression in HF and adversely influences prognosis. Ensuring that this vicious cycle is interrupted is now a therapeutic target in HF.</p>
+<ul><li>Some success has been noted by treating the mitral valve using transcatheter techniques when patients are carefully selected after exposure to optimal medical therapy when residual and significant secondary mitral regurgitation persists.</li><li>Similarly, progressive tricuspid regurgitation can result from and promote adverse right ventricular remodeling.</li><li>Current interventional studies are underway to assess the impact of transcatheter tricuspid valve repair or replacement in patients with advanced HF.</li></ul>
+<div class="widget" id="w-targets"><div class="w-head"><span class="w-badge">Sorter</span><h4>Does targeting it help?</h4></div><div class="w-body"><p class="w-note">Sort each target or intervention by what this page says about it.</p></div></div>
+    <h3 id="cardiorenal-and-abdominal-interactions">CARDIORENAL AND ABDOMINAL INTERACTIONS</h3>
+<p>An important concept underlying the pathophysiology of HF recognizes the systemic nature of disease. Thus, while the primary hemodynamic problem in HF is related to abnormalities in myocardial function (preload, afterload, and contractility), many of the presenting signs and symptoms are related to end-organ failure, including dysfunction of the kidneys, liver, and lungs. The heart and kidney interaction increases circulating volume, worsens symptoms of HF, and results in disease progression, referred to as the cardiorenal syndrome.</p>
+<div class="compare"><div><h4>Traditional view</h4><p>Traditionally, this relationship was deemed to be a consequence of an impairment in forward flow (cardiac output) leading to a decrease in renal arterial perfusion, worsening renal function, and neurohormonal activation with release of arginine vasopressin, resulting in water and sodium retention.</p></div><div><h4>What evidence now adds</h4><p>However, evidence has emerged that renal dysfunction may not be adequately explained simply by arterial underfilling and a decline in cardiac output.</p></div></div>
+<div class="reveal" data-q="If arterial underfilling does not fully explain renal dysfunction, what else might, and what does relieving it do for the kidney?"><p>Systemic venous congestion in HF with increased backward pressure may be operative in determining the development of the cardiorenal syndrome, and relief of venous congestion is associated with significant improvement in renal function in HF.</p><p>Increased intraabdominal pressure, as noted in right-sided HF, and a rise in abdominal congestion are correlated with renal dysfunction in worsening HF.</p></div>
+<ul><li>The interaction is not only confined to the renal component of the abdominal compartment but also involves the liver and spleen.</li><li>The splanchnic veins serve as a blood reservoir and actively function in regulation of cardiac preload during changes in volume status, regulated by transmural pressure changes or mechanisms of systemic sympathetic activation.</li><li>The liver and spleen participate in determining volume regulation in HF in addition to several additional interactive pathways.</li></ul>
+<div class="reveal" data-q="The splanchnic bed is congested. By what route can that reduce flow to the kidney?"><p>Splanchnic congestion results in portal vein distension and activation of the hepatorenal reflex as well as the splenorenal reflex, which induces renal vasoconstriction.</p></div>
+<aside class="callout key"><p class="callout-title">Key point</p><p>Thus, decongestion in HF by diuretic therapy or mechanical means such as ultrafiltration reduces volume, but also facilitates a decrease in pressure within the abdominal compartment, and this combination of therapeutic effect may serve to improve or stabilize renal function in HF.</p></aside>
+    <h3 id="gut-congestion-the-microbiome-and-inflammation">GUT CONGESTION, THE MICROBIOME, AND INFLAMMATION</h3>
+<p>As noted above, circulating levels of proinflammatory cytokines are elevated in a number of cardiovascular disease states, including HF, and have been associated with disease progression.</p>
+<p>While the primary source of inflammation is unknown, emerging evidence suggests that an alteration in gut microbial composition and loss of microbial diversity may play an important role. The potential role of gut congestion and also altered gut microbial composition may propagate the chronic state of inflammation and immune system dysregulation, eventually leading to progression of HFrEF.</p>
+<div class="reveal" data-q="Which bacterial cell-wall product is raised in HF during congestion, why, and what lowers it?"><p>Lipopolysaccharide (LPS) is a gram-negative bacterial cell wall product whose levels are increased in patients with HF in the setting of increased intestinal permeability during periods of congestion, which is reduced with diuretic treatment.</p></div>
+<ul><li><b>Immune activation.</b> LPS is a strong stimulator of the immune system and can lead to dysregulated systemic inflammation via macrophage activation.</li><li><b>Cytokines.</b> Resulting increases in cytokines such as TNF-α, IL-1, and IL-6 in these pathways can cause progressive loss of cardiac function and also contribute to cardiac cachexia.</li><li><b>Microbial metabolites.</b> A mechanistic link has been shown between gut microbe–dependent generation of trimethylamine N-oxide derived from specific dietary nutrients such as choline and carnitine and poor outcomes in patients with both acute and chronic HF.</li><li><b>Uremic toxins.</b> Microbe-generated uremic toxins, such as indoxyl sulfate, may play an important role in the development of HF, particularly in interaction with renal insufficiency.</li></ul>
+<aside class="callout key"><p class="callout-title">Key point</p><p>Thus, bowel ischemia and/or congestion depending on HF severity may be associated with morphologic and functional alterations in the intestines and result in bacterial endotoxemia and a proinflammatory state.</p></aside>
+    <h3 id="high-output-states">HIGH-OUTPUT STATES</h3>
+<p>Although most patients with HF, with either reduced or preserved EF, have low or normal cardiac output (CO) accompanied by elevated systemic vascular resistance (SVR), a minority of patients with HF present with a high-output state with low SVR (Table 264-2).</p>
+<aside class="callout key"><p class="callout-title">Key point</p><p>High-output states by themselves are seldom responsible for HF, but their development in the presence of underlying cardiovascular disease can precipitate HF.</p></aside>
+<div class="reveal" data-q="Chronic anemia and high-output HF. At what hemoglobin does cardiac output rise, what makes systemic vascular resistance low, and does severe anemia alone usually cause HF?"><p>For example, chronic anemia is associated with high CO when hemoglobin reduces significantly, for example, to a level that is ≤8 g/dL.</p><p>An increase in vasodilatory metabolites and arteriolar vasodilation in response to decreased oxygen-carrying capacity of the blood in addition to a decrease in blood viscosity contributes to low SVR.</p><p>Even when severe, anemia rarely causes high-output HF in the absence of a specific cardiac abnormality such as ischemic or valvular heart disease.</p></div>
+<p>Patients with end-stage renal disease (Chap. 323) are at particular risk of developing high-output HF when chronic anemia is exacerbated by increased flow through an arteriovenous fistula.</p>
+<div class="reveal" data-q="Predict the single most common cause of high-output HF in the National Readmission Database, then the next three."><p>In a recent analysis of the National Readmission Database, the most common causes of high-output HF included pulmonary disease (19.8%), severe obesity (9.9%), sepsis (9.6%), cirrhosis (8.9%), myelodysplastic syndrome (7.9%), hyperthyroidism (5.5%), and sickle cell disease (3.3%).</p>
+<div class="hbars">
+      <div class="hbar"><span class="lab">Pulmonary disease</span><span class="track"><span class="fill" style="--v:19.8%"></span><span class="val">19.8%</span></span></div>
+      <div class="hbar"><span class="lab">Severe obesity</span><span class="track"><span class="fill" style="--v:9.9%"></span><span class="val">9.9%</span></span></div>
+      <div class="hbar"><span class="lab">Sepsis</span><span class="track"><span class="fill" style="--v:9.6%"></span><span class="val">9.6%</span></span></div>
+      <div class="hbar"><span class="lab">Cirrhosis</span><span class="track"><span class="fill" style="--v:8.9%"></span><span class="val">8.9%</span></span></div>
+      <div class="hbar"><span class="lab">Myelodysplastic syndrome</span><span class="track"><span class="fill" style="--v:7.9%"></span><span class="val">7.9%</span></span></div>
+      <div class="hbar"><span class="lab">Hyperthyroidism</span><span class="track"><span class="fill" style="--v:5.5%"></span><span class="val">5.5%</span></span></div>
+      <div class="hbar"><span class="lab">Sickle cell disease</span><span class="track"><span class="fill" style="--v:3.3%"></span><span class="val">3.3%</span></span></div>
+    </div>
+</div>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Heart Failure: Pathophysiology and Diagnosis">
+[
+  {
+    "q": "What is the AHA/ACC/HFSA definition of HF?",
+    "a": "A complex clinical syndrome with symptoms and signs that result from any structural or functional impairment of ventricular filling or ejection of blood."
+  },
+  {
+    "q": "What two things does the universal definition require?",
+    "a": "Symptoms and/or signs of HF caused by a structural and/or functional cardiac abnormality, corroborated by at least one of: elevated natriuretic peptide levels, or objective evidence of cardiogenic pulmonary or systemic congestion."
+  },
+  {
+    "q": "Why is “heart failure” preferred over “congestive heart failure”?",
+    "a": "Some patients present without signs or symptoms of volume overload."
+  },
+  {
+    "q": "After a worsening episode resolves, which term is preferred to “stable HF”, and why?",
+    "a": "Remission, because these patients keep the risk of further decompensation and sudden death."
+  },
+  {
+    "q": "What share of acute HF is new-onset, and in which settings?",
+    "a": "~20%: acute coronary syndrome, acute valvular dysfunction, hypertensive urgency or postcardiotomy syndrome. Most acute HF is worsening chronic HF."
+  },
+  {
+    "q": "How common is HF in the U.S. and what is the lifetime risk?",
+    "a": "About 6.7 million American adults are treated for HF, with >600,000 new cases a year. Lifetime risk is 24%, about one in four."
+  },
+  {
+    "q": "How does HF prevalence change with age?",
+    "a": "1–2% at ages 40–49 and 10% or more in adults >80 years old."
+  },
+  {
+    "q": "Which group has the highest HF risk in community-based studies?",
+    "a": "Black individuals, then Hispanic, white and Chinese Americans."
+  },
+  {
+    "q": "What are the 5-year survival and 1-year mortality figures for HF?",
+    "a": "Overall 5-year survival is ~50% in primary care. In severe HF, 1-year mortality may be as high as 40%."
+  },
+  {
+    "q": "What are mortality and readmission rates after an HF admission?",
+    "a": "Mortality: 8–14% at 30 days, 26–37% at 1 year, up to 75% at 5 years. Readmission: 20–25% at 60 days to nearly 50% at 6 months."
+  },
+  {
+    "q": "What are the EF cut-offs for HFrEF, HFmrEF and HFpEF?",
+    "a": "HFrEF ≤40%; HFmrEF 41–49%; HFpEF ≥50%."
+  },
+  {
+    "q": "Why were the terms systolic and diastolic HF abandoned?",
+    "a": "Most patients with HF, regardless of EF, have abnormalities in both systolic and diastolic function."
+  },
+  {
+    "q": "Why is the diagnosis of HFpEF often harder?",
+    "a": "Noncardiac causes of shortness of breath and/or fluid retention must be ruled out."
+  },
+  {
+    "q": "What defines HF with recovered EF (HFrecEF)?",
+    "a": "HFrEF treated with guideline-directed therapy whose EF improves, rapidly or gradually, to the normal range."
+  },
+  {
+    "q": "Which features predict HFrecEF?",
+    "a": "Younger age, shorter duration of HF, nonischemic etiology, smaller ventricular volumes and absence of myocardial fibrosis."
+  },
+  {
+    "q": "What happens if disease-modifying therapy is withdrawn in an asymptomatic patient with recovered EF?",
+    "a": "HF symptoms can recur and EF fall in up to half of such patients within 6 months."
+  },
+  {
+    "q": "What does the AHA/ACC/HFSA guideline require to classify HFmrEF?",
+    "a": "Evidence of spontaneous or provokable increased left ventricular filling pressures."
+  },
+  {
+    "q": "What causes about two-thirds of HF in developed countries, and what are the main contributors?",
+    "a": "Coronary artery disease causes approximately two-thirds; hypertension is a principal contributor in up to 75% and diabetes mellitus in 10–40%."
+  },
+  {
+    "q": "In Framingham, how do hypertension and prior MI compare for HF PAR in men and women?",
+    "a": "Hypertension: 39% in men, 59% in women. Myocardial infarction: 34% in men, 13% in women."
+  },
+  {
+    "q": "Which three groups of adults with congenital heart disease develop HF?",
+    "a": "Uncorrected defects with late presentation, repaired or palliated defects with late valvular and/or ventricular failure, and failing single-ventricle physiology."
+  },
+  {
+    "q": "Which remodeling pattern occurs in pressure overload and which in volume overload?",
+    "a": "Pressure overload (hypertension, aortic stenosis): concentric hypertrophy. Volume overload (aortic or mitral regurgitation): eccentric hypertrophy, with increased cavity size."
+  },
+  {
+    "q": "What can lead to afterload mismatch in the remodeling ventricle, and what follows?",
+    "a": "Further impairment in pump function and increased wall stress in the face of systemic vasoconstriction and loss of neurohormonal adaptation. These events feed back on remodeling stimuli, a cycle that results in clinical HF."
+  },
+  {
+    "q": "What is the effect of neurohormonal activation initially and over time?",
+    "a": "Initially: increased heart rate, blood pressure and contractility with sodium and water retention to maintain cardiac output. Over time: excessive vasoconstriction and volume retention, electrolyte and renal abnormalities, baroreceptor dysfunction, myocardial toxicity and arrhythmias."
+  },
+  {
+    "q": "Which drug classes attenuate or reverse remodeling and reduce morbidity and mortality in HF?",
+    "a": "Renin-angiotensin system inhibitors, mineralocorticoid receptor antagonists and beta blockers."
+  },
+  {
+    "q": "What is neprilysin and why does it matter?",
+    "a": "A membrane-bound peptidase that inactivates bradykinin and natriuretic peptides; this explains in part the benefit of angiotensin receptor–neprilysin inhibition."
+  },
+  {
+    "q": "Does endothelin blockade help in HF?",
+    "a": "It has not been shown to slow clinical HF from left ventricular failure, but it is beneficial in pulmonary arterial hypertension and consequent right HF."
+  },
+  {
+    "q": "Where is SGLT-2 and what does it do?",
+    "a": "On the proximal tubule of the kidney; it reabsorbs up to 90% of filtered glucose."
+  },
+  {
+    "q": "In what proportion of HF is the QRS prolonged, and what is suggested for LBBB?",
+    "a": "Up to one-third. In symptomatic HFrEF with LBBB on guideline-directed medical therapy, cardiac resynchronization therapy or left bundle branch (or His bundle) pacing is suggested."
+  },
+  {
+    "q": "What are the four mechanisms of secondary mitral regurgitation in HFrEF?",
+    "a": "Reduced contractile force (decreased coaptation), a spherical ventricle (chordal-papillary muscle), increased mitral annulus dimension with reduced leaflet alignment, and dilation of the posterior left atrial wall distorting the posterior leaflet."
+  },
+  {
+    "q": "Beyond low forward flow, what may drive the cardiorenal syndrome?",
+    "a": "Systemic venous congestion with increased backward pressure may be operative, and raised intraabdominal pressure correlates with renal dysfunction. Relief of venous congestion is associated with significant improvement in renal function."
+  },
+  {
+    "q": "Which gut-derived factors are linked to HF development, progression or poor outcomes?",
+    "a": "Lipopolysaccharide (raised in congestion with increased intestinal permeability, reduced by diuretics), trimethylamine N-oxide from choline and carnitine, and uremic toxins such as indoxyl sulfate."
+  },
+  {
+    "q": "At what hemoglobin does chronic anemia produce high cardiac output, and what is the most common cause of high-output HF?",
+    "a": "A hemoglobin of ≤8 g/dL. In the National Readmission Database analysis the most common cause was pulmonary disease (19.8%)."
+  }
+]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Heart Failure: Pathophysiology and Diagnosis">
+[
+  {
+    "q": "A patient has breathlessness and ankle swelling attributed to a structural cardiac abnormality. Which finding would corroborate heart failure under the universal definition?",
+    "options": [
+      "Elevated natriuretic peptide levels",
+      "A left ventricular ejection fraction of 45%",
+      "Elevated troponin",
+      "Left bundle branch block"
+    ],
+    "answer": 0,
+    "explain": "The universal definition requires corroboration by elevated natriuretic peptide levels or objective evidence of cardiogenic pulmonary or systemic congestion. EF, troponin and LBBB are not part of the definition (LBBB and troponin appear only as predictors of adverse outcomes in Table 264-1)."
+  },
+  {
+    "q": "A patient with symptomatic HF has an EF of 45% and evidence of provokable increased left ventricular filling pressure. The best label is:",
+    "options": [
+      "HFrEF",
+      "HFpEF",
+      "HFmrEF",
+      "HFrecEF"
+    ],
+    "answer": 2,
+    "explain": "An EF of 41–49% with evidence of spontaneous or provokable increased filling pressures meets the AHA/ACC/HFSA classification of HFmrEF. HFrEF needs EF ≤40% and HFpEF ≥50%; HFrecEF needs prior HFrEF that recovers to the normal range."
+  },
+  {
+    "q": "A man with HFrEF treated with guideline-directed therapy has had his EF normalize and is now asymptomatic. His physician proposes stopping all disease-modifying therapy. What does the book predict?",
+    "options": [
+      "Prognosis is the same as HFrEF, so nothing changes",
+      "Recurrence of symptoms and fall in EF in up to half within 6 months",
+      "EF stays normal because the cause was removed",
+      "HFpEF develops in every patient"
+    ],
+    "answer": 1,
+    "explain": "Withdrawal can lead to recurrence of HF symptoms and a decrease in EF in up to half of such patients within 6 months. Prognosis in HFrecEF is generally superior to HFrEF or HFpEF, but that does not make withdrawal safe."
+  },
+  {
+    "q": "Which condition is expected to produce concentric hypertrophy, with increased mass out of proportion to chamber volume?",
+    "options": [
+      "Aortic regurgitation",
+      "Mitral regurgitation",
+      "Aortic stenosis",
+      "Anemia"
+    ],
+    "answer": 2,
+    "explain": "Pressure overload (hypertension, aortic stenosis) produces concentric hypertrophy, which reduces wall stress. Aortic and mitral regurgitation are volume overload and give eccentric hypertrophy with increased cavity size."
+  },
+  {
+    "q": "Compared with RAAS and SNS inhibition, which target has not been shown to slow left ventricular HF but is beneficial in pulmonary arterial hypertension and consequent right HF?",
+    "options": [
+      "SGLT-2 inhibition",
+      "Endothelin blockade",
+      "Beta blockade",
+      "Mineralocorticoid receptor antagonism"
+    ],
+    "answer": 1,
+    "explain": "Endothelin blockade is the book’s example of a neurohormonal target that helps pulmonary arterial hypertension and consequent right HF but has not been shown to slow HF due to left ventricular failure. The other three have shown benefit in HF."
+  },
+  {
+    "q": "Neprilysin inactivates which pair of substances?",
+    "options": [
+      "Angiotensin II and aldosterone",
+      "Bradykinin and natriuretic peptides",
+      "Norepinephrine and renin",
+      "Endothelin and vasopressin"
+    ],
+    "answer": 1,
+    "explain": "Neprilysin inactivates bradykinin and the natriuretic peptides, which in part explains the benefit of angiotensin receptor–neprilysin inhibition. The chapter names only bradykinin and the natriuretic peptides as inactivated by it."
+  },
+  {
+    "q": "A patient with right-sided HF has increased intraabdominal pressure and worsening renal function. Which statement best fits the book?",
+    "options": [
+      "Renal dysfunction is explained entirely by reduced cardiac output",
+      "Abdominal congestion is correlated with renal dysfunction, and decongestion may improve or stabilize renal function",
+      "Ultrafiltration is contraindicated because it lowers abdominal pressure",
+      "Splanchnic congestion dilates the renal vessels"
+    ],
+    "answer": 1,
+    "explain": "Increased intraabdominal pressure and abdominal congestion correlate with renal dysfunction, and decongestion by diuretics or ultrafiltration reduces volume and abdominal pressure, which may improve or stabilize renal function. Splanchnic congestion induces renal vasoconstriction through hepatorenal and splenorenal reflexes, and arterial underfilling with low output may not adequately explain renal dysfunction."
+  },
+  {
+    "q": "A patient with symptomatic HFrEF and LBBB remains symptomatic on guideline-directed medical therapy. What does the book suggest?",
+    "options": [
+      "Cardiac resynchronization therapy or left bundle branch (or His bundle) pacing",
+      "Endothelin blockade",
+      "Anti-inflammatory therapy",
+      "Stop beta blockers to shorten the QRS"
+    ],
+    "answer": 0,
+    "explain": "In symptomatic HFrEF with LBBB on guideline-directed therapy, CRT or left bundle branch (or His bundle) pacing is suggested to reduce morbidity and mortality. Anti-inflammatory therapy is unproven, and endothelin blockade has not been shown to slow left ventricular HF."
+  },
+  {
+    "q": "Which risk factor accounts for the majority of total population attributable risk of HF in women in the Framingham data?",
+    "options": [
+      "Myocardial infarction",
+      "Diabetes mellitus",
+      "Hypertension",
+      "Valvular disease"
+    ],
+    "answer": 2,
+    "explain": "Hypertension accounts for 59% of the PAR in women, whereas prior myocardial infarction accounts for only 13% (versus 34% in men). Diabetes is 12% and valvular disease 8%."
+  },
+  {
+    "q": "After an HF admission, what is the mortality range at 1 year?",
+    "options": [
+      "8–14%",
+      "20–25%",
+      "26–37%",
+      "Up to 75%"
+    ],
+    "answer": 2,
+    "explain": "Mortality after an HF admission is 8–14% at 30 days, 26–37% at 1 year and up to 75% at 5 years. The 20–25% figure is 60-day readmission."
+  },
+  {
+    "q": "Which of the following is NOT one of the mechanisms the book gives for secondary mitral regurgitation in HFrEF?",
+    "options": [
+      "Reduced contractile force and decreased leaflet coaptation",
+      "A spherical ventricle affecting chordal-papillary muscle structure",
+      "Dilation of the posterior wall of the left atrium",
+      "Primary degeneration of the mitral leaflets"
+    ],
+    "answer": 3,
+    "explain": "The book lists reduced contractile force, spherical ventricular shape, an enlarged non-contracting annulus and left atrial posterior wall dilation. Primary leaflet degeneration is not among them."
+  },
+  {
+    "q": "A patient with end-stage renal disease and chronic anemia has a new arteriovenous fistula and develops HF with low systemic vascular resistance. What concept applies?",
+    "options": [
+      "Low-output HFrEF",
+      "High-output HF precipitated by anemia and increased flow through the fistula",
+      "HFpEF from restrictive cardiomyopathy",
+      "Right HF from endothelin excess"
+    ],
+    "answer": 1,
+    "explain": "Patients with end-stage renal disease are at particular risk of high-output HF when chronic anemia is exacerbated by increased flow through an arteriovenous fistula. Most HF has low or normal output with high SVR; high-output states usually need underlying heart disease."
+  },
+  {
+    "q": "Which product is raised in HF during congestion because of increased intestinal permeability, and falls with diuretic treatment?",
+    "options": [
+      "Trimethylamine N-oxide",
+      "Indoxyl sulfate",
+      "Lipopolysaccharide",
+      "Neprilysin"
+    ],
+    "answer": 2,
+    "explain": "Lipopolysaccharide, a gram-negative cell wall product, rises in HF during congestion and is reduced by diuretics; it activates macrophages and drives cytokines. Trimethylamine N-oxide (from choline and carnitine) and indoxyl sulfate (a uremic toxin) are also microbe-derived, but the book does not tie them to permeability or diuretics."
+  },
+  {
+    "q": "After a decompensation resolves, which term does the book prefer to “stable HF”?",
+    "options": [
+      "Compensated HF",
+      "Recovered HF",
+      "Remission",
+      "Resolved HF"
+    ],
+    "answer": 2,
+    "explain": "Remission is preferred because these patients keep the risk of further decompensation and sudden death. Recovered EF is a different concept: HFrEF whose EF returns to the normal range."
+  }
+]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

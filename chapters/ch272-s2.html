@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en" data-part="6">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 272 · TREATMENT — Harrison’s 22e · Part 6</title>
+<meta name="description" content="Treatment of aortic stenosis: medical management, indications and timing for valve replacement, SAVR versus TAVI versus palliation, with sorters, case decisions and a pathway tool.">
+<meta name="theme-color" content="#f3ede1">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch272-s2.js"></script>
+<style>
+#w-medical .dr-stem, #w-referral .dr-stem, #w-aorta .dr-stem, #w-factors .dr-stem { font-weight: 600; font-size: 1.05rem; line-height: 1.45; margin: 12px 0; }
+#w-medical .w-choices button, #w-referral .w-choices button, #w-aorta .w-choices button, #w-factors .w-choices button { border-radius: 10px; }
+#w-medical .w-choices button:disabled, #w-referral .w-choices button:disabled, #w-aorta .w-choices button:disabled, #w-factors .w-choices button:disabled { opacity: 1; cursor: default; }
+#w-path .path-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 130px), 1fr)); gap: 8px; margin: 0 0 12px; }
+#w-path .path-box { border: 2px solid var(--line-strong); border-radius: 10px; padding: 10px; background: var(--surface); min-width: 0; font-size: 14px; line-height: 1.35; }
+#w-path .path-box b { display: block; font-family: var(--mono); font-size: 12.5px; margin-bottom: 4px; }
+#w-path .path-box.on { border-color: var(--accent); background: var(--accent-soft); }
+#w-path .path-box.on::after { content: "\2713 Selected"; display: block; margin-top: 6px; font: 700 12px/1 var(--mono); color: var(--accent); }
+#w-path .path-row.off .path-box { opacity: .55; }
+</style>
+</head>
+<body data-ch="272" data-section="ch272-s2" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="272">
+    <p class="eyebrow">Part 6 · Chapter 272 · Page 2 of 2</p>
+    <h1>TREATMENT</h1>
+    <p class="authors">Aortic Stenosis · Patrick T. O’Gara, Joseph Loscalzo</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~25 min</span>
+      <span class="chip">4 figures</span>
+      <span class="chip">1 tables</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">Neither statins nor renin-angiotensin-aldosterone system inhibitors slow aortic stenosis, so the outcome rests on referring for valve replacement at the right time and choosing the right procedure. This page trains that decision: who goes for AVR, SAVR or TAVI, tissue or mechanical valve, or palliation.</p>
+    <div class="hero-trace" aria-hidden="true">
+      <svg viewBox="0 0 1200 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+        <path d="M0 44 H70 l8-9 9 9 H150 l6 2 5-24 9 52 7-40 5 10 H330 l8-10 9 10 H430 l6 2 5-24 9 52 7-40 5 10 H620 l8-10 9 10 H720 l6 2 5-24 9 52 7-40 5 10 H920 l8-10 9 10 H1020 l6 2 5-24 9 52 7-40 5 10 H1200"/>
+      </svg>
+    </div>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Separate what medical therapy can and cannot do in aortic stenosis.</li>
+    <li>Decide from symptoms, Vmax, EF, BNP, exercise testing and other surgery whether to refer for AVR, and with which class of recommendation.</li>
+    <li>Apply the aortic-diameter thresholds and the timing rules for operation, including the low-flow, low-gradient patterns.</li>
+    <li>Choose between SAVR, TAVI and palliation using Figure 272-7 and Table 272-3.</li>
+    <li>Weigh biological against mechanical prostheses and state the roles of the Ross procedure and balloon valvuloplasty.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>Statins and renin-angiotensin-aldosterone system inhibitors do not slow progression of AS; avoid strenuous exertion and volume depletion in severe AS.</li>
+      <li>Operation is indicated for severe AS that is symptomatic, with EF &lt;50%, or with BAV disease and an aneurysmal root or ascending aorta &gt;5.5 cm; it should follow within 1–3 months of symptom onset.</li>
+      <li>Asymptomatic severe AS is followed carefully; an abnormal exercise test, a jet velocity &gt;5 m/s, BNP &gt;3 times the upper reference limit with low surgical risk, or rapid progression can make surgery reasonable.</li>
+      <li>TAVI is available to symptomatic patients across the whole surgical risk spectrum; in Figure 272-7, SAVR is recommended under 65, SAVR and TF TAVI are both Class 1 at 65 to 80, and TF TAVI is Class 1 (SAVR 2a) over 80.</li>
+      <li>Low-flow, low-gradient severe AS has an even worse prognosis with medical treatment, so replacement is usually advised, with TAVI whenever feasible in the high-risk group.</li>
+      <li>Prosthesis choice (biological or mechanical) weighs durability against thromboembolism and bleeding; the heart team makes the hard calls, including palliation.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="treatment" data-toc="Treatment">
+    <h2>Treatment</h2>
+    <p>Treatment of aortic stenosis falls in three parts: what drugs can and cannot do, when a patient should be sent for valve replacement, and which replacement (surgical or transcatheter, tissue or mechanical) or none at all. Work through each part and try the tools as you go.</p>
+    <h3>Aortic Stenosis (Fig. 272-4)</h3>
+    <h4>MEDICAL TREATMENT</h4>
+<aside class="callout key"><p class="callout-title">Key point</p><p>Statins and renin-angiotensin-aldosterone system inhibitors do not slow the progression of AS. In severe AS the medical questions are what to avoid and which usual cardiovascular drugs are safe.</p></aside>
+<div class="tabs">
+<div class="tab" data-label="Avoid"><h4>Exertion and volume loss</h4><p>In patients with severe AS (valve area &lt;1 cm<sup>2</sup>), strenuous physical activity and competitive sports should be avoided, even in the asymptomatic stage.</p><p>Care must be taken to avoid dehydration and hypovolemia to protect against a significant reduction in CO.</p></div>
+<div class="tab" data-label="Usual drugs"><h4>Hypertension, CAD and angina</h4><p>Medications used for the treatment of hypertension or CAD, including beta blockers and angiotensin-converting enzyme (ACE) inhibitors, are generally safe for asymptomatic patients with preserved LV systolic function.</p><p>Control of blood pressure is important to attenuate the deleterious pathophysiologic effects of two resistance circuits (valve, arterial circulation) in series.</p><p>Nitroglycerin is helpful in relieving angina pectoris in patients with CAD.</p></div>
+<div class="tab" data-label="Endocarditis prophylaxis"><h4>Endocarditis prophylaxis</h4><p>The need for endocarditis prophylaxis is restricted to AS patients with a prior history of endocarditis.</p></div>
+</div>
+<div class="reveal" data-q="A patient with moderate to severe AS has a high LDL cholesterol. Would a statin, or an inhibitor of the renin-angiotensin-aldosterone system, be given to slow the valve disease? What should decide the statin?">
+<p>Neither HMG-CoA reductase inhibitors (“statins”) nor inhibitors of the renin-angiotensin-aldosterone system slow the rate of progression of AS. The use of statin medications should be driven by considerations regarding primary and secondary prevention of atherosclerotic cardiovascular disease (ASCVD) events. Studies with agents targeted to Lp(a) are ongoing.</p>
+</div>
+<div class="widget" id="w-medical">
+  <div class="w-head"><span class="w-badge">Sorter</span><h4>Medical management: appropriate, avoid, or not for this purpose?</h4></div>
+  <div class="w-body"><p class="w-note">Seven statements about drugs and activity in severe AS. Pick the category for each; the book’s reasoning appears after each answer.</p></div>
+</div>
+<p>Figure 272-4 below is the map for the rest of the page: it tells you who goes for valve replacement and how strongly that is recommended.</p>
+    <figure class="fig" id="fig-272-4">
+      <img src="../assets/img/ch272/fig272-4.png" alt="Flowchart of the management strategy for aortic stenosis. It starts with an abnormal aortic valve with reduced systolic opening and splits into symptoms due to AS and no AS symptoms. Symptomatic branch: severe AS stage D1 (Vmax ≥4 m/s or mean gradient ≥40 mm Hg) goes straight to AVR (SAVR or TAVI) Class 1; Vmax ≥4 m/s with AVA ≤1.0 cm² is split by LV EF below 50% into stage D2 (DSE Vmax ≥4 m/s at any flow rate) and stage D3 (indexed AVA ≤0.6 cm²/m² and SVI below 35 mL/m², AS most likely cause of symptoms), both ending at AVR (SAVR or TAVI) Class 1. Asymptomatic branch: stage C (Vmax ≥4 m/s) with EF below 50% or other cardiac surgery leads to AVR (SAVR or TAVI) Class 1; exercise treadmill test with fall in BP or exercise capacity, or Vmax ≥5 m/s, or BNP above 3 times normal, or rapid disease progression with low surgical risk, leads to SAVR Class 2a; a fall in EF to below 60% on 3 serial studies leads to SAVR Class 2b. Stage B (Vmax 3–3.9 m/s) with other cardiac surgery leads to SAVR Class 2b." width="1437" height="1067">
+      <figcaption><b>Figure 272-4</b> Management strategy for patients with aortic stenosis. Preoperative coronary angiography should be performed routinely as determined by age, symptoms, and coronary risk factors. Cardiac catheterization and angiography may also be helpful when there is a discrepancy between clinical and noninvasive findings. Patients who do not meet criteria for intervention should be monitored with clinical and echocardiographic follow-up. The class designations refer to the American Heart Association/ American College of Cardiology methodology for treatment recommendations. Class I recommendations should be performed or are indicated; Class IIa recommendations are considered reasonable to perform; Class IIb recommendations may be considered. The stages refer to the stages of progression of the disease. At disease stage A, risk factors are present for the development of valve dysfunction; stage B refers to progressive, mild-moderate, asymptomatic valve disease; stage C disease is severe in nature but clinically asymptomatic; stage C1 characterizes asymptomatic patients with severe valve disease but compensated ventricular function; stage C2 refers to asymptomatic, severe disease with ventricular decompensation; stage D refers to severe, symptomatic valve disease. With aortic stenosis, stage D1 refers to symptomatic patients with severe aortic stenosis and a high valve gradient (&gt;40 mmHg mean gradient); stage D2 comprises patients with symptomatic, severe, low-flow, low-gradient aortic stenosis and low left ventricular ejection fraction (LVEF); and stage D3 characterizes patients with symptomatic, severe, low-flow, low-gradient aortic stenosis and preserved LVEF (paradoxical, low-flow, low-gradient severe aortic stenosis). Patients with symptomatic severe AS (left side of the diagram, jet velocity ≥4m/s) should be referred for AVR (SAVR or TAVI). Asymptomatic patients with severe AS (jet velocity ≥4m/s) should be referred for AVR (SAVR or TAVI) for LVEF &lt;50% or when other cardiac surgery is needed (e.g., aneurysm repair). There are several findings for which referral for AVR would be reasonable related to results of exercise testing, the presence of a jet velocity &gt;5 m/s, or elevated B-type natriuretic peptide (BNP), provided the patient is considered low risk for complications related to AVR. AS, aortic stenosis; AVA, aortic valve area; AVR, aortic valve replacement; BP, blood pressure; DSE, dobutamine stress echocardiography; EF, ejection fraction; ETT, exercise treadmill test; ΔPmean, mean pressure gradient; SAVR, surgical AVR; TAVI, transcatheter aortic valve implantation; Vmax, maximum velocity. (Reproduced with permission from CM Otto et al: 2020 AHA/ACC Guideline for management of patients with valvular heart disease: A report of the American College of Cardiology/American Heart Association Task Force on Practice Guidelines. Circulation 143(5):e72, 2021.)</figcaption>
+    <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Go left if the patient has symptoms due to AS and right if not. On the left, every route ends at AVR (SAVR or TAVI) with Class 1. On the right, the strength of the recommendation falls as the trigger gets softer: Class 1 for EF below 50% or other cardiac surgery, Class 2a for an abnormal exercise test or for Vmax ≥5 m/s, BNP above 3 times normal or rapid progression with low surgical risk, Class 2b for a fall in EF to below 60% on 3 serial studies or stage B with other cardiac surgery. Class 1 should be performed; Class 2a is reasonable; Class 2b may be considered.</p></aside>
+    </figure>
+
+<div class="widget" id="w-referral">
+  <div class="w-head"><span class="w-badge">Next step</span><h4>Referral for AVR: choose the next step (Figure 272-4)</h4></div>
+  <div class="w-body"><p class="w-note">Eleven patients, each described by symptoms, stage, Vmax, EF, BNP, exercise test and surgical risk. Choose the recommendation Figure 272-4 gives.</p></div>
+</div>
+    <h4>SURGICAL TREATMENT</h4>
+<p>Asymptomatic patients with calcific AS and severe obstruction should be followed carefully for the development of symptoms and for evidence of deteriorating LV function on serial echocardiography.</p>
+<aside class="callout key"><p class="callout-title">Operation is indicated</p><p>Operation is indicated in patients with severe AS (valve area &lt;1 cm<sup>2</sup> or 0.6 cm<sup>2</sup>/m<sup>2</sup> body surface area) who are symptomatic, those who exhibit LV systolic dysfunction (EF &lt;50%), and those with AS due to BAV disease and an aneurysmal root or ascending aorta (maximal dimension &gt;5.5 cm).</p></aside>
+<div class="reveal" data-q="A patient has AS due to bicuspid valve disease and an aneurysmal ascending aorta. At what diameter is operation indicated, and when does the threshold drop?">
+<p>Operation is indicated at a maximal dimension &gt;5.5 cm. Operation for aneurysm disease is recommended at smaller aortic diameters (4.5–5.0 cm) for patients with a family history of an aortic catastrophe and for patients who exhibit rapid aneurysm growth (&gt;0.5 cm/year).</p>
+</div>
+<aside class="callout pearl"><p class="callout-title">With coronary surgery</p><p>Patients with asymptomatic moderate or severe AS who are referred for coronary artery bypass grafting surgery should also have AVR.</p></aside>
+<div class="widget" id="w-aorta">
+  <div class="w-head"><span class="w-badge">Case decision</span><h4>Aortic dimension and concomitant surgery: operate or not?</h4></div>
+  <div class="w-body"><p class="w-note">Five short cases on the aorta and on coronary bypass. Decide whether operation is indicated.</p></div>
+</div>
+<p class="lead-label">Risk and outcomes of surgical AVR</p>
+<div class="stats"><div class="stat"><span class="n">~80%</span><span class="l">of symptomatic severe AS patients referred for surgery are low risk</span></div><div class="stat"><span class="n">95%</span><span class="l">5-year survival after isolated SAVR, low-risk, mean age 74 (STS 2023)</span></div><div class="stat"><span class="n">85–90%</span><span class="l">8-year survival after isolated SAVR, low surgical risk, mean age 74</span></div></div>
+<ul><li>The majority (~80%) of patients with symptomatic severe AS referred for surgery are considered low risk for perioperative death or major complication.</li><li>Operative risk increases as a function of age, comorbidities, and the need for concomitant aortic or other heart valve surgery or coronary artery bypass grafting.</li><li>A 2023 analysis from the STS Adult Cardiac Surgery Database reported a 5-year survival rate of 95% following isolated surgical AVR (SAVR) in low-risk AS patients of mean age 74 years.</li><li>The 8-year survival rate of older adult (mean age 74), low surgical risk patients following isolated SAVR is 85–90%.</li></ul>
+<p class="lead-label">The asymptomatic patient</p>
+<p>The indications for SAVR in the asymptomatic patient have been the subject of intense debate, as surgical outcomes in selected patients have continued to improve.</p>
+<div class="reveal" data-q="Before you open it: in an asymptomatic patient with severe AS, which findings make surgery reasonable? Try to name five relative indications.">
+<p>Relative indications for which surgery is reasonable include:</p>
+<ul><li>an abnormal response to treadmill exercise;</li><li>rapid progression of AS, especially when urgent access to medical care might be compromised;</li><li>very severe AS, defined by an aortic valve jet velocity &gt;5 m/s or mean gradient &gt;60 mmHg;</li><li>excessive LV hypertrophy in the absence of systemic hypertension;</li><li>a brain natriuretic peptide level &gt;3 times the upper reference limit, with low surgical risk.</li></ul>
+</div>
+<div class="reveal" data-q="Why is it worth sending an asymptomatic patient with severe AS for exercise testing?">
+<p>Exercise testing can be safely performed in asymptomatic patients, as many as one-third of whom will show signs of functional impairment.</p>
+</div>
+<div class="compare"><div><h4>Very severe AS, small RCT</h4><p>In a small randomized controlled trial (RCT) of early surgery versus conservative care for asymptomatic patients with very severe AS (defined by a transaortic valve jet velocity ≥4.5 m/s, mean gradient ≥50 mmHg, or aortic valve area ≤0.75 cm<sup>2</sup>), the rate of operative death or death from cardiovascular causes during follow-up was reduced with early surgery.</p></div><div><h4>Lesser degrees of AS, another RCT</h4><p>In another randomized trial of early surgery versus conservative care for asymptomatic patients with lesser degrees of AS (jet velocity ≥4 m/s, mean gradient ≥40 mmHg, aortic valve areas ≤1.0 cm<sup>2</sup>) and normal LV systolic function, early surgery resulted in a significant reduction in a composite endpoint of death, MI, stroke, and heart failure hospitalization.</p></div></div>
+<div class="reveal" data-q="In the small RCT of very severe asymptomatic AS, what happened to the patients left on conservative care? Estimate their sudden-death risk before you reveal.">
+<p>In the conservative care group, the cumulative incidence of sudden death was 4% at 4 years and 14% at 8 years.</p>
+</div>
+<p class="lead-label">Timing, and the flow and gradient patterns</p>
+<aside class="callout key"><p class="callout-title">Timing</p><p>Operation should be carried out promptly (1–3 months) after symptom onset.</p></aside>
+<div class="tabs">
+<div class="tab" data-label="Normal flow, high gradient"><h4>Normal flow, high gradient</h4><p>Clinical decision-making is straightforward for patients with normal-flow (&gt;35 mL/m<sup>2</sup>), high-gradient (≥40 mmHg) severe AS.</p></div>
+<div class="tab" data-label="Low flow, reduced LVEF"><h4>Low flow, low gradient, reduced LVEF</h4><p>In patients with low-flow, low-gradient severe AS with reduced LVEF, perioperative mortality rates are high (15–20%), and evidence of LV dysfunction usually persists even after a technically successful operation.</p><p>Long-term postoperative survival correlates with preoperative LV function.</p><p>Patients in this high surgical risk group are treated with TAVI whenever feasible (see below), but robust data from RCTs in this subpopulation of severe AS patients are lacking.</p></div>
+<div class="tab" data-label="Low flow, normal LVEF"><h4>Low flow, low gradient, normal LVEF (“paradoxical”)</h4><p>The management of patients with low-flow, low-gradient severe AS with normal LVEF is also challenging.</p><p>Outcomes are improved with surgery or TAVI compared with conservative care for symptomatic patients with this type of “paradoxical” low-flow AS, but more research is needed to guide therapeutic decision-making for individual patients.</p></div>
+</div>
+<div class="reveal" data-q="In low-flow, low-gradient severe AS with reduced LVEF the perioperative mortality is high and LV dysfunction usually persists. Why is valve replacement still usually advised, and in whom is it most compelling?">
+<p>Nonetheless, in view of the even worse prognosis of such patients when they are treated medically, there is usually little choice but to advise valve replacement, especially in patients in whom flow reserve can be demonstrated by dobutamine stress echocardiography (defined by a ≥20% increase in stroke volume after dobutamine challenge).</p>
+</div>
+<aside class="callout pearl"><p class="callout-title">AS and CAD together</p><p>In patients in whom severe AS and CAD coexist, relief of the AS and revascularization may sometimes result in striking clinical and hemodynamic improvement.</p></aside>
+<div class="reveal" data-q="An 86-year-old with symptomatic severe calcific AS is told she is “too old for surgery”. Is age alone a contraindication to SAVR? What should be assessed instead, and who decides if she is not at low operative risk?">
+<p>Age alone is not a contraindication to SAVR for AS. Hepatic, renal and pulmonary function, the preoperative clinical and hemodynamic state, and frailty are assessed; a multidisciplinary heart team decides for patients who are not at low operative risk (details below).</p>
+</div>
+<p class="lead-label">Assessing the patient before AVR</p>
+<ol class="steps"><li><b>Organ function</b>Because many patients with calcific AS are elderly, particular attention must be directed to the adequacy of hepatic, renal, and pulmonary function before AVR is recommended.</li><li><b>Age</b>Age alone is not a contraindication to SAVR for AS.</li><li><b>Clinical and hemodynamic state</b>The perioperative mortality rate depends to a substantial extent on the patient’s preoperative clinical and hemodynamic state.</li><li><b>Frailty</b>Assessment of frailty is a critical component of preprocedural evaluation.</li><li><b>Who decides</b>Treatment decisions for AS patients who are not at low operative risk are made by a multidisciplinary heart team with representation from general cardiology, interventional cardiology, multimodality imaging, cardiac surgery, and other subspecialties as needed, including geriatrics.</li></ol>
+<p class="lead-label">Choosing the prosthesis</p>
+<p>Recommendations regarding the type of valve prosthesis (biological or mechanical) must weigh the trade-offs between limited bioprosthetic valve durability and the risks of thromboembolism and bleeding with a mechanical valve and are heavily influenced by patient age, expected longevity, and individual preferences.</p>
+<div class="reveal" data-q="Match each prosthesis to its trade-off. Which risk comes with a biological valve, which with a mechanical valve, and above what age are bioprostheses generally favored?">
+<div class="compare"><div><h4>Biological (bioprosthetic)</h4><ul><li>Bioprostheses are generally favored for patients age &gt;65 years.</li><li>Limited valve durability is the trade-off.</li></ul></div><div><h4>Mechanical</h4><ul><li>The trade-off is the risk of thromboembolism and bleeding.</li><li>Treatment with vitamin K antagonists is involved (see the failure rates below).</li></ul></div></div>
+</div>
+<div class="reveal" data-q="A 58-year-old with severe calcific AS asks whether to choose a tissue or a mechanical valve. What does the book say about younger patients, and what trend does it describe?">
+<p>Shared decision-making with younger patients must be individualized, although increasing numbers of patients age &lt;65 now opt for a biological valve replacement.</p>
+</div>
+<p>Approximately 10–20% of bioprosthetic valves evidence primary valve failure by 15 years, requiring re-replacement (or valve-in-valve TAVI, see below), and an approximately equal percentage of patients with mechanical prostheses develop hemorrhagic complications as a consequence of treatment with vitamin K antagonists.</p>
+<aside class="callout evidence"><p class="callout-title">Observational data</p><p>In a large observational study of patients who underwent SAVR in California between 1996 and 2013, receipt of a biological versus a mechanical prosthesis in patients &lt;55 years old was associated with an excess hazard of death over 15 years of follow-up.</p></aside>
+<p>Homograft AVR is usually reserved for patients with aortic valve endocarditis.</p>
+<aside class="callout def"><p class="callout-title">Ross procedure</p><p>The Ross procedure involves replacement of the diseased aortic valve with the autologous pulmonic valve and implantation of a homograft in the native pulmonic position.</p><p>It is a technically complex procedure that may be considered in selected young or middle-aged adult patients when surgical and institutional expertise are available.</p><p>Late postoperative complications include aortic root dilation, AR, and pulmonary homograft stenosis.</p></aside>
+    <h4>PERCUTANEOUS AORTIC BALLOON VALVULOPLASTY</h4>
+<p>This procedure is preferable to operation in many children and young adults with congenital, noncalcific AS (Chap. 280).</p>
+<div class="reveal" data-q="Why is balloon valvuloplasty not recommended as definitive therapy in adults with severe calcific AS, and what use remains for it?">
+<p>It is not recommended as definitive therapy in adults with severe calcific AS because of a very high restenosis rate (80% within 1 year) and the risk of procedural complications, although on occasion, it has been used successfully as a bridge to operation or TAVI in patients with severe LV dysfunction and shock.</p>
+</div>
+<p>It is performed routinely as part of the TAVI procedure (see below).</p>
+    <h4>TRANSCATHETER AORTIC VALVE IMPLANTATION</h4>
+<aside class="callout key"><p class="callout-title">Where TAVI stands</p><p>TAVI surpassed SAVR for treatment of isolated AS in the United States in 2016 and is now available to symptomatic patients across the entire surgical risk spectrum (prohibitive, high, intermediate, and low) on the basis of the favorable results observed in a series of landmark RCTs reported over the past decade.</p></aside>
+<p>The results of a randomized trial of TAVI versus conventional care in asymptomatic AS patients will be released around 2024–2025.</p>
+<div class="tabs">
+<div class="tab" data-label="Two valves"><h4>Two valve systems</h4><p>TAVI is most commonly performed using one of two systems, a balloon-expandable valve (BEV) or a self-expanding valve (SEV), both of which incorporate a pericardial bioprosthesis (Fig. 272-5A, B).</p></div>
+<div class="tab" data-label="Access route"><h4>Access route</h4><p>TAVI is most frequently undertaken via the transfemoral route, although trans-LV apical, subclavian, carotid, and ascending aortic routes have been used.</p><p>Nonfemoral access is associated with higher complication rates.</p></div>
+<div class="tab" data-label="Procedure"><h4>First step and success</h4><p>Aortic balloon valvuloplasty under rapid RV (or LV) pacing is performed as a first step to create an orifice of sufficient size for the prosthesis.</p><p>Procedural success rates exceed 95% in appropriately selected patients.</p></div>
+</div>
+<div class="reveal" data-q="Predict: in low surgical risk patients with symptomatic severe AS, how did TAVI compare with SAVR in randomized trials followed for 4–5 years?">
+<p>Among low surgical risk patients with symptomatic severe AS, randomized trials with follow-up through 4–5 years have demonstrated similar valve performance and clinical outcomes for SAVR versus TAVI using either a BEV or SEV platform (Fig. 272-6).</p>
+</div>
+    <figure class="fig" id="fig-272-6">
+      <img src="../assets/img/ch272/fig272-6.png" alt="A Kaplan-Meier plot of &quot;All-cause mortality or disabling stroke&quot; (y-axis 0–25%) against &quot;Months since procedure&quot; (x-axis 0–48), with a blue SE TAVR curve and a red SAVR curve that separate progressively; year-by-year percentages with differences are printed above the curves, and a box at top right gives HR = 0.74 (95% CI 0.54–1.00) and log-rank p = 0.05. Numbers at risk appear beneath the x-axis (SE TAVR 730, 592; SAVR 684, 505)." width="728" height="429">
+      <figcaption><b>Figure 272-6</b> Four-year cumulative incidence of all-cause mortality or disabling stroke for low surgical risk aortic stenosis patients assigned to self-expanding transcatheter aortic valve implantation (SE-TAVR; n = 730) or surgical aortic valve replacement (SAVR; n = 684). In this study, TAVR was noninferior to SAVR and marginally superior to SAVR for the combined endpoint. (Reproduced with permission from JK Forrest et al: 4-year outcomes of patients with aortic stenosis in the EVOLUT low risk trial. J Am Coll Cardiol 82:2163, 2023.)</figcaption>
+    <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>The blue self-expanding-valve (SE TAVR) curve stays below the red SAVR curve at every year, so fewer SE TAVR patients had death from any cause or a disabling stroke. Values printed in the figure at 1, 2, 3 and 4 years: SAVR 4.3%, 6.3%, 10.3%, 14.1% against SE TAVR 2.5%, 4.3%, 7.4%, 10.7%, with differences of −1.8%, −2.0%, −2.9% and −3.4%. The box gives HR = 0.74 (95% CI 0.54–1.00), log-rank p = 0.05; the caption reads this as noninferior and marginally superior.</p></aside>
+    </figure>
+
+    <figure class="fig" id="fig-272-5">
+      <img src="../assets/img/ch272/fig272-5.png" alt="Two product photographs of transcatheter valves on their delivery systems, labelled A (upper) and B (lower). Panel A shows a balloon-expandable valve mounted on a blue delivery catheter, with the inflated balloon inside the valve frame and the artwork lettering B (inflated balloon), V (valve), and N (nose cone); panel B shows a self-expanding wire-framed valve partly deployed from a catheter, with the pericardial leaflets visible inside the frame and a tapered nose cone at the tip." width="740" height="1556">
+      <figcaption><b>Figure 272-5</b> Balloon-expandable (A) and self-expanding (B) valves for transcatheter aortic valve replacement (TAVR). B, inflated balloon; N, nose cone; V, valve. (Part A, courtesy of Edwards Lifesciences, Irvine, CA; with permission. NovaFlex+ is a trademark of Edwards Lifesciences Corporation. Part B, © Medtronic, Inc. 2015. Medtronic CoreValve Transcatheter Aortic Valve. CoreValve is a registered trademark of Medtronic, Inc.)</figcaption>
+    <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Panel A is the balloon-expandable valve: the inflated balloon (B) sits inside the valve (V), with the nose cone (N) at the tip of the catheter. Panel B is the self-expanding valve, shown partly deployed from its delivery catheter. Both incorporate a pericardial bioprosthesis.</p></aside>
+    </figure>
+
+<p>Outcomes achieved with TAVI technology have been very favorable and have allowed the extension of AVR to groups of patients previously considered poor candidates for conventional surgery.</p>
+<div class="reveal" data-q="Even with TAVI extending AVR to many patients once thought poor surgical candidates, who may still not be candidates, and who decides?">
+<p>Nevertheless, some prohibitive or high surgical risk patients are not candidates for this procedure because their comorbidity profile, frailty, and expected longevity would make its undertaking inappropriate. The heart team is specifically charged with making challenging decisions of this nature.</p>
+</div>
+<p>The use of these devices for treatment of patients with structural deterioration of bioprosthetic aortic valves (valve-in-valve TAVI), as an alternative to reoperative valve replacement, has increased sharply over the past 5 years.</p>
+<p>The technology has also been increasingly applied to selected BAV patients despite the fact that patients with this anatomy were excluded from the landmark RCTs.</p>
+    <figure class="fig" id="fig-272-7">
+      <img src="../assets/img/ch272/fig272-7.png" alt="Decision flowchart starting with shared decision making and a bioprosthetic valve, then the question: indication for AVR and anatomy suitable for TF TAVI? No leads to SAVR Class 1. Yes splits by age: under 65 gives SAVR Class 1; 65 to 80 gives SAVR Class 1 and TF TAVI Class 1; over 80 gives TF TAVI Class 1 and SAVR Class 2a. A legend at top right keys Class 1, Class 2a and Class 2b." width="734" height="534">
+      <figcaption><b>Figure 272-7</b> Suggested decision-making algorithm for the elective choice of transcatheter aortic valve implantation (TAVI) versus surgical aortic valve replacement (SAVR) for aortic stenosis patients with an indication for valve intervention. The pathway emphasizes the premium placed on transfemoral (TF) TAVI access and the age-related differences in recommendations. Patients younger than age 65 are recommended to undergo SAVR given the paucity of prospective randomized data on intermediate- and long-term TAVI outcomes for individuals younger than age 70. AVR, aortic valve replacement. (Reproduced and abridged with permission from CM Otto et al: 2020 AHA/ACC Guideline for management of patients with valvular heart disease: A report of the American College of Cardiology/ American Heart Association Task Force on Practice Guidelines. Circulation 143:e72, 2021.)</figcaption>
+    <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Start at the top and ask one question: is there an indication for AVR and is the anatomy suitable for transfemoral TAVI? If not, SAVR. If yes, follow the age: under 65, SAVR; 65 to 80, either (both Class 1); over 80, TF TAVI first (Class 1) with SAVR as Class 2a. Try it in the pathway tool below.</p></aside>
+    </figure>
+
+<p class="lead-label">TAVI against SAVR</p>
+<p>Compared with SAVR, transfemoral TAVI results in fewer periprocedural deaths and confers lower risks of strokes, major bleeding, and AF. Hospital lengths of stay are significantly shorter and return to normal activity more rapid with TAVI.</p>
+<div class="reveal" data-q="TAVI wins on death, stroke, bleeding, AF and length of stay. Which four outcomes are lower with SAVR? Think about a frame left in the annulus and a large catheter in the femoral artery.">
+<p>Rates of permanent pacemaker use, perivalvular AR, bioprosthetic leaflet thrombosis, and vascular complications are lower with SAVR.</p>
+</div>
+<p>The choice between TAVI versus SAVR for patients with trileaflet AS who prefer a biological prosthesis rests on several clinical, imaging, and technical considerations (Fig. 272-7 and Table 272-3).</p>
+<div class="reveal" data-q="A 62-year-old with trileaflet calcific AS and good femoral access asks for TAVI because of the shorter stay. What does the book recommend, and why?">
+<p>Because there are scant RCT data on TAVI outcomes in patients &lt;65 years, SAVR is recommended in this age group.</p>
+</div>
+<p>Aortic valve/root anatomy, as well as the extent, severity, and distribution of calcium, and the distance of the coronary arteries from the plane of the annulus, may dictate a surgical approach, as could the need to perform a concomitant procedure such as ascending aortic replacement.</p>
+<aside class="callout pitfall"><p class="callout-title">Access matters</p><p>Lastly, inability to achieve transfemoral access is a relative impediment to TAVI given the higher complication rates observed when this procedure is undertaken from other vascular access sites.</p></aside>
+<div class="widget" id="w-path">
+  <div class="w-head"><span class="w-badge">Pathway tool</span><h4>Figure 272-7: TAVI or SAVR by age and access</h4></div>
+  <div class="w-body"><p class="w-note">Set whether there is an indication for AVR and anatomy suitable for transfemoral TAVI, then the patient’s age. The tool gives the recommendation and class from Figure 272-7.</p></div>
+</div>
+<aside class="callout note fig-explain"><p class="callout-title">How to read Table 272-3</p><p>Read across each row: the first column is the factor, then the factors that favor SAVR, favor TAVI, or favor palliation. An empty cell means the book lists nothing in that column for that row. Footnotes a, b and c sit under the table.</p></aside>
+    <div class="table-block" id="table-272-3">
+      <p class="table-cap"><span class="t-label">Table 272-3</span><span class="t-title">Factors Favoring SAVR, TAVI, or Palliative Care in Patients with Aortic Stenosis</span></p>
+      <table class="data">
+      <thead>
+      <tr><th scope="col"></th><th scope="col">FAVORS SAVR</th><th scope="col">FAVORS TAVI</th><th scope="col">FAVORS PALLIATION</th></tr>
+      </thead>
+      <tbody>
+      <tr><th scope="row">Age/life expectancy<sup>a</sup></th><td>Younger age/longer life expectancy</td><td>Older age/fewer expected remaining years of life</td><td>Limited life expectancy</td></tr>
+      <tr><th scope="row">Valve anatomy</th><td>Bicuspid aortic valve<br>Subaortic (LVOT) calcification<br>Rheumatic valve disease<br>Small or large aortic annulus<sup>b</sup></td><td>Calcific trileaflet AS</td><td></td></tr>
+      <tr><th scope="row">Prosthetic valve preference</th><td>Mechanical or surgical bioprosthetic valve preferred<br>Concern for patient-prosthesis mismatch (annular enlargement might be considered)</td><td>Bioprosthetic valve preferred<br>Favorable ratio of life expectancy to valve durability<br>TAVI provides larger valve area than same-sized SAVR</td><td></td></tr>
+      <tr><th scope="row">Concurrent cardiac conditions</th><td>Aortic dilation<sup>c</sup><br>Severe primary MR<br>Severe CAD requiring bypass grafting<br>Septal hypertrophy requiring myectomy<br>Atrial fibrillation</td><td>Severe calcification of the ascending aorta (“porcelain” aorta)</td><td>Irreversible severe LV systolic dysfunction<br>Severe MR due to annular calcification</td></tr>
+      <tr><th scope="row">Noncardiac conditions</th><td></td><td>Severe lung, liver, or renal disease<br>Mobility issues (high risk for sternotomy)</td><td>Symptoms likely due to noncardiac conditions<br>Severe dementia<br>Moderate to severe involvement of 2 or more other organ systems</td></tr>
+      <tr><th scope="row">Frailty</th><td>Not frail or few frailty measures</td><td>Frailty likely to improve after TAVI</td><td>Severe frailty unlikely to improve after TAVI</td></tr>
+      <tr><th scope="row">Estimated risk of SAVR or TAVI</th><td>SAVR risk low<br>TAVI risk high</td><td>TAVI risk low to medium<br>SAVR risk high to prohibitive</td><td>Prohibitive SAVR risk (&gt;15%) or post-TAVI life expectancy &lt;1 year</td></tr>
+      <tr><th scope="row">Procedure-specific impediments</th><td>Valve anatomy, annular size, or low coronary ostial height precludes TAVI<br>Vascular access does not allow transfemoral TAVI</td><td>Previous cardiac surgery with at-risk coronary grafts<br>Previous chest irradiation</td><td>Valve anatomy, annular size, or coronary ostial height precludes TAVI<br>Vascular access does not allow transfemoral TAVI</td></tr>
+      <tr><th scope="row">Goals of care and patient preferences and values</th><td>Less uncertainty about valve durability<br>Avoid repeat intervention<br>Lower risk of permanent pacer<br>Life prolongation<br>Symptom relief<br>Improved long-term exercise capacity and QOL<br>Avoid vascular complications<br>Accepts longer hospital stay, pain in recovery period</td><td>Accepts uncertainty about valve durability and possible repeat intervention<br>Higher risk of permanent pacer<br>Life prolongation<br>Symptom relief<br>Improved exercise capacity and QOL<br>Prefers shorter hospital stay, less postprocedure pain</td><td>Life prolongation not an important goal<br>Avoid futile or unnecessary diagnostic or therapeutic procedures<br>Avoid procedural stroke risk<br>Avoid possibility of cardiac pacer</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>Data on bioprosthetic valve durability are more robust for SAVR valves than for TAVI valves. Mechanical valves are very durable but require lifelong anticoagulation. Choice of prosthesis is a shared decision-making process accounting for individual patient values and preferences. <sup>b</sup>Surgical root enlargement can be performed at time of SAVR to allow a use of a larger prosthesis and reduce the occurrence of prosthesis-patient mismatch. <sup>c</sup>Aortic root or ascending aortic enlargement may require surgical correction at time of SAVR. Abbreviations: AS, aortic stenosis; CAD, coronary artery disease; LV, left ventricular; LVOT, left ventricular outflow tract; MR, mitral regurgitation; QOL, quality of life; SAVR, surgical aortic valve replacement; TAVI, transcatheter aortic valve implantation. Source: Reproduced with permission from CR Burke et al: Goals of care in patients with severe aortic stenosis. Eur Heart J 41:929, 2020.</p>
+    </div>
+
+<div class="reveal" data-q="Table 272-3: in the estimated-risk row, what combination favors palliation rather than either procedure?">
+<p>Prohibitive SAVR risk (&gt;15%) or post-TAVI life expectancy &lt;1 year.</p>
+</div>
+<div class="widget" id="w-factors">
+  <div class="w-head"><span class="w-badge">Sorter</span><h4>Table 272-3: SAVR, TAVI or palliation?</h4></div>
+  <div class="w-body"><p class="w-note">Seventeen factors from Table 272-3. Choose the column each belongs to; feedback names the row it comes from.</p></div>
+</div>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Banovic M et al: Aortic valve replacement versus conservative treatment in asymptomatic severe aortic stenosis: The AVATAR trial. Circulation 145:648, 2022.</li>
+      <li>Carapetis JR et al: Acute rheumatic fever and rheumatic heart disease. Nat Rev Dis Primers 2:15084, 2016.</li>
+      <li>Forrest JK et al: 4-year outcomes of patients with aortic stenosis in the EVOLUT low risk trial. J Am Coll Cardiol 82:2163, 2023.</li>
+      <li>Kang D-H et al: Early surgery or conservative care for asymptomatic aortic stenosis. N Engl J Med 382:111, 2020.</li>
+      <li>Lindman B et al: Calcific aortic stenosis. Nat Rev Dis Primers 2:16006, 2016.</li>
+      <li>Mack MJ et al: Transcatheter aortic valve replacement in low-risk patients at 5 years. N Engl J Med 389:1949, 2023.</li>
+      <li>Mensah GA et al: Global burden of cardiovascular diseases and risks, 1990-2022. J Am Coll Cardiol 82:2350, 2023.</li>
+      <li>Otto CM et al: 2020 AHA/ACC Guideline for management of patients with valvular heart disease: A report of the American College of Cardiology/American Heart Association Task Force on Practice Guidelines. Circulation 143:e72, 2021.</li>
+      <li>Siontis GCM et al: Transcatheter aortic valve implantation versus surgical aortic valve replacement for treatment of symptomatic severe aortic stenosis: An updated meta-analysis. Eur Heart J 40:3143, 2019.</li>
+      <li>Thourani VH: Survival after surgical aortic valve replacement in low-risk patients: A contemporary trial benchmark. Ann Thor Surg 117:106, 2024.</li>
+      <li>Tsao CW et al: Heart disease and stroke statistics–2023 update. A report from the American Heart Association. Circulation 147:e93, 2023.</li>
+      <li>Watkins DA et al: Global, regional, and national burden of rheumatic heart disease, 1990-2015. N Engl J Med 377:713, 2017.</li>
+      <li>Zühlke L et al: Clinical outcomes in 3343 children and adults with rheumatic heart disease from 14 low- and middle-income countries: Two-year follow-up of the global Rheumatic Heart Disease Registry (the REMEDY Study). Circulation 134:1456, 2016.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · TREATMENT">
+[
+ {
+  "q": "Which activities should be avoided in severe AS, even if asymptomatic?",
+  "a": "Strenuous physical activity and competitive sports (severe AS: valve area &lt;1 cm²)."
+ },
+ {
+  "q": "Why avoid dehydration and hypovolemia in AS?",
+  "a": "To protect against a significant reduction in CO."
+ },
+ {
+  "q": "Are beta blockers and ACE inhibitors safe in asymptomatic AS?",
+  "a": "Generally yes, in asymptomatic patients with preserved LV systolic function."
+ },
+ {
+  "q": "Why does blood pressure control matter in AS?",
+  "a": "To attenuate the deleterious pathophysiologic effects of two resistance circuits (valve, arterial circulation) in series."
+ },
+ {
+  "q": "Do statins or RAAS inhibitors slow AS progression?",
+  "a": "No. Statin use should be driven by primary and secondary prevention of ASCVD events."
+ },
+ {
+  "q": "When is endocarditis prophylaxis needed in AS?",
+  "a": "Only in AS patients with a prior history of endocarditis."
+ },
+ {
+  "q": "Operation is indicated in severe AS in which three situations?",
+  "a": "Symptomatic; LV systolic dysfunction (EF &lt;50%); AS due to BAV disease with an aneurysmal root or ascending aorta (maximal dimension &gt;5.5 cm)."
+ },
+ {
+  "q": "What valve area defines severe AS for operation?",
+  "a": "&lt;1 cm² or 0.6 cm²/m² body surface area."
+ },
+ {
+  "q": "At what smaller aortic diameters is operation for aneurysm recommended, and for whom?",
+  "a": "4.5–5.0 cm, for a family history of an aortic catastrophe or rapid aneurysm growth (&gt;0.5 cm/year)."
+ },
+ {
+  "q": "Asymptomatic moderate or severe AS and the patient is going for CABG: what else?",
+  "a": "They should also have AVR."
+ },
+ {
+  "q": "Relative indications for surgery in the asymptomatic patient?",
+  "a": "Abnormal treadmill response; rapid progression; very severe AS (jet velocity &gt;5 m/s or mean gradient &gt;60 mmHg); excessive LV hypertrophy without hypertension; BNP &gt;3 times the upper reference limit with low surgical risk."
+ },
+ {
+  "q": "What is 'very severe AS' in the small RCT of early surgery?",
+  "a": "Transaortic jet velocity ≥4.5 m/s, mean gradient ≥50 mmHg, or aortic valve area ≤0.75 cm²."
+ },
+ {
+  "q": "What did the conservative care group show in that RCT?",
+  "a": "Cumulative incidence of sudden death 4% at 4 years and 14% at 8 years; early surgery reduced operative death or cardiovascular death."
+ },
+ {
+  "q": "How soon after symptom onset should operation be carried out?",
+  "a": "Promptly: 1–3 months."
+ },
+ {
+  "q": "Normal-flow, high-gradient severe AS: what values?",
+  "a": "Normal flow &gt;35 mL/m²; high gradient ≥40 mmHg. Clinical decision-making is straightforward."
+ },
+ {
+  "q": "Low-flow, low-gradient severe AS with reduced LVEF: perioperative mortality?",
+  "a": "High, 15–20%; LV dysfunction usually persists and long-term survival correlates with preoperative LV function."
+ },
+ {
+  "q": "How is flow reserve shown on dobutamine stress echo?",
+  "a": "A ≥20% increase in stroke volume after dobutamine challenge."
+ },
+ {
+  "q": "How are high-risk, low-flow, low-gradient patients with reduced LVEF treated?",
+  "a": "With TAVI whenever feasible, though robust RCT data are lacking."
+ },
+ {
+  "q": "Which prosthesis is generally favored for patients older than 65?",
+  "a": "A bioprosthesis."
+ },
+ {
+  "q": "Failure rates of bioprosthetic vs mechanical valves at 15 years?",
+  "a": "About 10–20% of bioprosthetic valves show primary failure by 15 years; an approximately equal percentage of mechanical valve patients have hemorrhagic complications on vitamin K antagonists."
+ },
+ {
+  "q": "When is homograft AVR usually used?",
+  "a": "Usually reserved for patients with aortic valve endocarditis."
+ },
+ {
+  "q": "What is the Ross procedure?",
+  "a": "Diseased aortic valve replaced by the autologous pulmonic valve, with a homograft in the native pulmonic position; late complications: aortic root dilation, AR, pulmonary homograft stenosis."
+ },
+ {
+  "q": "Restenosis rate after balloon valvuloplasty in adults with calcific AS?",
+  "a": "80% within 1 year, so it is not definitive; it can be a bridge to operation or TAVI in LV dysfunction and shock."
+ },
+ {
+  "q": "Which two TAVI valve systems exist?",
+  "a": "Balloon-expandable valve (BEV) and self-expanding valve (SEV), both with a pericardial bioprosthesis."
+ },
+ {
+  "q": "What does the Figure 272-6 trial show?",
+  "a": "Low-risk patients: SE TAVR was noninferior and marginally superior to SAVR for 4-year death or disabling stroke (HR 0.74, 95% CI 0.54–1.00, p = 0.05)."
+ },
+ {
+  "q": "What does TAVI do better than SAVR, and what does SAVR do better?",
+  "a": "TAVI: fewer periprocedural deaths, strokes, major bleeding, AF, shorter stay. SAVR: fewer pacemakers, perivalvular AR, leaflet thrombosis, vascular complications."
+ },
+ {
+  "q": "Figure 272-7: which choices by age when TF TAVI is suitable?",
+  "a": "&lt;65: SAVR (1). 65 to 80: SAVR (1) and TF TAVI (1). &gt;80: TF TAVI (1) and SAVR (2a). Anatomy not suitable for TF TAVI (the “No” branch): SAVR (1)."
+ },
+ {
+  "q": "What threshold of SAVR risk favors palliation in Table 272-3?",
+  "a": "Prohibitive SAVR risk (&gt;15%) or post-TAVI life expectancy &lt;1 year."
+ }
+]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · TREATMENT">
+[
+ {
+  "q": "A 70-year-old with severe AS and hypertension has no symptoms and an EF of 60%. Which statement about drugs is correct?",
+  "options": [
+   "A statin will slow valve progression",
+   "An ACE inhibitor is contraindicated",
+   "A beta blocker or ACE inhibitor is generally safe",
+   "All patients need endocarditis prophylaxis"
+  ],
+  "answer": 2,
+  "explain": "Beta blockers and ACE inhibitors are generally safe with preserved LV systolic function. Statins and RAAS inhibitors do not slow progression, and prophylaxis is only for a prior history of endocarditis."
+ },
+ {
+  "q": "An asymptomatic patient has severe AS with Vmax 4.4 m/s and an LVEF of 45%. What does Figure 272-4 recommend?",
+  "options": [
+   "AVR (SAVR or TAVI), Class 1",
+   "Follow with echocardiography only",
+   "SAVR, Class 2b",
+   "SAVR, Class 2a"
+  ],
+  "answer": 0,
+  "explain": "LVEF &lt;50% in asymptomatic severe AS is a Class 1 indication for AVR. Class 2a and 2b are for the softer triggers (exercise test, Vmax ≥5 m/s, BNP, rapid progression, EF fall)."
+ },
+ {
+  "q": "Asymptomatic severe AS, Vmax 5.4 m/s, EF 62%, low surgical risk. Best answer?",
+  "options": [
+   "No intervention",
+   "AVR, Class 1",
+   "Balloon valvuloplasty as definitive therapy",
+   "SAVR, Class 2a (reasonable)"
+  ],
+  "answer": 3,
+  "explain": "Vmax ≥5 m/s with low surgical risk gives SAVR Class 2a. It is not Class 1 because there are no symptoms, EF &lt;50% or other cardiac surgery; balloon valvuloplasty is not definitive in calcific AS."
+ },
+ {
+  "q": "A man with a bicuspid valve and AS has a 4.8 cm ascending aorta and a family history of an aortic catastrophe. What applies?",
+  "options": [
+   "Wait until 5.5 cm",
+   "Operation is recommended at the smaller diameter (4.5–5.0 cm)",
+   "Aneurysm size is irrelevant to AS",
+   "Only TAVI can be used"
+  ],
+  "answer": 1,
+  "explain": "A family history of an aortic catastrophe lowers the threshold to 4.5–5.0 cm; the usual threshold in BAV disease is &gt;5.5 cm."
+ },
+ {
+  "q": "Why is valve replacement still usually advised in low-flow, low-gradient severe AS with reduced LVEF despite 15–20% perioperative mortality?",
+  "options": [
+   "Because LV dysfunction always resolves after surgery",
+   "Because RCTs prove TAVI is superior here",
+   "Because the prognosis is even worse with medical treatment",
+   "Because dobutamine testing is never needed"
+  ],
+  "answer": 2,
+  "explain": "The book states the prognosis is even worse medically. LV dysfunction usually persists after surgery and RCT data in this group are lacking; flow reserve on DSE (≥20% rise in stroke volume) strengthens the case."
+ },
+ {
+  "q": "A 62-year-old with trileaflet calcific AS and suitable femoral access wants TAVI. What does the book recommend?",
+  "options": [
+   "SAVR, because there are scant RCT data on TAVI in patients &lt;65 years",
+   "TF TAVI, Class 1",
+   "Palliative care",
+   "Either, with no difference"
+  ],
+  "answer": 0,
+  "explain": "Under age 65 the pathway in Figure 272-7 gives SAVR (1), because there are scant RCT data on TAVI outcomes in patients &lt;65 years. TF TAVI (1) is offered only from age 65, and good femoral access alone does not change that."
+ },
+ {
+  "q": "An 84-year-old with calcific trileaflet AS and transfemoral access is suitable for either procedure. What does Figure 272-7 give?",
+  "options": [
+   "SAVR (1) only",
+   "SAVR (2b) only",
+   "TF TAVI (2b)",
+   "TF TAVI (1) and SAVR (2a)"
+  ],
+  "answer": 3,
+  "explain": "Over 80, Figure 272-7 gives TF TAVI Class 1 and SAVR Class 2a. SAVR (1) is the recommendation under 65 or when the anatomy is not suitable for TF TAVI, not over 80."
+ },
+ {
+  "q": "Which factor in Table 272-3 favors SAVR rather than TAVI?",
+  "options": [
+   "Porcelain aorta",
+   "Severe CAD requiring bypass grafting",
+   "Previous chest irradiation",
+   "Mobility issues with high sternotomy risk"
+  ],
+  "answer": 1,
+  "explain": "Severe CAD requiring bypass grafting favors SAVR (with aortic dilation, severe primary MR, septal hypertrophy needing myectomy, atrial fibrillation). The other three favor TAVI."
+ },
+ {
+  "q": "Which of these is lower with SAVR than with transfemoral TAVI?",
+  "options": [
+   "Permanent pacemaker use",
+   "Periprocedural death",
+   "Stroke",
+   "Hospital length of stay"
+  ],
+  "answer": 0,
+  "explain": "Pacemaker use, perivalvular AR, leaflet thrombosis and vascular complications are lower with SAVR; the other options are better with TAVI."
+ },
+ {
+  "q": "Which prosthesis recommendation fits an otherwise suitable 72-year-old with calcific AS?",
+  "options": [
+   "Mechanical valve, always",
+   "Homograft",
+   "Bioprosthesis, generally favored for age &gt;65 years",
+   "Ross procedure"
+  ],
+  "answer": 2,
+  "explain": "Bioprostheses are generally favored for patients older than 65. Homografts are usually for endocarditis; the Ross procedure is for selected young or middle-aged adults."
+ },
+ {
+  "q": "Why is balloon valvuloplasty not definitive treatment of severe calcific AS in adults?",
+  "options": [
+   "It is contraindicated before TAVI",
+   "It worsens LV function",
+   "It cannot be performed in shock",
+   "Very high restenosis rate (80% within 1 year) and procedural risk"
+  ],
+  "answer": 3,
+  "explain": "The restenosis rate is 80% within 1 year. It can be a bridge to operation or TAVI in severe LV dysfunction and shock, and it is part of the TAVI procedure."
+ },
+ {
+  "q": "Which patient most favors palliation in Table 272-3?",
+  "options": [
+   "Bicuspid valve, age 50",
+   "Severe dementia with symptoms likely due to noncardiac conditions",
+   "Calcific trileaflet AS, age 80, frailty likely to improve after TAVI",
+   "Rheumatic valve disease"
+  ],
+  "answer": 1,
+  "explain": "Severe dementia and symptoms likely due to noncardiac conditions sit in the palliation column. Frailty likely to improve after TAVI favors TAVI."
+ }
+]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

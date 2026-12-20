@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="en" data-part="6">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 250 · Principles of Clinical Cardiac Electrophysiology — Harrison’s 22e · Part 6</title>
+<meta name="description" content="Action potentials, ion channels and conduction, the three mechanisms of tachyarrhythmia, how an arrhythmia patient is evaluated, and the drug, ablation and device treatments.">
+<meta name="theme-color" content="#f3ede1">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch250-s1.js"></script>
+<style>
+#w-ap .ap-svg, #w-wl .wl-svg { display: block; width: 100%; height: auto; max-width: 720px; margin: 6px auto; }
+#w-ap .ap-base { fill: none; stroke: var(--muted); stroke-width: 2.5; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#w-ap .ap-seg { fill: none; stroke: var(--accent); stroke-width: 5; stroke-linecap: round; opacity: 0; vector-effect: non-scaling-stroke; }
+#w-ap .ap-seg.on { opacity: 1; }
+#w-ap .ap-ecg { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#w-ap .ap-band { fill: var(--accent); opacity: 0; }
+#w-ap .ap-band.on { opacity: .14; }
+#w-ap .ap-axis { stroke: var(--widget-grid); stroke-width: 1; vector-effect: non-scaling-stroke; }
+#w-ap .ap-panel { margin: 10px 0 0; padding: 0; min-width: 0; }
+#w-ap .ap-panel div { padding: 8px 0; border-top: 1px solid var(--line); min-width: 0; }
+#w-ap .ap-panel dt { font: 600 12px/1.2 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin: 0 0 3px; }
+#w-ap .ap-panel dd { margin: 0; color: var(--ink); overflow-wrap: anywhere; }
+#w-wl .wl-ring { fill: none; stroke-width: 22; }
+#w-wl .wl-gap { stroke: var(--green); opacity: .45; }
+#w-wl .wl-wave { stroke: var(--accent); stroke-linecap: butt; }
+#w-wl .wl-spin { transform-origin: 250px 250px; }
+@media (prefers-reduced-motion: no-preference) { #w-wl .wl-spin { animation: wl-rot 6s linear infinite; } }
+@keyframes wl-rot { to { transform: rotate(360deg); } }
+#w-wl .wl-presets { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
+#w-wl .w-row { min-width: 0; }
+#w-wl .wl-read { margin: 8px 0 0; padding: 0; list-style: none; font-size: 15px; color: var(--ink-soft); }
+#w-wl .wl-read li { padding: 3px 0; }
+#w-mech-sort .sx-item, #w-tx-sort .sx-item, #w-aad-sort .sx-item { padding: 10px 0; border-bottom: 1px solid var(--line); min-width: 0; }
+#w-mech-sort .sx-item:last-child, #w-tx-sort .sx-item:last-child, #w-aad-sort .sx-item:last-child { border-bottom: 0; }
+#w-mech-sort .sx-text, #w-tx-sort .sx-text, #w-aad-sort .sx-text { margin: 0 0 8px; font-weight: 600; color: var(--ink); }
+#review .quiz-opts { grid-template-columns: minmax(0, 1fr); }
+#review .quiz-opts button { overflow-wrap: anywhere; }
+#w-test .ts-q { margin: 4px 0 10px; font-weight: 600; color: var(--ink); }
+#w-test .ts-count { font: 600 12px/1 var(--mono); letter-spacing: .06em; color: var(--muted); margin: 0 0 6px; }
+#w-test .ts-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+</style>
+</head>
+<body data-ch="250" data-section="ch250-s1" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="250">
+    <p class="eyebrow">Part 6 · Chapter 250 · Page 1 of 1</p>
+    <h1>Principles of Clinical Cardiac Electrophysiology</h1>
+    <p class="authors">Principles of Clinical Cardiac Electrophysiology · William H. Sauer, Bruce A. Koplan, Paul C. Zei</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~45 min</span>
+      <span class="chip">4 figures</span>
+      <span class="chip">2 tables</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">Every arrhythmia you will meet at the bedside is explained by one of three mechanisms (automaticity, triggered activity or reentry), and each drug, ablation or device is chosen to defeat one of them. This page builds that logic from the cardiac action potential upward and then applies it to evaluating and treating the arrhythmia patient.</p>
+    <div class="hero-trace" aria-hidden="true">
+      <svg viewBox="0 0 1200 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+        <path d="M0 44 H70 l8-9 9 9 H150 l6 2 5-24 9 52 7-40 5 10 H330 l8-10 9 10 H430 l6 2 5-24 9 52 7-40 5 10 H620 l8-10 9 10 H720 l6 2 5-24 9 52 7-40 5 10 H920 l8-10 9 10 H1020 l6 2 5-24 9 52 7-40 5 10 H1200"/>
+      </svg>
+    </div>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Relate each phase of the ventricular action potential to its ionic current and to the part of the surface ECG it produces.</li>
+    <li>Trace the normal impulse from the SA node to the Purkinje fibers and explain why AV nodal delay and Purkinje speed matter.</li>
+    <li>Classify a tachyarrhythmia as enhanced automaticity, early or delayed afterdepolarization, or reentry.</li>
+    <li>Predict how drugs that lengthen refractoriness or slow conduction change the wavelength of a reentrant circuit.</li>
+    <li>Choose the monitor, provocation test, EP study or imaging study that fits the suspected arrhythmia.</li>
+    <li>Assign antiarrhythmic drugs to Vaughan-Williams classes and match ablation and device options to the arrhythmia.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>The action potential has five phases; each is one balance of ion currents and each leaves a signature on the ECG (phase 0 QRS, phases 1–2 ST segment, phase 3 T wave).</li>
+    <li>The normal impulse starts in the SA node, is slowed in the AV node, then spreads fast through the Purkinje network (2–3 m/s versus 0.3–0.4 m/s in myocardium) so the ventricles contract together.</li>
+    <li>Tachyarrhythmias are classified by mechanism: enhanced automaticity, triggered activity (EADs in phases 2–3, DADs in phase 4) or reentry.</li>
+    <li>Reentry needs unidirectional block and slow conduction; a longer refractory period (K channel blockers) shortens the excitable gap, while slowing conduction can paradoxically promote reentry.</li>
+    <li>Evaluation begins with history and a 12-lead ECG (only about 6 s of rhythm), then monitoring, provocation, EP study and imaging chosen by the suspected arrhythmia.</li>
+    <li>Antiarrhythmic drugs have a narrow therapeutic index; catheter ablation removes a substrate, and pacemakers and ICDs treat bradyarrhythmias and prevent sudden death.</li>
+    </ol>
+  </div>
+
+    <section class="sec" id="section-3-disorders-of-rhythm">
+    <h2>Section 3 · Disorders of Rhythm</h2>
+    <p>This chapter opens Section 3. Work through it in five steps, then test yourself in the review at the end.</p>
+    <ol class="steps">
+      <li><b>The cell</b>Action potential phases, ion channels and the ECG they produce.</li>
+      <li><b>The conduction system</b>How the normal impulse travels and why repolarization runs the way it does.</li>
+      <li><b>The mechanisms</b>Automaticity, afterdepolarizations and reentry, and the treatment each implies.</li>
+      <li><b>The patient</b>History, ECG, monitoring, provocation, EP testing and imaging.</li>
+      <li><b>The treatments</b>Antiarrhythmic drugs, catheter ablation and implanted devices.</li>
+    </ol>
+    <div class="reveal" data-q="Before you read: the book sorts tachyarrhythmias into three mechanisms. Can you name them and say which part of the action potential each involves?">
+      <p>Enhanced (abnormal) automaticity, which is spontaneous depolarization in phase 4; triggered activity from afterdepolarizations, early (phases 2–3) or delayed (phase 4); and reentry, the circus movement of an impulse. Table 250-1 sets them out with their prototypical arrhythmias.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="historical-perspective">
+    <h2>Historical Perspective</h2>
+    <ol class="timeline"><li><span class="when">The field</span>Clinical cardiac electrophysiology is the subspecialty of cardiology that focuses on the study and management of heart rhythm disorders.</li><li><span class="when">>100 years ago</span>The development of the modern surface electrocardiogram (ECG) by Willem Einthoven more than 100 years ago enabled an understanding of the relationship between cardiac electrical potentials, mechanical cardiac function, and pathophysiology of cardiac arrhythmias.</li><li><span class="when">Mid-20th century</span>In the mid-twentieth century, the recording of cellular membrane currents enabled the understanding that the surface ECG represents the sum of cellular cardiac electrical activity. An understanding of cellular electrophysiology also ushered in the development of antiarrhythmic drugs utilized by cardiac electrophysiologists.</li><li><span class="when">1960s</span>The modern era of clinical cardiac electrophysiology began with the first recordings of human intracardiac electrograms in the 1960s. Initially, invasive electrophysiology studies were limited to diagnostic tools. This included serial electrophysiologic testing to evaluate arrhythmia mechanisms and evaluate arrhythmia suppression by antiarrhythmic drugs, and programmed stimulation of the ventricle for risk stratification of sudden cardiac death.</li><li><span class="when">1960s–1970s</span>In the 1960s and 1970s, cardiac surgery was the only available invasive treatment for cardiac arrhythmias.</li><li><span class="when">1980s</span>The subsequent development of radiofrequency catheter ablation in the 1980s ushered in the era of interventional cardiac electrophysiology.</li><li><span class="when">Devices</span>In addition, with the development of implanted cardiac rhythm management devices including pacemakers and defibrillators, clinical cardiac electrophysiology became a distinct medical subspecialty.</li><li><span class="when">Past 30 years</span>Developments in catheter ablation techniques, cardiac resynchronization and conduction system pacing, subcutaneous defibrillator implantation, leadless pacemaker implantation, left atrial appendage closure, and laser-assisted lead extraction have broadened the procedural aspects of the specialty over the past 30 years; however, the principles of arrhythmia patient management have remained the same.</li></ol>
+    <div class="reveal" data-q="In the 1960s and 1970s what was the only invasive treatment for arrhythmias, and what development in the 1980s opened the interventional era?">
+      <p>Cardiac surgery was the only invasive treatment; radiofrequency catheter ablation, developed in the 1980s, ushered in the era of interventional cardiac electrophysiology. Implanted pacemakers and defibrillators then made the field a distinct subspecialty.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="cellular-electrophysiology">
+    <h2>Cellular Electrophysiology</h2>
+    <p><b>The point:</b> each phase of the action potential is one balance of ion currents, and each phase has an ECG signature. Learn this map once and afterdepolarizations, long QT and the drug classes follow from it.</p>
+    <p>The cardiac action potential (AP) drives the electrophysiologic behavior of all cardiac myocytes. The AP is characterized morphologically by five distinct phases, termed phases 0–4, as shown in Fig. 250-1. Moreover, as ventricular electrophysiologic activity accounts for the QRS and T complexes of the surface ECG, each AP phase in ventricular tissues corresponds to distinct phases in the surface ECG: Phase 0, the rapid upstroke, corresponds to the QRS deflection; phases 1–2 account for the ST segment; phase 3 accounts for the T wave; while phase 4 corresponds to the segment between the end of the T wave and the subsequent QRS deflection. In addition, the P wave corresponds to atrial depolarization, while the PR interval corresponds to the time between the initiation of atrial depolarization to the initiation of ventricular depolarization, comprised (typically) for the most part by the conduction time through the atrioventricular (AV) node.</p>
+    <figure class="fig" id="fig-250-1">
+      <img src="../assets/img/ch250/fig250-1.png" alt="Two panels, A and B. A, two action-potential traces headed Ventricular AP and Atrial AP, each with phases 0–4 marked; the depolarizing currents (INa, ICa-L, INCX) and their gene/protein names sit above the traces and the repolarizing currents (IK1, Ito, IKr, IKs, IKur) and their genes below, beside vertical Depolarizing and Repolarizing labels. B, a heart diagram with its conduction regions (SA node, atrial myocardium, AV node, His bundle, bundle branches, Purkinje fibers, myocardium) and their action potentials aligned above a surface ECG marked P, QRS, and T." width="1468" height="634">
+      <figcaption><b>Figure 250-1</b> A. Cellular atrial and ventricular action potentials. Phases 0–4 are the rapid upstroke, early repolarization, plateau, late repolarization, and diastole, respectively. The ionic currents and their respective genes are shown above and below the action potentials. The currents that underlie the action potentials vary in atrial and ventricular myocytes. Potassium current (IK1) is the principal current during phase 4 and determines the resting membrane potential of the myocyte. Sodium current generates the upstroke of the action potential (phase 0); activation of Ito with inactivation of the Na current inscribes early repolarization (phase 1). The plateau (phase 2) is generated by a balance of repolarizing potassium currents and depolarizing calcium current. Inactivation of the calcium current with persistent activation of potassium currents (predominantly IKr and IKs) causes phase 3 repolarization. Currents that result in membrane depolarization are grouped at the top of the figure above the action potentials, while repolarizing currents are shown below the action potentials. B. A surface electrocardiogram (ECG) representation of sinus rhythm is shown with respective intracardiac action potentials that are active during each phase of the ECG. Each cardiac conduction region’s action potential is shown in the upper portion of the panel, with colors reflected in the ECG segment shown in the lower portion of the panel. Note that during the P wave, atrial depolarization is active. During the PR interval, the atrioventricular (AV) nodal, His, bundle branches, and Purkinje fibers are active (in sequence), although these action potentials are not discernible on the surface ECG. During the QRS interval, ventricular action potentials are active, with the QRS morphology most reflective of the sequence of ventricular tissue action potential activation. The ST segment is predominantly determined by the plateau phase 2 of the ventricular action potential. The T wave is determined largely by ventricular repolarization (phase 3), while the isoelectric segment is the result of the electrically neutral phase 4 of the ventricular action potential.</figcaption>
+    <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Panel A is a map of currents: depolarizing currents (INa, ICa-L, INCX) are grouped above the traces and repolarizing currents (IK1, Ito, IKr, IKs, IKur) below, each with its gene. In panel B, line up each conduction region’s action potential with the P wave, QRS, ST segment and T wave beneath it.</p></aside>
+    </figure>
+    <div class="widget" id="w-ap">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Action potential to ECG map</h4></div>
+      <div class="w-body"><p class="w-note">Tap a phase to see its current and where it appears on the ECG.</p></div>
+    </div>
+    <div class="reveal" data-q="Which phases of the ventricular action potential account for the ST segment, and what balance of currents sets the plateau?">
+      <p>Phases 1–2 account for the ST segment. The plateau (phase 2) is generated by a balance of repolarizing potassium currents and depolarizing calcium current.</p>
+    </div>
+    <p>AP morphologies are the result of the precise and carefully timed sequences of opening, closing, and inactivation of an array of membrane ion channels in response to cellular membrane potential changes, ligands that bind to the ion channel complex, or membrane stretch in a time-dependent fashion. The open ion channel allows flux of specific charged ions through a central pore, resulting in electrical (ionic) currents that drive the AP. The activity of different subsets of ion channels drives the different phases of the AP. Specific ionic currents that flux through an open channel are driven by the electrochemical gradient of that particular ion across the membrane, which in turn are driven by ion pumps or transporters/exchangers, which in turn are catalyzed by ATP (Fig. 250-2).</p>
+    <figure class="fig" id="fig-250-2">
+      <img src="../assets/img/ch250/fig250-2.png" alt="Three diagrams of voltage-dependent ion channels drawn in a lipid bilayer, labelled K channels, Na channels, and Ca channels, with Extracellular and Intracellular marked and α Subunits and β Subunits shown above. Top, a K channel built from four α subunits (X4) with a β subunit, its pore (K+) and N- and C-termini marked. Middle, a Na channel α subunit with four homologous domains, pore segments (P), an inactivation particle, an LA (local anesthetic) binding site, and β1 and β2 subunits. Bottom, a Ca channel complex with α1, α2, β, γ, and δ subunits." width="867" height="1573">
+      <figcaption><b>Figure 250-2</b> Topology and subunit composition of the voltage-dependent ion channels. Potassium channels are formed by the tetramerization of α or pore-forming subunits and one or more β subunits; only single β subunits are shown for clarity. Sodium and calcium channels are composed of α subunits with four homologous domains and one or more ancillary subunits. In all channel types, the loop of protein between the fifth and sixth membrane-spanning repeat in each subunit or domain forms the ion-selective pore. In the case of the sodium channel, the channel is a target for phosphorylation, the linker between the third and fourth homologous domain is critical to inactivation, and the sixth membrane-spanning repeat in the fourth domain is important in local anesthetic antiarrhythmic drug binding. The Ca channel is a multi-subunit protein complex with the α1 subunit containing the pore and major drug-binding domain.</figcaption>
+    <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Compare the three drawings. K channels are four α (pore-forming) subunits plus β subunits; Na channels are one α subunit with four homologous domains; Ca channels are a multi-subunit complex whose α1 subunit holds the pore and main drug-binding domain. In every type the loop between the fifth and sixth membrane-spanning repeat forms the pore.</p></aside>
+    </figure>
+    <p>Ion channels are complex, multi-subunit transmembrane glycoproteins that contain a central pore that is selective for particular ionic species (selectivity); a “gating” apparatus that regulates the opening, closing, and inactivation apparatus; and often one or more regulatory subunits. Most channels gate in response to changes in membrane potential, a specific ligand, or mechanical deformation. The molecular underpinnings of these specific functional properties of channels have become well understood through decades of basic electrophysiologic study using the tools of voltage clamp and patch clamp techniques, and more recently, molecular, genetic, and structural/crystallographic techniques.</p>
+    <p>The structural makeup of most ion channels contains several common motifs.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Pore (P domain)"><p>All channels form a central conducting pore, with ionic selectivity determined by specific amino acids that line the central pore. The central pore of most channels is formed by the P domain, a series of hydrophilic amino acid residues, with one of several structural variants: four separate homologous alpha subunits, each with homologous P domains (voltage-gated K channels); a single alpha subunit with four internally homologous P domains (voltage-gated Na or Ca channels); or two internally homologous P domains from two separate subunits (most ligand-gated K channels). A series of one or more transmembrane segments surrounds the central pore.</p></div>
+      <div class="tab" data-label="Gating"><p>In voltage-gated channels, the fourth of six segments, the S4 segment, contains a series of charged amino acid residues that functions as a voltage sensor, responding to changes in membrane potential by facilitating protein conformational changes that result in channel opening or closing (gating). In ligand-activated channels, the binding of a ligand (transmitters, molecules, or other ions) results in channel opening or closing, while deformations in membrane shape determine gating in stretch-activated channels.</p></div>
+      <div class="tab" data-label="Auxiliary subunits"><p>In addition, in many ion channels, a complex of auxiliary proteins is associated with the primary alpha subunit; most auxiliary subunits appear to facilitate regulation of ion channel expression and activity.</p></div>
+      <div class="tab" data-label="Gap junctions"><p>A distinct type of transmembrane protein complex is the gap junction complex. A large multimeric complex of connexin subunits forms a large, nonselective pore that spans and thereby connects adjacent myocytes. This allows free flux of ions between adjacent myocytes, facilitating impulse propagation across myocardial tissues.</p></div>
+    </div>
+    <p>Due to the physiologic gradient of their respective ions across the cell membrane, Na and Ca channels account for most inward, or depolarizing, currents in cardiac myocytes, and these channels respond to membrane depolarization with rapid opening, relatively rapid closing, and inactivation. Na and Ca currents therefore drive phase 0 depolarization of the AP. Potassium channels, on the other hand, account for most of the repolarizing currents seen in cardiac myocytes. Relatively slow K channel opening, as well as Na and Ca channel closing and inactivation, drives the plateau of phases 1–2 as well as the repolarizing phase 3 of the AP. Mutations in K channel subtypes are causative of many inherited channelopathies. Mutations that either inherently delay the closing or inactivation of K channels result in prolongation of the QT interval, leading to many forms of inherited long QT syndrome.</p>
+    <div class="reveal" data-q="Which channels drive phase 0 and which drive repolarization, and what happens to the QT interval if K channel closing is delayed?">
+      <p>Na and Ca channels carry the inward, depolarizing currents of phase 0; K channels carry most repolarizing current. Mutations that delay closing or inactivation of K channels prolong the QT interval and cause many forms of inherited long QT syndrome.</p>
+    </div>
+    <p>The morphologic and functional properties of APs vary across different regions of the heart. These variations are the result of variations in the active ionic currents during each phase of the AP, which in turn reflects regional variation in ion channel expression.</p>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>In atrial and ventricular myocytes, Na currents dominate the rapid upstroke (phase 1) of the AP, while in nodal tissues, Ca currents, which activate more slowly, dominate phase 1. Hence, for instance, drugs that bind and block the cardiac Na channel demonstrate efficacy in treating tachyarrhythmias arising from the atria and ventricles, whereas Ca channel blocking agents demonstrate efficacy at nodal tissues.</p></aside>
+    <aside class="beyond" data-kind="correction" data-label="Correction"><p>The book prints <span class="book-as-printed">“the rapid upstroke (phase 1)”</span> and Ca currents that “dominate phase 1”; the rapid upstroke is phase 0 (as the book itself states under Cellular Electrophysiology), driven by Na current in atrial and ventricular myocytes and by L-type Ca current in nodal tissue.</p><a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4711507/">Choudhury M, Boyett MR, Morris GM. Biology of the Sinus Node and its Disease. Arrhythmia &amp; Electrophysiology Review, 2015</a></aside><p>During the pre-depolarizing phase 4 of the AP, ionic currents remain relatively quiescent in atrial and ventricular myocytes as they await local depolarization that triggers the next AP. In contrast, in sinus nodal tissues, which possess the property of automaticity, or intrinsic rhythmic depolarization, there is gradual depolarization observed during phase 4, until a threshold is reached that initiates the next AP. In these nodal tissues, this depolarizing phase 4 current is generated by a semiselective Na/Ca channel, termed the “funny current” or If, which is the target for the medication ivabradine.</p>
+    <div class="reveal" data-q="What generates the phase 4 depolarization of sinus nodal tissue, and which drug targets it?">
+      <p>A semiselective Na/Ca channel, the “funny current” or If, drives it, and ivabradine targets this current. Atrial and ventricular myocytes, by contrast, stay quiescent in phase 4 until local depolarization arrives.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="normal-cardiac-impulse-propagation">
+    <h2>Normal Cardiac Impulse Propagation</h2>
+    <p><b>The point:</b> the impulse starts in the SA node, is deliberately slowed in the AV node, then races through the Purkinje network so the ventricles contract together.</p>
+    <p>The normal cardiac impulse initiates and travels through specialized conduction fibers, often referred to as the cardiac conduction system.</p><ol class="steps"><li><b>SA node</b>Each impulse is initiated in the sinoatrial (SA) node, located at the lateral junction between the superior vena cava (SVC) and right atrium (RA). SA nodal tissues exhibit automaticity, such that a reliable, rhythmic impulse emanates from the SA node. The SA node (along with the AV node) is richly innervated by autonomic fibers, allowing precise and dynamic control of heart rate and overall function by the central nervous system.</li><li><b>Atria</b>The normal impulse then travels across the RA then the LA across preferential conduction pathways, initiating atrial systole.</li><li><b>AV node</b>Once the impulse reaches the AV node, conduction occurs in a relatively slow time frame through the AV nodal tissues. This conduction time not only serves to provide physiologic AV synchrony but also is reflected in the surface ECG as the PR interval, or time between the atrial inscription and the subsequent ventricular, or QRS, complex. In normal hearts, the AV node serves as the only electrical connection between atria and ventricles. Both the SA and AV nodes respond exquisitely to autonomic input; for instance, with exercise and increased adrenergic tone, the PR interval physiologically shortens.</li><li><b>His bundle, bundle branches, fascicles</b>After the AV node, the impulse travels through a network of specialized conduction fibers: the bundle of His divides into a right and left bundle branch, which transmit conduction to the right and left ventricles, respectively. The left bundle then divides further into the left anterior and posterior fascicles. The fascicles then further divide into a network of Purkinje fibers.</li><li><b>Purkinje fibers</b>The conduction velocity of electrical impulses is much higher in Purkinje fibers (2–3 m/s) than in myocardial cells (0.3–0.4 m/s). Different connexins in gap junctions of Purkinje networks are partially responsible for more rapid conduction. This network of conductive Purkinje fibers is located endocardially and serves to rapidly transmit depolarization throughout the ventricles, such that myocardial depolarization, and hence mechanical contraction, occur rapidly and in a coordinated, synchronized fashion, optimizing mechanical contraction of the ventricles.</li><li><b>Repolarization</b>Repolarization of the ventricular myocardium, on the other hand, occurs relatively slowly and progresses from the epicardial surface back toward the endocardium. Hence, the T wave inscription in most ECG leads is concordant with the QRS complex.</li></ol>
+    <div class="stats">
+      <div class="stat"><span class="n">2–3 m/s</span><span class="l">conduction velocity in Purkinje fibers</span></div>
+      <div class="stat"><span class="n">0.3–0.4 m/s</span><span class="l">conduction velocity in myocardial cells</span></div>
+    </div>
+    <div class="reveal" data-q="Why does AV nodal conduction need to be slow, and what happens to the PR interval with exercise?">
+      <p>The slow conduction provides physiologic AV synchrony and appears on the ECG as the PR interval. The AV node responds to autonomic input, so with exercise and increased adrenergic tone the PR interval physiologically shortens.</p>
+    </div>
+    <div class="reveal" data-q="Where does ventricular repolarization start, and what does that mean for the T wave in most leads?">
+      <p>Repolarization is slow and progresses from the epicardial surface back toward the endocardium, so the T wave in most ECG leads is concordant with the QRS complex.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="mechanisms-of-cardiac-arrhythmias">
+    <h2>Mechanisms of Cardiac Arrhythmias</h2>
+    <p><b>The point:</b> every tachyarrhythmia is classified by mechanism (enhanced automaticity, triggered activity, reentry), and the mechanism decides the treatment.</p>
+    <p>Cardiac arrhythmias are the manifestation of abnormalities in the initiation and/or propagation of the cardiac electrical impulse.</p>
+    <div class="compare">
+      <div><h4>Bradyarrhythmias</h4><p>Bradyarrhythmias result most commonly from abnormalities in the specialized conduction tissues. Abnormal function of the SA node may result in pathologic sinus bradycardia; AV node disease may result in conduction block; pathology in the His-Purkinje system may result in conduction block as well.</p></div>
+      <div><h4>Tachyarrhythmias</h4><p>Tachyarrhythmias may arise from not only nearly every location within the conduction tissues, but also within atrial or ventricular tissues.</p></div>
+    </div><p>Tachyarrhythmias are typically classified by mechanism: enhanced automaticity refers to abnormal spontaneous depolarization, which can occur along the conduction system, the atria, or ventricles; triggered arrhythmias result from abnormal afterdepolarizations that occur in either phase 2/3 (early afterdepolarizations) or phase 4 (delayed afterdepolarizations) of the AP; reentry results from circus movement of an electrical impulse (see Table 250-1 and Fig. 250-3).</p>
+    <div class="table-block" id="table-250-1">
+      <p class="table-cap"><span class="t-label">Table 250-1</span><span class="t-title">Overview of the Mechanisms of Cardiac Tachyarrhythmias</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th>TACHYARRHYTHMIA CATEGORY</th>
+      <th>MECHANISM</th>
+      <th>PROTOTYPICAL ARRHYTHMIAS</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td rowspan="2">Abnormal automaticity</td>
+      <td>Enhanced (acceleration of phase 4 repolarization)</td>
+      <td>Idiopathic VT; AT</td>
+      </tr>
+      <tr>
+      <td>Suppressed (absent or decelerated phase 4 repolarization)</td>
+      <td>Sinus node dysfunction</td>
+      </tr>
+      <tr>
+      <td rowspan="2">Triggered activity</td>
+      <td>EADs</td>
+      <td>TdP in long QT syndrome, PVCs</td>
+      </tr>
+      <tr>
+      <td>DADs</td>
+      <td>Reperfusion PVCs/VT, AT and VT with digitalis toxicity</td>
+      </tr>
+      <tr>
+      <td>Reentry</td>
+      <td>(1) Anatomic or functional confinement of a circuit (i.e., scar, accessory pathway); (2) unidirectional block after a premature impulse; (3) wave of excitation that travels in a single direction returning to its point of origin</td>
+      <td>AVNRT, AVRT, atrial flutter, scar-related VT</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: AT, atrial tachycardia; AVRT, atrioventricular reentry tachycardia; AVNRT, atrioventricular nodal reentry tachycardia; DADs, delayed afterdepolarizations; EADs, early afterdepolarizations; PVC, premature ventricular contraction; TdP, torsades des pointes; VT, ventricular tachycardia.</p>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction"><p>Table 250-1 prints <span class="book-as-printed">“acceleration of phase 4 repolarization”</span> and <span class="book-as-printed">“absent or decelerated phase 4 repolarization”</span>; automaticity is spontaneous phase 4 <em>depolarization</em> (diastolic depolarization), as the book itself says in the text on Enhanced Automaticity, so these should read “phase 4 depolarization”.</p><a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4711507/">Choudhury M, Boyett MR, Morris GM. Biology of the Sinus Node and its Disease. Arrhythmia &amp; Electrophysiology Review, 2015</a></aside>
+    <figure class="fig" id="fig-250-3">
+      <img src="../assets/img/ch250/fig250-3.png" alt="Four vertically stacked panels with left-hand labels: two superimposed action potentials illustrating abnormal automaticity; a circular reentry circuit around a central obstacle with directional arrows and a hatched sector; an action potential (Triggered activity, early afterdepolarizations) with repetitive oscillatory early afterdepolarizations on its plateau; and an action potential (Triggered activity, delayed afterdepolarizations) with a delayed afterdepolarization after repolarization." width="724" height="826">
+      <figcaption><b>Figure 250-3</b> Schematic action potentials with early afterdepolarizations (EADs) and delayed afterdepolarizations (DADs).</figcaption>
+    <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Four stacked panels: abnormal automaticity (two superimposed action potentials), a reentry circuit around a central obstacle, and action potentials showing early afterdepolarizations (oscillations on the plateau) and delayed afterdepolarizations (after repolarization).</p></aside>
+    </figure>
+    <h3>ENHANCED AUTOMATICITY</h3>
+    <p>Automaticity, defined as spontaneous depolarizations occurring during phase 4 of the AP, is a normal property of several myocardial tissues, including the SA node, AV node, and the His-Purkinje system. The automaticity of the SA node triggers the normal cardiac impulse. When the automaticity of a more proximal conduction system tissue is unreliable or slow, the automaticity of a more distal aspect of the conduction system may result in an “escape rhythm” that may maintain cardiac output. Automaticity in these tissues results from phase 4 depolarization of cellular membranes driven by several ionic currents. In the SA node, the nonselective Na/Ca If current drives this depolarization, while in other tissues, K currents, Ca currents, or even the Na/Ca and ATP-driven Na/K exchangers contribute.</p>
+    <p>The rate of depolarization during phase 4 drives the frequency of APs and hence automaticity rate of these tissues. In nodal tissues, this rate of depolarization is highly regulated by the autonomic system.</p>
+    <div class="compare">
+      <div><h4>Parasympathetic input</h4><p>Parasympathetic input results in local acetylcholine (ACh) release, which then binds the IKACh potassium channel complex (specifically via a G protein–mediated mechanism). The opening of IKACh channels, resulting in K efflux, hyperpolarizes these cells, resulting in slowing of phase 4 depolarization, thereby slowing the automaticity rate.</p></div>
+      <div><h4>Sympathetic input</h4><p>Sympathetic input, via catecholamines, activates both alpha- and beta-adrenergic receptors. Beta-1 adrenergic stimulation results in activation of L-type Ca channels, Ca influx, and as a result, enhanced depolarization rates during phase 4, and increased automaticity rates.</p></div>
+    </div><p>The normal range of SA automaticity rates is between 30 and 220 beats/min, corresponding to the normal range of rates during sinus rhythm. The sinus rate at any instant is therefore a dynamic balance between sympathetic and parasympathetic input, with the latter dominating in the restful state. The intrinsic heart rate (IHR) is defined as the “native” automaticity rate of the SA node, absent any autonomic input.</p>
+    <div class="reveal" data-q="How does vagal stimulation slow the sinus rate?">
+      <p>Local acetylcholine binds the IKACh potassium channel complex through a G protein–mediated mechanism. The opening of IKACh channels causes K efflux and hyperpolarizes the cells, which slows phase 4 depolarization and so slows the automaticity rate.</p>
+    </div>
+    <p>Abnormally enhanced automaticity may occur at any site that exhibits automaticity, including the SA node, AV node, or His-Purkinje system, resulting in pathologic tachycardia. In addition, in pathologic states, other stereotyped regions in the heart may exhibit enhanced automaticity, including the pulmonary veins, coronary sinus superior vena cava, and ventricular outflow tracts. Injury to myocardium, whether through ischemia or other mechanisms, may alter its cellular membrane properties, resulting in automaticity in these tissues. For instance, the border zones of infarcted ventricular myocardium, or rapidly reperfused ischemic myocardium, often exhibit automatic arrhythmias including premature ventricular contractions (PVCs) or automatic idioventricular rhythms (AIVR). Abnormal automaticity in the pulmonary veins is believed to underpin the triggers that drive paroxysmal atrial fibrillation, while automaticity elsewhere in the atria drives atrial tachycardias.</p>
+    <div class="reveal" data-q="Besides the SA node, AV node and His-Purkinje system, which regions can show enhanced automaticity in pathologic states?">
+      <p>Pulmonary veins, coronary sinus superior vena cava (as printed), and the ventricular outflow tracts; infarct border zones and rapidly reperfused myocardium also show automatic arrhythmias such as PVCs and AIVR.</p>
+    </div>
+    <h3>AFTERDEPOLARIZATIONS AND TRIGGERED ARRHYTHMIAS</h3>
+    <p>Afterdepolarizations and triggered arrhythmias refer to abnormal depolarizations that occur in the late phases of the AP (afterdepolarizations) that can initiate sustained arrhythmias.</p>
+    <div class="compare">
+      <div><h4>Early afterdepolarizations (EADs)</h4><p>Early afterdepolarizations (EADs) occur typically during phases 2–3 of the AP and may be facilitated by intracellular Ca loading.</p><p>When the QT interval prolongs, typically in a heterogeneous fashion across the ventricles, EADs may trigger wavefronts of abnormal depolarizations, resulting in torsades des pointes (TdP), a nonsustained or sustained ventricular arrhythmia that may result in cardiac arrest.</p><p>Medications that prolong QT interval, as well as other QT-prolonging factors including hypokalemia, hypomagnesemia, and bradycardia, predispose the ventricles to EADs, leading to TdP. Electrical remodeling in cardiomyopathies may also predispose to QT prolongation and risk of EADs and TdP.</p></div>
+      <div><h4>Delayed afterdepolarizations (DADs)</h4><p>Delayed afterdepolarizations (DADs) are abnormal depolarizations occurring in phase 4 of the AP. The mechanism underlying DADs is increased intracellular Ca, which then enhances repetitive depolarizations during the late phases of the AP. As a result, repetitive depolarizations ensue, including the well-described phenomenon of bidirectional ventricular tachycardia (VT). Digitalis glycoside toxicity, ischemia, and catecholamines are the most commonly described causes for DADs.</p></div>
+    </div>
+    <div class="reveal" data-q="A patient on a QT-prolonging drug is hypokalemic and bradycardic and develops torsades des pointes. Which mechanism is at work, and what can be corrected?">
+      <p>Early afterdepolarizations, facilitated by a prolonged QT interval. The QT-prolonging factors (medications, hypokalemia, hypomagnesemia, bradycardia) are the modifiable precipitants; for triggered activity, correcting the precipitating factor is most effective.</p>
+    </div>
+    
+    <h3>REENTRY</h3>
+    <p>Reentry refers to the circus movement of a wavefront of electrical activation. Reentry can occur around a fixed anatomic barrier, referred to as anatomic reentry, or around a functionally blocked or refractory barrier or anchor, termed functional reentry. Initiation and maintenance of a reentrant arrhythmia require (1) unidirectional block, where the electrical wavefront can only propagate in one direction, and (2) slow conduction, a zone within the reentrant circuit where conduction is relatively slow, allowing the remainder of the circuit to repolarize and recover from refractoriness (the inability to reexcite).</p>
+    <p>The more common form of reentry is anatomic, which requires a defined electrical/anatomic circuit with a pathway around a fixed barrier.</p><ol class="steps"><li><b>Unidirectional block</b>A wavefront of depolarization encounters a barrier to conduction that allows propagation in only one direction (unidirectional block), forcing activation preferentially along one limb or pathway.</li><li><b>Slow conduction</b>Due to slow conduction, the depolarization wavefront travels through the remaining circuit and continually encounters tissues that have recovered from refractoriness and are hence excitable.</li><li><b>Perpetual circus movement</b>This results in perpetual circus movement.</li></ol><p>Moreover, if the total length of the circuit exceeds a distance determined by the product of the conduction velocity (theta) of the tissue and the refractory period (duration) of that tissue (tr), referred to as the wavelength of tachycardia (lambda = theta × tr), an excitable gap, where tissue is recovered from refractory and able to depolarize, is created, allowing reentry.</p>
+    <div class="reveal" data-q="Predict: if a drug lengthens the refractory period of the tissue, what happens to the wavelength of the tachycardia and to the excitable gap? Then test it in the model.">
+      <p>Wavelength = conduction velocity × refractory period, so it increases. Once it exceeds the circuit length there is no excitable gap and reentry cannot be sustained.</p>
+    </div>
+    <div class="widget" id="w-wl">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Wavelength and excitable gap</h4></div>
+      <div class="w-body"><p class="w-note">Move the sliders or press a preset to see when a circuit can sustain reentry.</p></div>
+    </div><p>Reentry is the mechanism for several clinically important and common cardiac arrhythmias, including atrial flutter, AV nodal reentry, AV reciprocating tachycardia utilizing an accessory pathway, and scar-based reentrant VT.</p>
+    <p>When reentry occurs in the absence of a fixed anatomic barrier, it is termed functional reentry. A nidus of partially refractory tissue anchors the depolarization wavefront, resulting in a circular or rotational reentrant wavefront. In this case, the reentrant circuit or activity tends to be less stable than that from anatomic reentry, resulting in variations in depolarization rate and propensity to easily terminate and/or reinitiate.</p>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>There is evidence that functional reentry is the underlying mechanism for perpetuation and maintenance of both atrial fibrillation (AF) and ventricular fibrillation (VF). In both of these apparently chaotic and disorganized arrhythmias, multiple wavefronts resulting from multiple functional reentrant circuits appear to drive arrhythmia in many, if not most, instances.</p></aside><p>Underlying pathology of the myocardium resulting in heterogeneous electrophysiologic properties, altered activation, and repolarization properties predispose myocardial tissues to initiation and propagation of functional reentry-based arrhythmias.</p>
+    <p>In addition to intrinsic alterations in cellular membrane electrophysiologic properties that underpin most arrhythmias, extrinsic factors may precipitate other architectural and tissue changes that contribute to proarrhythmia.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Scar"><p>Ischemia and infarct may create regions of heterogeneous fibrosis, resulting in islands of scar surrounded by injured tissue. This creates the anatomic substrate that can sustain anatomic reentry, which underlies scar-based VT, as well as many macroreentrant atrial arrhythmias.</p></div>
+      <div class="tab" data-label="Border zones"><p>Peri-infarct border zones often contain injured myocardium as well, and the resultant alterations in cellular membrane properties may promote enhanced automaticity or triggered arrhythmias.</p></div>
+      <div class="tab" data-label="Connexins"><p>Chronic ischemia also results in downregulation of connexin proteins and gap junctions, resulting in slowed impulse propagation, which is one of the factors required for reentrant arrhythmias.</p></div>
+      <div class="tab" data-label="Channel function"><p>Alterations in ion channel function, either through inherited mutations or through drug effect, can promote arrhythmias. QT prolongation can occur when the closing of potassium channels that should hyperpolarize cells is delayed or slowed, or when the closing or inactivation of Na channels is impaired.</p></div>
+    </div>
+    <div class="widget" id="w-mech-sort">
+      <div class="w-head"><span class="w-badge">Sorter</span><h4>Which mechanism is it?</h4></div>
+      <div class="w-body"><p class="w-note">Sort each finding into the mechanism it describes.</p></div>
+    </div>
+    <h3>UNDERPINNINGS OF THE TREATMENT OF ARRHYTHMIAS</h3>
+    <p>Pharmacologic therapies for arrhythmias are directed toward the specific underlying mechanism.</p><p>A major aspect of clinical cardiac electrophysiology that has evolved over several decades is the ability to disrupt arrhythmic substrates through catheter-based (or rarely surgical) myocardial ablation.</p>
+    <div class="reveal" data-q="A Na channel blocker slows conduction velocity in a reentrant circuit. Does that always help? Why or why not?">
+      <p>No. Slower conduction can paradoxically promote reentry by creating a larger excitable gap, which explains much of the proarrhythmic effect of antiarrhythmic medications. Na channel blockers therefore need sufficient dosing to slow conduction until meaningful circuit conduction is extinguished.</p>
+    </div>
+    <div class="tabs">
+      <div class="tab" data-label="Enhanced automaticity"><p>For enhanced automaticity-based arrhythmia, medications that target phase 4 depolarization, including Ca channel blockers, beta-adrenergic blockers (via indirect action on adrenergic input), or ivabradine may be used.</p><p>For automaticity-based arrhythmias, precise localization and elimination or isolation through ablation of the site of focal automaticity is effective in eliminating arrhythmia.</p></div>
+      <div class="tab" data-label="Triggered activity"><p>For triggered activity-based arrhythmia, correcting the precipitating factor is most effective. This includes, among other therapies, removal of digitalis glycosides from the body, discontinuation of QT-prolonging medications, or even increasing heart rate, thereby shortening QT interval.</p></div>
+      <div class="tab" data-label="Anatomic reentry"><p>For reentrant arrhythmia, medications that increase the refractory period, in particular K channel blocking agents, will increase the wavelength of conduction beyond the circuit length of tachycardia, resulting in the inability to sustain reentry.</p><p>Medications that slow conduction velocity may have the paradoxical effect of promoting reentrant arrhythmias due to the creation of a larger excitable gap. This explains much of the proarrhythmic effect of many antiarrhythmic medications. Therefore, for these agents, which typically include Na channel blockers, sufficient dosing is required to slow conduction velocity to the point of extinguishing meaningful arrhythmia circuit conduction.</p><p>For anatomically bound reentrant arrhythmias, interruption of the reentrant circuit with a series of ablation lesions is effective.</p></div>
+      <div class="tab" data-label="Functional reentry"><p>In contrast, given the lack of a fixed anatomic circuit, and perhaps also due to the presence of multiple, often migratory, circuits, it appears that mechanical disruption, typically through catheter-based ablation, of identified sites of functional reentry appears to be ineffective in eliminating arrhythmia.</p></div>
+    </div>
+    <div class="widget" id="w-tx-sort">
+      <div class="w-head"><span class="w-badge">Sorter</span><h4>Which mechanism does this therapy target?</h4></div>
+      <div class="w-body"><p class="w-note">Match each therapy to the mechanism it is aimed at.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="care-of-the-arrhythmia-patient">
+    <h2>Care of the Arrhythmia Patient</h2>
+    <p><b>The point:</b> history and a 12-lead ECG come first; monitoring, provocation, EP study and imaging are then chosen by the suspected arrhythmia and by how often it occurs.</p>
+    <h3>EVALUATION AND DIAGNOSIS</h3>
+    <p>The evaluation of a patient with suspected arrhythmia begins with a directed history and physical examination, which must include an ECG. The history and examination should focus on determining the nature of symptoms attributable to the arrhythmia itself and clues to potential underlying cardiac, medical, or metabolic conditions that may predispose to specific arrhythmias, and hence direct further studies and evaluations, ultimately directing appropriate therapy, prognosis, and counseling. Family history may also provide clues toward possible inherited arrhythmia syndromes.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Symptoms"><p>Symptoms attributable to arrhythmia can vary from a vague sensation of fatigue, chest pain, dyspnea, or lightheadedness to more specific sensations of rapid, slow, or irregular heart rate. Premature contractions, whether atrial or ventricular, may be sensed as extra beats, or if these extrasystoles result in diminished stroke volume for that particular beat, a sensation of a missed beat. Second, the hemodynamic sequelae of impaired cardiac output may result in symptoms, from presyncope to frank syncope, dyspnea, chest discomfort, or generalized weakness.</p></div>
+      <div class="tab" data-label="Timing and structural disease"><p>Importantly, as the cadence and duration of arrhythmia episodes are highly variable, the temporal manifestations of arrhythmia symptoms may vary significantly. Sporadic episodes of arrhythmia will result in intermittent symptoms, including syncope if hemodynamic compromise is significant; protracted episodes of arrhythmia may cause persistent symptoms. In patients with underlying compromise in cardiac function, most typically in patients with structural heart disease, arrhythmia leading to diminished cardiac output may trigger or exacerbate symptoms associated with the underlying condition such as angina, congestive heart failure, or hypoxia-associated symptoms.</p></div>
+      <div class="tab" data-label="Triggers and medications"><p>Inciting factors or associations may also provide clues to the diagnosis. Arrhythmias associated with activities that increase adrenergic tone, such as exercise, stimulant intake, or emotional stress, may suggest not only tachyarrhythmias but also automaticity-triggered arrhythmias. However, keep in mind that exceptions will occur. Medication use may be highly suggestive of an etiology: use of Ca channel blockers or beta blockers may suggest bradycardia exacerbated by these medications. Medications known to potentially prolong QT interval may suggest a malignant ventricular arrhythmia, specifically TdP.</p></div>
+      <div class="tab" data-label="Family history and demographics"><p>Eliciting a thorough family history, not only for known arrhythmia diagnoses, but of unexplained sudden death, may point toward a heritable syndrome. Demographic factors may point toward or away from certain diagnoses. For instance, AF rarely occurs in children and young adults, save rare familial forms, or AF associated with structural heart disease; a strong male predominance, as well as a higher prevalence in certain ethnic populations such as Southeast Asians, is seen in Brugada syndrome; inappropriate sinus tachycardia is nearly exclusively a condition affecting young women; degenerative conduction system disease leading to symptomatic bradycardia is most commonly a condition seen in older patients.</p></div>
+    </div>
+    <div class="reveal" data-q="Which diagnosis does each demographic pattern point toward: (a) strong male predominance and higher prevalence in Southeast Asians, (b) a condition nearly exclusive to young women, (c) older patients with symptomatic bradycardia? And when is AF unusual?">
+      <p>(a) Brugada syndrome. (b) Inappropriate sinus tachycardia. (c) Degenerative conduction system disease. AF rarely occurs in children and young adults, save rare familial forms or AF associated with structural heart disease.</p>
+    </div>
+    <p>Arrhythmias may run the gamut from benign to malignant, life-threatening etiologies. Therefore, an important aspect of the evaluation of suspected arrhythmia is to discern patient prognosis, which then informs treatment. Arrhythmias that result in more significant hemodynamic compromise, and therefore more profound symptoms, tend to correlate with more malignant disease. In turn, the higher the suspicion for a malignant arrhythmia, the more aggressive the evaluation will likely be.</p>
+    <div class="reveal" data-q="A patient presents after loss of consciousness. Why is the evaluation challenging, and which finding favors a malignant arrhythmia?">
+      <p>Loss of consciousness, which may be the result of cardiac arrhythmia but also other etiologies that may be more benign, presents a particularly challenging yet common diagnostic dilemma. Therefore, careful thought into the appropriate evaluation for a patient with syncope is critical. In general, the presence of underlying structural abnormality of ventricular myocardium favors more malignant arrhythmias, both due to the increased risk of lethal ventricular arrhythmias and to potential inability to hemodynamically tolerate any particular arrhythmia. A careful history of circumstances, symptoms, and associated findings during the syncopal episode(s) can be very helpful in formulating a differential diagnosis.</p>
+    </div>
+    
+    <aside class="callout key"><p class="callout-title">Key point</p><p>The ECG is the cornerstone and most important diagnostic test that should be performed on every patient with suspected arrhythmia.</p></aside><p>A 12-lead resting ECG may offer clues to the diagnosis. Most simply, if active arrhythmia is captured on the ECG, a definitive diagnosis can be made. In addition, evidence suggesting underlying cardiac disease, such as prior myocardial infarction, left ventricular hypertrophy and possible hypertrophic cardiomyopathy, atrial disease, or baseline conduction system disease, may suggest a diagnosis. A subset of conditions that predispose to arrhythmia, both inherited or acquired, may be discerned as well, including ventricular preexcitation, prolonged or shortened QT interval, or ECG findings suggestive of specific inherited conditions such as Brugada syndrome or right ventricular cardiomyopathy.</p>
+    <p>However, the ECG typically records only 6 s of cardiac electrical activity, and therefore more intermittent and transient arrhythmias, particularly those not typically associated with abnormalities on the resting ECG, may not be seen. Many arrhythmias, including forms of both supraventricular tachycardia (SVT) and VT, can only be diagnosed definitively if an ECG is performed during active arrhythmia and/or symptoms from arrhythmia or, alternatively, provoked in the electrophysiology laboratory.</p><p>Therefore, various forms of ambulatory monitoring may be performed to attempt to capture ECG activity during active arrhythmia. A growing variety of monitoring options are available; the most appropriate option should be primarily guided by the cadence of suspected arrhythmia episodes. For instance, if daily symptoms occur, a 24- or 48-h continuous Holter monitor is appropriate.</p>
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>On the other hand, a patient-activated event recorder is inappropriate in a patient with syncope, as the arrhythmic event will likely have passed once the patient reawakens.</p></aside>
+    <div class="reveal" data-q="A patient has palpitations every day and a normal 12-lead ECG. Which monitor fits, and why does the 12-lead ECG not settle the question?">
+      <p>A 24- or 48-h continuous Holter monitor is appropriate for daily symptoms. The ECG records only about 6 s, so intermittent and transient arrhythmias may not be seen.</p>
+    </div>
+    <p>Attempts at provoking arrhythmia may be warranted in the appropriate circumstances.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Exercise</span><h4>Treadmill test</h4><p>An ECG-monitored treadmill test may elicit exercise-induced arrhythmias, or if long QT is suspected, a QT interval that fails to shorten appropriately with increased heart rate may be helpful.</p></div>
+      <div class="card"><span class="tag">Drug</span><h4>Pharmacologic provocation</h4><p>Pharmacologic provocation may be indicated for certain suspected diagnoses, such as Brugada syndrome.</p></div>
+      <div class="card"><span class="tag">Vagal</span><h4>Carotid sinus massage</h4><p>Judicious and appropriate use of carotid sinus massage or other means to enhance vagal tone may be helpful to diagnose carotid hypersensitivity or overall vagally mediated syncope.</p></div>
+    </div>
+    <p>Tilt table testing (TTT) involves having a patient strapped to a tiltable table. While monitoring heart rate and blood pressure, the patient is moved from a supine to upright position. In patients with suspected autonomic dysfunction–mediated syncope or presyncope, this provocation may elicit a paradoxical vagal response, resulting in bradycardia and/or sinus pauses as well as hypotension, and perhaps frank syncope.</p>
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>However, given the significant lack of both sensitivity and specificity, the current role of TTT is unclear, and it is seldom indicated after a careful history elucidates a neurally mediated cause for syncope.</p></aside>
+    <p>Invasive electrophysiologic (EP) testing is the most useful diagnostic modality for many arrhythmias. Catheter-based recordings of intracardiac electrograms, with or without provocative pacing or pharmacologic maneuvers, may elicit the clinical arrhythmia. This will, in turn, help to define the mechanism of arrhythmia.</p>
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>However, one must keep in mind that for certain arrhythmia mechanisms, such as automaticity-driven tachycardia, EP study may fail to elicit arrhythmia due to the often transient and multifactorial nature of initiation of these arrhythmias.</p></aside><p>The nature of arrhythmia elicited will aid in determination of the patient’s prognosis.</p><ol class="steps"><li><b>Catheter placement</b>In a typical EP study, catheters are placed within the heart via femoral venous access.</li><li><b>Baseline measurements</b>Baseline conduction properties are measured.</li><li><b>Provocation</b>Provocative maneuvers including electrical pacing maneuvers, programmed stimulation, and pharmacologic provocation are performed.</li></ol><p>In the modern era, the vast majority of invasive EP studies are performed in conjunction with planned catheter ablation, although programmed ventricular stimulation for risk stratification of sudden death may still be utilized. EP study during catheter ablation is performed to confirm the diagnosis, localize appropriate ablation targets, and evaluate the efficacy of ablation performed during the procedure.</p>
+    <p>Depending on the suspected arrhythmia diagnosis, further testing may be indicated.</p><p>Further evaluation for underlying structural heart disease will be directed based on the differential diagnosis.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Echocardiography"><p>If structural heart disease is suspected, echocardiography is most often the best next test, as it can assess for underlying structural disease, evaluate left ventricular function, and assess atrial dimensions and mitral valve function if AF is suspected, both of which are fair prognostic indicators.</p></div>
+      <div class="tab" data-label="Ischemia evaluation"><p>In patients in whom underlying coronary artery disease is suspected, an evaluation for coronary ischemia is indicated.</p></div>
+      <div class="tab" data-label="Cardiac CT"><p>Cardiac computed tomography provides broad diagnostic utility, depending on the scanning protocol, including evaluation for ischemia, ventricular scar, anatomic evidence of coronary artery disease, congenital anomalies, and left atrial anatomy.</p></div>
+      <div class="tab" data-label="Cardiac MRI"><p>Cardiac magnetic resonance imaging provides significant resolution of soft-tissue characteristics and may be used to assess for ischemia, infarct, cardiomyopathy, or infiltrative disease.</p></div>
+      <div class="tab" data-label="Cardiac PET"><p>Cardiac positron emission tomography can also discern underlying ischemia, as well as metabolic/inflammatory/infiltrative conditions.</p></div>
+    </div>
+    <div class="widget" id="w-test">
+      <div class="w-head"><span class="w-badge">Case decision</span><h4>Choose the next test</h4></div>
+      <div class="w-body"><p class="w-note">Ten short scenarios from the evaluation section. Pick the best answer; the book’s reasoning appears after each choice.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="treatment">
+    <h2>Treatment</h2>
+    <p><b>The point:</b> drugs are narrow-index adjuncts, ablation removes the substrate, and devices treat bradyarrhythmias and prevent sudden death.</p>
+    <h3>Cardiac Arrhythmias</h3>
+    <h4>ANTIARRHYTHMIC DRUG THERAPY</h4>
+    <p>The effects of pharmacologic agents on cardiac electrophysiologic properties are often complex and, in some instances, remain incompletely understood. The complexity is the result of complex pharmacodynamics and pharmacokinetics, in particular significant cross-reactivity of certain drugs across different targets as well as variable effects on drug targets across drugs within the same category. There are regional differences in drug effect within the myocardium, and interpatient variations in drug metabolism play important roles. This has, in part, led to many instances of harm that have come from the adverse effects of many agents used over the years.</p>
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>In fact, many antiarrhythmic agents currently in use carry significant risks of side effects, some of which may be significant and even lethal. Therefore, judicious use of antiarrhythmic medications by those with appropriate knowledge base and experience is warranted.</p></aside><p>The practical result of the narrow therapeutic index of this class of medications has rendered their use increasingly as ancillary options (Table 250-2).</p>
+    <div class="reveal" data-q="Why have antiarrhythmic drugs become increasingly ancillary options?">
+      <p>They have a narrow therapeutic index, many carry significant risks of side effects (some lethal), and drug effects vary across targets, regions of myocardium and patients.</p>
+    </div>
+    <p>The traditional nomenclature of antiarrhythmic drugs (AADs) is known as the Vaughan-Williams classification schema. In this schema, there are four classes (I–IV; Table 250-2). Class I AADs primarily target the Na channel, class II agents target the beta-adrenergic receptor, class III agents target potassium channels, and class IV agents target Ca channels.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Class I"><p>Class I agents are further subdivided into three subclasses based on the kinetics of drug to Na channel interactions. Class IA agents, including procainamide and quinidine, possess intermediate binding kinetics and potency. Class IB agents, including lidocaine and mexiletine, possess rapid binding kinetics and relatively low potency. Class IC agents (flecainide, propafenone) possess slow kinetics and high potency.</p></div>
+      <div class="tab" data-label="Class II"><p>Class II agents consist entirely of beta-adrenergic blocking agents.</p></div>
+      <div class="tab" data-label="Class III"><p>Class III agents (sotalol, dofetilide, ibutilide) specifically target the Kv11.1 potassium channel (encoded by the KCNH2 gene) and risk prolongation of the QT interval through these effects on phases 2/3 of the AP and hence ventricular repolarization.</p></div>
+      <div class="tab" data-label="Class IV"><p>Class IV agents are cardioselective Ca channel blockers including verapamil and diltiazem.</p></div>
+      <div class="tab" data-label="Limits of the schema"><p>This classification has significant limitations, however. Many AADs interact with multiple ion channels, and as a result, many exhibit behavior consistent with multiple classes. Amiodarone, in particular, exhibits properties of all AAD classes. Adenosine, with primary antiarrhythmic effects as an acute and transient, intravenously administered AV nodal blocking agent, as well as digitalis glycoside, which blocks the Na+/K+ pump, which in turn inhibits the Na+/Ca++ exchanger, resulting in antiarrhythmic effect, do not neatly fit into this classification schema.</p></div>
+    </div>
+    <div class="table-block" id="table-250-2">
+      <p class="table-cap"><span class="t-label">Table 250-2</span><span class="t-title">Antiarrhythmic Drug Actions</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th rowspan="2">DRUG</th>
+      <th colspan="4">CLASS ACTIONS</th>
+      <th rowspan="2">OTHER ACTIONS/COMMON SIDE EFFECTS</th>
+      </tr>
+      <tr>
+      <th>I</th>
+      <th>II</th>
+      <th>III</th>
+      <th>IV</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Quinidine</td>
+      <td>++</td>
+      <td></td>
+      <td>++</td>
+      <td></td>
+      <td>Anticholinergic</td>
+      </tr>
+      <tr>
+      <td>Flecainide</td>
+      <td>+++</td>
+      <td></td>
+      <td>+</td>
+      <td></td>
+      <td>Can promote reentrant arrhythmias (atrial flutter, ventricular tachycardia)</td>
+      </tr>
+      <tr>
+      <td>Propafenone</td>
+      <td>++</td>
+      <td>+</td>
+      <td></td>
+      <td></td>
+      <td>Mild beta-blocker effect</td>
+      </tr>
+      <tr>
+      <td>Amiodarone</td>
+      <td>++</td>
+      <td>++</td>
+      <td>+++</td>
+      <td>+</td>
+      <td>Multiorgan toxicity with long-term use</td>
+      </tr>
+      <tr>
+      <td>Sotalol</td>
+      <td></td>
+      <td>++</td>
+      <td>+++</td>
+      <td></td>
+      <td>Prominent beta-blocker effect</td>
+      </tr>
+      <tr>
+      <td>Dofetilide</td>
+      <td></td>
+      <td></td>
+      <td>+++</td>
+      <td></td>
+      <td>Prolongation of QT at slower heart rates</td>
+      </tr>
+      <tr>
+      <td>Dronedarone</td>
+      <td>+</td>
+      <td>+</td>
+      <td>+</td>
+      <td>+</td>
+      <td>Mild effect</td>
+      </tr>
+      <tr>
+      <td>Ibutilide</td>
+      <td></td>
+      <td></td>
+      <td>+++</td>
+      <td></td>
+      <td>Used only for acute cardioversion</td>
+      </tr>
+      <tr>
+      <td>Ranolazine</td>
+      <td>++</td>
+      <td></td>
+      <td>++</td>
+      <td></td>
+      <td>Late sodium channel blockade</td>
+      </tr>
+      <tr>
+      <td>Lidocaine</td>
+      <td>++</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>Used for reperfusion arrhythmias</td>
+      </tr>
+      </tbody>
+      </table>
+    </div>
+    <div class="widget" id="w-aad-sort">
+      <div class="w-head"><span class="w-badge">Sorter</span><h4>Vaughan-Williams classes</h4></div>
+      <div class="w-body"><p class="w-note">Place each agent in its class, or in “No single class” when the schema does not fit.</p></div>
+    </div>
+    <h4>CATHETER ABLATION</h4>
+    <p><b>The point:</b> find the substrate, destroy it, and spare the structures around it.</p>
+    <p>The rationale that underlies catheter ablation for cardiac arrhythmia is that an anatomic substrate can be identified and localized, and disruption or isolation of that substrate will eliminate the cardiac arrhythmia.</p>
+    <div class="cards two">
+      <div class="card"><span class="tag">Automaticity</span><h4>Focal source</h4><p>For automaticity-driven arrhythmias, a focal source of automaticity is identified, localized, and ablated.</p></div>
+      <div class="card"><span class="tag">Reentry</span><h4>Critical zone of slow conduction</h4><p>For anatomic reentrant arrhythmias, a critical zone of slow conduction that sustains arrhythmia and can be reasonably targeted is ablated.</p></div>
+    </div><p>Moreover, the ablation target must be in a location deemed at acceptable risk of not damaging critical structures such as the native conduction system, coronary arteries, or extracardiac structures including the esophagus and phrenic nerve.</p><p>Advances in electroanatomic mapping, a technology that uses alterations in electrical impedance and a magnetic field as measured by an intracardiac mapping catheter, have allowed for real-time reconstruction of cardiac chambers and identification of arrhythmogenic tissue to be targeted for ablation while safely avoiding nontargeted critical structures. Intracardiac echocardiography has also been used to enhance the safety and efficacy of invasive electrophysiologic procedures with real-time visualization of cardiac structures (Fig. 250-4).</p>
+    <figure class="fig" id="fig-250-4">
+      <img src="../assets/img/ch250/fig250-4.png" alt="Two panels, A and B. A, a schematic of a patient lying beneath a fluoroscopy C-arm, with a catheter in the heart connected to a radiofrequency generator, and an inset diagram of the heart showing intracardiac catheters entering through the inferior vena cava. B, two electroanatomic map projections of the right atrium (RAO and LAO) showing a mapping catheter and red ablation-lesion dots, with an intracardiac echocardiography (ICE) image below and surface ECG and intracardiac electrogram traces at the lower right." width="1429" height="532">
+      <figcaption><b>Figure 250-4</b> Catheter ablation of cardiac arrhythmias. A. A schematic of the catheter system and generator in a patient undergoing radiofrequency catheter ablation (RFCA); the circuit involves the catheter in the heart and a dispersive patch placed on the body surface (usually the back). The inset shows a diagram of the heart with a series of intracardiac catheters placed via the inferior vena cava (IVC), typically through femoral venous access. Catheters are located at the high right atrium, His bundle location, right ventricular (RV) apex, and through a transseptal puncture within the left atrium. B. Images from an electroanatomic mapping system are shown during mapping and ablation of typical cavo-tricuspid isthmus-dependent atrial flutter. This system allows three-dimensional real-time localization and annotation of catheter position and cardiac anatomy to guide mapping and ablation. In this instance, two projections of the map are shown at the top of the right atrium (RA), a right anterior oblique (RAO) and left anterior oblique (LAO) caudal view. Annotations of ablation lesion delivery are shown as red dots. In the left lower aspect of this panel, a simultaneous image from intracardiac echocardiography (ICE) is shown of the RA, with the ablation catheter in view in all three images. In the lower right aspect of this panel, surface electrocardiogram and intracardiac electrograms acquired in real time are shown.</figcaption>
+    <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Panel A shows the equipment: catheter, generator and the dispersive patch on the back, with the inset marking catheter positions. In panel B, the electroanatomic map carries red dots for ablation lesions, the ICE image shows the catheter in the right atrium, and live electrograms sit at lower right.</p></aside>
+    </figure>
+    <ol class="timeline"><li><span class="when">1950s–1960s</span>In the 1950s–1960s, as the underlying anatomic substrates for arrhythmias became better understood, open surgical disruption of arrhythmia circuits was the only available interventional and curative therapy for many arrhythmias. Surgical ligation of accessory pathways or resection of ischemic VT substrates was performed at specialized surgical centers.</li><li><span class="when">First catheter ablation</span>The first attempts at clinical catheter ablation utilized direct current (DC) electrical energy. This resulted in a high-voltage pulse of electrical energy that would ablate cardiac tissue, but with a difficult-to-control scope, often leading to significant complications.</li><li><span class="when">1980s</span>Radiofrequency (RF) energy was adapted to catheter-based cardiac ablation in the 1980s. RF alternating electrical current (300–550 kHz) delivered through a catheter tip results in local tissue heating and permanent injury, rendering the targeted tissue electrically inert. This type of ablation is similar to the technology used in electrosurgical techniques using a Bovie electrocautery device.</li><li><span class="when">Today</span>For &gt;35 years, RF delivery via catheters has been iteratively optimized such that it has become the most common and mainstay energy source for catheter ablation. Catheter ablation is indicated for a wide variety of clinical arrhythmias, including SVT, accessory pathways, atrial flutter, AF, PVCs, and VT.</li><li><span class="when">Other energy</span>Alternative ablative energy sources have been explored over the years, including cryothermy, light spectrum (laser), microwave, ultrasound, and more recently pulsed field electroporation, which injures targeted myocardium through high-energy, ultra-short pulses of electrical current that disrupts the lipid cell membrane, resulting in permanent cell death.</li><li><span class="when">Recently</span>Recently, the well-established ablative technique of stereotactic (focused and directed) external beam ionizing radiation has been applied to the heart to treat various arrhythmias, including VT and AF. This particular treatment modality holds promise given its ability to target regions of the heart that may be inaccessible to catheters, as well as the completely noninvasive nature of the procedure.</li></ol>
+    <div class="reveal" data-q="Why was direct current energy replaced by radiofrequency energy for catheter ablation, and how does RF injure tissue?">
+      <p>DC energy gave a high-voltage pulse that ablated tissue but with a difficult-to-control scope, often causing significant complications. RF alternating current (300–550 kHz) through the catheter tip heats the local tissue, causing permanent injury that renders it electrically inert.</p>
+    </div>
+    <div class="compare"><div><h4>Cryothermy</h4><p>A widely applied non-RF ablative energy source today is cryothermy, where an ablative catheter tip is cooled to a temperature range (typically below –40°C) that results in permanent tissue death. Cryothermy is most widely applied to ablation of paroxysmal atrial ablation, via an expandable balloon introduced sequentially into each pulmonary vein and cooled to produce a circumferential ablative lesion at the ostium/antrum of each pulmonary vein.</p></div><div><h4>Pulsed field ablation (PFA)</h4><p>Similar catheter-based tools utilizing pulsed field ablation (PFA) have also been introduced for the purpose of electrically isolating pulmonary veins during AF ablation.</p></div></div>
+    <h4>IMPLANTED ELECTRICAL DEVICE THERAPY</h4>
+    <p><b>The point:</b> a pacemaker keeps the rate up, while an ICD senses lethal ventricular arrhythmia and treats it.</p>
+    
+    <div class="tabs">
+      <div class="tab" data-label="Pacemakers"><p>Implanted cardiac rhythm management devices are commonly utilized to manage arrhythmia. The first definitive pacemaker was implanted in 1958, and this technology has evolved to be the mainstay in the management of bradyarrhythmias. Sinus node dysfunction and AV conduction disease, particularly with symptoms, are the primary indications for most implanted pacemakers. Pacemakers are typically implanted percutaneously, with insulated wires, or leads, inserted through the upper extremity venous system into the right atrial and/or ventricular myocardium, with the lead tip secured to the myocardium mechanically. The leads are connected to a pulse generator placed in the prepectoral space, which contains electronic circuitry and a battery, allowing sensing and/or delivery of pacing stimuli to maintain adequate heart rate.</p></div>
+      <div class="tab" data-label="Leadless pacemaker"><p>More recently, a completely leadless pacemaker inserted through a large femoral venous sheath directly into the RA or right ventricle endocardium has become available. Although these devices possess more limited pacing options, they likely reduce the risks associated with transvenous lead systems, including infection or lead fracture requiring extraction.</p></div>
+      <div class="tab" data-label="ICDs"><p>Implanted cardioverter-defibrillators (ICDs) are placed in a similar fashion to pacemakers. However, ICDs have the ability to sense abnormal ventricular arrhythmias and deliver either antitachycardia pacing or defibrillation to prevent sudden death. In patients who experience a potentially lethal ventricular arrhythmia, ICD therapy may be lifesaving. Indications for ICD therapy are considered for either primary prevention of sudden cardiac death (SCD) due to arrhythmia in an at-risk patient or as secondary prevention in a patient who has survived an SCD event.</p></div>
+      <div class="tab" data-label="Subcutaneous ICD"><p>More recently, a completely subcutaneous ICD system has become available, avoiding intravenous leads that increase risk for systemic infection, and potentially the procedure to extract a potentially fibrosed lead in cases of lead malfunction or endovascular infection.</p></div>
+    </div>
+    <div class="reveal" data-q="How do the main indications for a pacemaker and an ICD differ?">
+      <p>Pacemakers: sinus node dysfunction and AV conduction disease, particularly with symptoms. ICDs: primary prevention of sudden cardiac death in an at-risk patient, or secondary prevention in a patient who has survived an SCD event.</p>
+    </div>
+    
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Callans DJ: <i>Josephson’s Clinical Cardiac Electrophysiology: Techniques and Interpretations</i>, 7th ed. Philadelphia, Wolters Kluwer, 2024.</li>
+      <li>Ellenbogen K et al (eds): <i>Clinical Cardiac Pacing, Defibrillation, and Resynchronization Therapy</i>, 5th ed. Philadelphia, Elsevier, 2016.</li>
+      <li>Jalife J, Stevenson W (eds): <i>Zipes and Jalife’s Cardiac Electrophysiology: From Cell to Bedside</i>, 8th ed. Philadelphia, Elsevier, 2021.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Principles of Clinical Cardiac Electrophysiology">
+[
+  {
+    "q": "Which AP phase corresponds to the QRS deflection, and what generates it?",
+    "a": "Phase 0, the rapid upstroke, generated by the sodium current."
+  },
+  {
+    "q": "Which AP phases account for the ST segment and the T wave?",
+    "a": "Phases 1–2 account for the ST segment; phase 3 accounts for the T wave."
+  },
+  {
+    "q": "What currents balance to form the plateau (phase 2)?",
+    "a": "Repolarizing potassium currents against the depolarizing calcium current."
+  },
+  {
+    "q": "What causes phase 3 repolarization?",
+    "a": "Inactivation of the calcium current with persistent activation of potassium currents, predominantly IKr and IKs."
+  },
+  {
+    "q": "Which current sets the resting membrane potential?",
+    "a": "The potassium current IK1, the principal current in phase 4."
+  },
+  {
+    "q": "What does the PR interval mainly represent?",
+    "a": "The time from the start of atrial to the start of ventricular depolarization, mostly conduction through the AV node."
+  },
+  {
+    "q": "What is the “funny current” and which drug targets it?",
+    "a": "If, a semiselective Na/Ca channel current driving phase 4 depolarization in sinus nodal tissue; the target of ivabradine."
+  },
+  {
+    "q": "How do Purkinje and myocardial conduction velocities compare?",
+    "a": "Purkinje fibers conduct at 2–3 m/s, myocardial cells at 0.3–0.4 m/s."
+  },
+  {
+    "q": "Why is the T wave concordant with the QRS in most leads?",
+    "a": "Ventricular repolarization is slow and runs from the epicardial surface back toward the endocardium."
+  },
+  {
+    "q": "What are the three mechanisms of tachyarrhythmia?",
+    "a": "Enhanced automaticity, triggered activity (EADs or DADs) and reentry."
+  },
+  {
+    "q": "When do EADs and DADs occur?",
+    "a": "EADs typically in phases 2–3 of the AP; DADs in phase 4."
+  },
+  {
+    "q": "Name the factors that predispose to EADs and torsades des pointes.",
+    "a": "QT-prolonging medications, hypokalemia, hypomagnesemia and bradycardia."
+  },
+  {
+    "q": "What are the most commonly described causes of DADs?",
+    "a": "Digitalis glycoside toxicity, ischemia and catecholamines; the mechanism is increased intracellular Ca."
+  },
+  {
+    "q": "What two conditions are needed to start and sustain reentry?",
+    "a": "Unidirectional block and slow conduction within the circuit."
+  },
+  {
+    "q": "What is the wavelength of tachycardia?",
+    "a": "λ = θ × tr: conduction velocity multiplied by the refractory period; a circuit longer than this has an excitable gap."
+  },
+  {
+    "q": "Which mechanism does AF/VF perpetuation rely on?",
+    "a": "Functional reentry, with multiple wavefronts from multiple functional circuits."
+  },
+  {
+    "q": "How do K channel blockers act on reentry?",
+    "a": "They increase the refractory period, so the wavelength exceeds the circuit length and reentry cannot be sustained."
+  },
+  {
+    "q": "Why can Na channel blockers be proarrhythmic?",
+    "a": "Slowing conduction velocity can create a larger excitable gap and promote reentry, so sufficient dosing is required."
+  },
+  {
+    "q": "What is the best treatment of triggered arrhythmias?",
+    "a": "Correct the precipitating factor: remove digitalis, stop QT-prolonging drugs, or increase heart rate to shorten QT."
+  },
+  {
+    "q": "Is ablation effective for functional reentry?",
+    "a": "It appears ineffective, given the lack of a fixed circuit and multiple, often migratory, circuits."
+  },
+  {
+    "q": "How long does a standard ECG record, and what does that imply?",
+    "a": "Only about 6 s, so intermittent arrhythmias may be missed and ambulatory monitoring is needed."
+  },
+  {
+    "q": "Which monitor suits daily symptoms, and which is inappropriate in syncope?",
+    "a": "A 24- or 48-h Holter suits daily symptoms; a patient-activated event recorder is inappropriate in syncope."
+  },
+  {
+    "q": "What is the role of tilt table testing?",
+    "a": "Unclear because of poor sensitivity and specificity; seldom indicated after a careful history shows a neurally mediated cause."
+  },
+  {
+    "q": "Which class IC agents are named, and what are their kinetics?",
+    "a": "Flecainide and propafenone; slow binding kinetics and high potency."
+  },
+  {
+    "q": "Which drugs are class IA and IB?",
+    "a": "IA: procainamide, quinidine (intermediate kinetics and potency). IB: lidocaine, mexiletine (rapid kinetics, low potency)."
+  },
+  {
+    "q": "Which agents are named as class III, and what do they target?",
+    "a": "Sotalol, dofetilide and ibutilide target the Kv11.1 K channel (KCNH2) and risk QT prolongation."
+  },
+  {
+    "q": "Which agents do not fit the Vaughan-Williams schema?",
+    "a": "Adenosine and digitalis glycoside; amiodarone has properties of all classes."
+  },
+  {
+    "q": "What energy and frequency does RF ablation use?",
+    "a": "RF alternating current at 300–550 kHz heats tissue through the catheter tip, causing permanent injury."
+  },
+  {
+    "q": "How is cryothermy typically used?",
+    "a": "A catheter tip cooled below –40°C; an expandable balloon is cooled in each pulmonary vein to make a circumferential lesion at the ostium/antrum (applied to paroxysmal atrial ablation)."
+  },
+  {
+    "q": "Primary indications for a pacemaker versus an ICD?",
+    "a": "Pacemaker: sinus node dysfunction and AV conduction disease. ICD: primary or secondary prevention of sudden cardiac death."
+  }
+]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Principles of Clinical Cardiac Electrophysiology">
+[
+  {
+    "q": "A hypokalemic patient taking a QT-prolonging drug develops torsades des pointes. The underlying mechanism is:",
+    "options": [
+      "Delayed afterdepolarizations",
+      "Early afterdepolarizations",
+      "Anatomic reentry",
+      "Enhanced SA node automaticity"
+    ],
+    "answer": 1,
+    "explain": "EADs occur in phases 2–3 and are promoted by QT prolongation, hypokalemia, hypomagnesemia and bradycardia. DADs occur in phase 4 and arise with digitalis toxicity, ischemia and catecholamines, which is the tempting wrong option."
+  },
+  {
+    "q": "Bidirectional ventricular tachycardia in a patient with digitalis toxicity reflects:",
+    "options": [
+      "Early afterdepolarizations",
+      "Functional reentry",
+      "Delayed afterdepolarizations",
+      "Suppressed automaticity"
+    ],
+    "answer": 2,
+    "explain": "Increased intracellular Ca drives repetitive phase 4 depolarizations (DADs), with digitalis toxicity a classic cause. EADs would be linked to QT prolongation instead."
+  },
+  {
+    "q": "Which AP phase and current generate the QRS deflection?",
+    "options": [
+      "Phase 0, sodium current",
+      "Phase 2, calcium current",
+      "Phase 3, IKr and IKs",
+      "Phase 4, IK1"
+    ],
+    "answer": 0,
+    "explain": "The rapid phase 0 upstroke is carried by the Na current and corresponds to the QRS. Phase 3 corresponds to the T wave, and phase 4 to the segment between the T wave and the next QRS."
+  },
+  {
+    "q": "In a reentrant circuit, which change makes reentry LEAST likely to be sustained?",
+    "options": [
+      "Slower conduction velocity",
+      "Shorter refractory period",
+      "Longer refractory period",
+      "A larger anatomic barrier with the same velocity"
+    ],
+    "answer": 2,
+    "explain": "A longer refractory period increases the wavelength (θ × tr) beyond the circuit length, removing the excitable gap. Slower conduction shortens the wavelength and can promote reentry."
+  },
+  {
+    "q": "Which statement about Na channel blockers in reentrant arrhythmia is correct?",
+    "options": [
+      "They cannot cause arrhythmia",
+      "They may be proarrhythmic by creating a larger excitable gap, so dosing must slow conduction enough to extinguish the circuit",
+      "They act by increasing refractoriness",
+      "They treat nodal arrhythmias by blocking Ca channels"
+    ],
+    "answer": 1,
+    "explain": "Slowing conduction can paradoxically promote reentry; adequate dosing is required to abolish circuit conduction. K channel blockers, not Na blockers, increase refractoriness."
+  },
+  {
+    "q": "A patient has syncope and suspected arrhythmia. Which monitoring strategy does the book call inappropriate?",
+    "options": [
+      "A patient-activated event recorder",
+      "A 24-h Holter monitor",
+      "A 12-lead ECG",
+      "Echocardiography"
+    ],
+    "answer": 0,
+    "explain": "After syncope the arrhythmic event has likely passed once the patient reawakens, so a patient-activated recorder is inappropriate. The other options are not judged inappropriate."
+  },
+  {
+    "q": "A patient has symptoms every day. The most appropriate ambulatory test is:",
+    "options": [
+      "Tilt table test",
+      "24- or 48-h Holter monitor",
+      "Invasive EP study",
+      "Cardiac PET"
+    ],
+    "answer": 1,
+    "explain": "Monitoring is chosen by the cadence of symptoms; daily symptoms suit a 24- or 48-h continuous Holter monitor. EP study and PET are not first monitoring tools."
+  },
+  {
+    "q": "Suspected long QT syndrome: which finding on an ECG-monitored treadmill test is helpful?",
+    "options": [
+      "The QT shortens appropriately",
+      "The QT fails to shorten appropriately with increased heart rate",
+      "The PR interval lengthens",
+      "The ST segment elevates"
+    ],
+    "answer": 1,
+    "explain": "The book notes that a QT interval that fails to shorten appropriately with increased heart rate may help. A normally shortening QT argues against it."
+  },
+  {
+    "q": "Which drug is classified as IC?",
+    "options": [
+      "Lidocaine",
+      "Quinidine",
+      "Flecainide",
+      "Sotalol"
+    ],
+    "answer": 2,
+    "explain": "Flecainide and propafenone are class IC (slow kinetics, high potency). Lidocaine is IB, quinidine IA, and sotalol is named as class III."
+  },
+  {
+    "q": "A man has automaticity-driven tachycardia, but the EP study fails to induce it. This is:",
+    "options": [
+      "Impossible; EP study always elicits tachycardia",
+      "Expected sometimes, since initiation is often transient and multifactorial",
+      "Evidence for reentry",
+      "Proof that the ECG is normal"
+    ],
+    "answer": 1,
+    "explain": "For automaticity-driven tachycardia, EP study may fail to elicit arrhythmia because of its transient and multifactorial initiation. It does not prove reentry."
+  },
+  {
+    "q": "Which best describes catheter ablation for functional reentry such as AF or VF?",
+    "options": [
+      "Highly effective at a single focus",
+      "Effective when circuit is anatomic only",
+      "Mechanical disruption of identified sites appears ineffective",
+      "Always unnecessary"
+    ],
+    "answer": 2,
+    "explain": "Lacking a fixed circuit, and with multiple migratory circuits, ablating identified sites of functional reentry appears ineffective. It is effective for focal automaticity and anatomic circuits."
+  },
+  {
+    "q": "Which is the most suitable next test for a patient suspected of having structural heart disease causing arrhythmia?",
+    "options": [
+      "Echocardiography",
+      "Tilt table testing",
+      "Carotid sinus massage",
+      "Patient-activated recorder"
+    ],
+    "answer": 0,
+    "explain": "Echocardiography is most often the best next test, assessing structure, LV function, and atrial dimensions and mitral valve in AF. The others are for provocation or monitoring."
+  },
+  {
+    "q": "Which of these is a pacemaker indication?",
+    "options": [
+      "Primary prevention of sudden cardiac death",
+      "Symptomatic sinus node dysfunction",
+      "Paroxysmal AF",
+      "Torsades from hypokalemia"
+    ],
+    "answer": 1,
+    "explain": "Symptomatic sinus node dysfunction and AV conduction disease are the primary pacemaker indications. Primary prevention of SCD is an ICD indication."
+  },
+  {
+    "q": "Which agent exhibits properties of all antiarrhythmic classes?",
+    "options": [
+      "Adenosine",
+      "Digitalis",
+      "Amiodarone",
+      "Ibutilide"
+    ],
+    "answer": 2,
+    "explain": "Amiodarone has properties of all AAD classes. Adenosine and digitalis do not fit the schema, and ibutilide is class III."
+  },
+  {
+    "q": "The sinus rate at any moment reflects:",
+    "options": [
+      "Only sympathetic tone",
+      "A dynamic balance of sympathetic and parasympathetic input, with the latter dominating at rest",
+      "The AV node alone",
+      "The gap junctions"
+    ],
+    "answer": 1,
+    "explain": "The book describes a dynamic balance with parasympathetic dominance in the restful state; the intrinsic heart rate is the rate without any autonomic input."
+  }
+]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

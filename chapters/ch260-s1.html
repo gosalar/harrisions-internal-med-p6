@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="en" data-part="6">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 260 · Premature Ventricular Contractions, Nonsustained Ventricular Tachycardia, and Accelerated Idioventricular Rhythm — Harrison’s 22e · Part 6</title>
+<meta name="description" content="How to read a PVC for its origin and substrate, tell benign ventricular ectopy from the rare dangerous kind, and choose between reassurance, drugs, ablation and an ICD.">
+<meta name="theme-color" content="#f3ede1">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch260-s1.js"></script>
+<style>
+#w-origin .w-select, #w-icd .w-select { width: 100%; }
+#w-triage .tri-item { padding: 10px 0; border-top: 1px solid var(--line); }
+#w-triage .tri-item:first-of-type { border-top: 0; }
+#w-triage .tri-item p { margin: 0 0 8px; }
+#w-triage .tri-fb { margin: 8px 0 0; font-size: 15px; }
+#w-icd .icd-list { list-style: none; margin: 8px 0 0; padding: 0; }
+#w-icd .icd-list li { padding: 8px 0; border-top: 1px solid var(--line); font-size: 15px; }
+#w-burden .bu-marks { position: relative; height: 18px; font-family: var(--mono); font-size: 12px; color: var(--muted); }
+#w-burden .bu-marks span { position: absolute; top: 0; }
+</style>
+</head>
+<body data-ch="260" data-section="ch260-s1" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="260">
+    <p class="eyebrow">Part 6 · Chapter 260 · Page 1 of 1</p>
+    <h1>Premature Ventricular Contractions, Nonsustained Ventricular Tachycardia, and Accelerated Idioventricular Rhythm</h1>
+    <p class="authors">Premature Ventricular Contractions Nonsustained Ventricular Tachycardia and Accelerated · William H. Sauer, Usha B. Tedrow</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~15 min</span>
+      <span class="chip">4 figures</span>
+      <span class="chip">0 tables</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">Ventricular ectopy turns up on almost every telemetry strip and Holter report, and most of it is benign; the skill is spotting the few patterns that are not. This page teaches you to read the QRS for site of origin and substrate, decide who needs a work-up, and choose between reassurance, drugs, ablation and an ICD.</p>
+    <div class="hero-trace" aria-hidden="true">
+      <svg viewBox="0 0 1200 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+        <path d="M0 44 H70 l8-9 9 9 H150 l6 2 5-24 9 52 7-40 5 10 H330 l8-10 9 10 H430 l6 2 5-24 9 52 7-40 5 10 H620 l8-10 9 10 H720 l6 2 5-24 9 52 7-40 5 10 H920 l8-10 9 10 H1020 l6 2 5-24 9 52 7-40 5 10 H1200"/>
+      </svg>
+    </div>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Locate the likely origin of a PVC from lead V1 and the frontal plane axis.</li>
+    <li>Separate reassuring from concerning features of PVCs and NSVT, and decide who needs a work-up.</li>
+    <li>Choose the steps for symptomatic idiopathic PVCs, and explain why ablation can fail.</li>
+    <li>Decide whether an ICD is indicated after MI or in heart failure from timing, ejection fraction and NYHA class.</li>
+    <li>Judge whether a PVC burden is high enough to depress ventricular function.</li>
+    <li>Recognize an accelerated idioventricular rhythm and decide whether it needs treatment.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>Most ventricular ectopy (PVCs, NSVT, AIVR) is asymptomatic and needs no specific treatment, especially with a structurally normal heart and a normal ECG; rarely it signals structural heart disease and a risk of sudden death.</li>
+      <li>The QRS morphology gives the site of origin (V1 and the frontal plane axis) and hints at the substrate: right bundle branch block configuration, multifocal PVCs and broad, notched, slurred QRS favour structural disease.</li>
+      <li>Idiopathic PVCs and NSVT: reassure, avoid stimulants, then β-blockers or verapamil/diltiazem, then membrane active drugs or catheter ablation (effective in ~90%).</li>
+      <li>After MI and in heart failure, suppressing ectopy with drugs has not been shown to improve survival; ICDs are the therapy that protects against sudden death in the high-risk groups.</li>
+      <li>PVCs at least 10–20% of total beats over 24 h can depress ventricular function, and suppression (often ablation) can help.</li>
+      <li>AIVR is three or more ventricular beats at a rate slower than 100 beats/min; treat the cause and any bradycardia, not the rhythm itself.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="overview">
+    <h2>Overview</h2>
+    <p>Ventricular ectopic beats are very common and may be identified during outpatient or inpatient telemetry monitoring either due to symptoms of palpitations or as an incidental finding. In most cases, ventricular ectopy, presenting as premature ventricular contractions (PVCs), nonsustained ventricular tachycardia (NSVT), and accelerated idioventricular rhythm (AIVR), is asymptomatic and does not require specific treatment.</p>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>While most commonly benign when presenting in patients with structurally normal hearts and normal electrocardiograms (ECGs), these ventricular arrhythmias can rarely be associated with structural heart disease and a risk of sudden death.</p></aside>
+    <div class="reveal" data-q="Telemetry shows frequent asymptomatic PVCs in a patient whose heart and ECG are normal. Which two things must you still decide?">
+      <p>Whether anything points to structural heart disease or a sudden-death syndrome (that is the rare, dangerous case), and whether the patient has symptoms. With no such concern, the book says ectopy is usually asymptomatic and needs no specific treatment. The sections below teach you how to tell the two apart.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="n">PVC</span><span class="l">premature ventricular contraction</span></div>
+      <div class="stat"><span class="n">NSVT</span><span class="l">nonsustained ventricular tachycardia</span></div>
+      <div class="stat"><span class="n">AIVR</span><span class="l">accelerated idioventricular rhythm</span></div>
+    </div>
+  </section>
+
+  <section class="sec" id="premature-ventricular-contractions-and" data-toc="PVCs and NSVT">
+    <h2>Premature Ventricular Contractions and Nonsustained Ventricular Tachycardia</h2>
+    <h3>Mechanism and what PVCs signal</h3>
+    <p>PVCs are very common and can be due to enhanced automaticity, triggered automaticity, or localized reentry. PVCs are often sensitive to sympathetic stimulation and can be a sign of increased sympathetic tone, myocardial ischemia, hypoxia, electrolyte abnormalities, or underlying heart disease.</p>
+    <aside class="callout pitfall"><p class="callout-title">Warning sign</p><p>During myocardial ischemia or in association with other structural heart disease, PVCs can be a harbinger of sustained ventricular tachycardia (VT) or ventricular fibrillation (VF).</p></aside>
+
+    <h3>The ECG suggests whether the heart is diseased</h3>
+    <p>The ECG characteristics of the arrhythmia are often suggestive of whether structural heart disease is present.</p>
+    <div class="compare">
+      <div><h4>Relatively normal myocardium</h4><p>PVCs with smooth uninterrupted contours and sharp QRS deflections may suggest an ectopic focus in relatively normal myocardium.</p></div>
+      <div><h4>Diseased substrate</h4><p>Broad notching and slurred QRS deflections may suggest a diseased myocardial substrate.</p></div>
+    </div>
+
+    <h3>The QRS suggests the site of origin</h3>
+    <p>The QRS morphology also suggests the likely site of origin within the ventricle. Two clues do the work: lead V1 (side) and the frontal plane axis (level).</p>
+    <div class="cards two">
+      <div class="card"><span class="tag">Lead V1</span><h4>Dominant S wave</h4><p>PVCs that have a dominant S wave in V1, referred to as a left bundle branch block–like configuration, originate from the right ventricle or interventricular septum.</p></div>
+      <div class="card"><span class="tag">Lead V1</span><h4>Dominant R wave</h4><p>Those with a dominant R wave in V1 originate from the left ventricle.</p></div>
+      <div class="card"><span class="tag">Axis</span><h4>Superior frontal plane axis</h4><p>A superior frontal plane axis (negative in II, III, aVF) indicates initial depolarization of the inferior wall (diaphragmatic aspect of the heart).</p></div>
+      <div class="card"><span class="tag">Axis</span><h4>Inferior frontal plane axis</h4><p>An inferior frontal plane axis (positive in II, III, aVF) indicates an origin in the cranial aspect of the heart.</p></div>
+    </div>
+    <p>The location of arrhythmia origin often suggests the nature of underlying heart disease.</p>
+
+    <div class="widget" id="w-origin">
+      <div class="w-head"><span class="w-badge">Lead tool</span><h4>Where does this PVC come from?</h4></div>
+      <div class="w-body"></div>
+    </div>
+
+    <div class="reveal" data-q="A PVC has a dominant S wave in V1 and is positive in II, III and aVF. Which side and which level of the heart does it come from?">
+      <p>The dominant S wave in V1 (left bundle branch block–like) points to the right ventricle or interventricular septum. The positive II, III and aVF (inferior axis) place the origin in the cranial aspect of the heart.</p>
+    </div>
+
+    <h3>Which patterns point to structural disease</h3>
+    <ul>
+      <li>Most common ventricular arrhythmias that are not associated with structural heart disease have a left bundle branch block–like configuration.</li>
+      <li>PVCs with a right bundle branch block configuration are more likely to be associated with structural heart disease.</li>
+      <li>Multiple morphologies of PVCs (multifocal PVCs) are also more likely to indicate structural heart disease or a myopathic disease process.</li>
+      <li>In patients with heart disease, greater frequency and complexity (couplets and NSVT) of these arrhythmias are associated with more severe disease.</li>
+    </ul>
+    <div class="reveal" data-q="Why would multifocal PVCs worry you more than a single repeated morphology?">
+      <p>Because multiple morphologies are more likely to indicate structural heart disease or a myopathic disease process, whereas a single focus (for example in the outflow tract) fits the common benign pattern.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pvcs-and-nsvt-during-acute-illness" data-toc="During acute illness">
+    <h2>PVCs and NSVT During Acute Illness</h2>
+    <p>These arrhythmias are often encountered in patients who are being evaluated in the emergency department or who have been hospitalized and are on an ambulatory cardiac monitor. When encountered during acute illness or as a new finding, evaluation should focus on detection and correction of potential aggravating factors and causes, specifically:</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Look for</span><h4>Myocardial ischemia</h4><p>Detect it and correct it.</p></div>
+      <div class="card"><span class="tag">Look for</span><h4>Ventricular dysfunction</h4><p>Detect it and correct it.</p></div>
+      <div class="card"><span class="tag">Look for</span><h4>Electrolyte abnormalities</h4><p>Most commonly hypokalemia.</p></div>
+    </div>
+    <p>If there is a suspicion of underlying heart disease, then this should be evaluated.</p>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>Otherwise, asymptomatic PVCs and NSVT in the hospitalized patient do not indicate any specific treatment outside the patient’s presenting illness.</p></aside>
+    <div class="reveal" data-q="A hospitalized patient has new asymptomatic NSVT on telemetry and no known heart disease. What do you do first, and what do you not do?">
+      <p>Look for and correct aggravating factors: ischemia, ventricular dysfunction and electrolyte abnormalities, most commonly hypokalemia. Evaluate for underlying heart disease if you suspect it. You do not start specific antiarrhythmic treatment for asymptomatic PVCs or NSVT beyond treating the presenting illness.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pvcs-and-nsvt-in-patients-without-heart" data-toc="Without heart disease">
+    <h2>PVCs and NSVT in Patients Without Heart Disease</h2>
+    <h3>Where benign (idiopathic) ectopy arises</h3>
+    <p>Idiopathic ventricular arrhythmias frequently originate from the left or right ventricular outflow tracts near the valve annuli, giving rise to PVCs or VT that have a left bundle branch block–like configuration, with an inferiorly directed frontal plane axis, as discussed below. Other regions that give rise to PVCs in normal hearts include the papillary muscles and fascicular tissue.</p>
+
+    <h3>Reassuring versus concerning NSVT</h3>
+    <div class="compare">
+      <div><h4>Reassuring</h4><p>NSVT from a benign idiopathic source is usually monomorphic, with rates &lt;200 beats/min.</p></div>
+      <div><h4>Concerning</h4><p>NSVT that is very rapid, polymorphic, or with a first beat that occurs prior to the peak of the T wave (“short-coupled”) is uncommon and should prompt concern and careful evaluation for underlying disease or genetic syndromes associated with sudden death.</p></div>
+    </div>
+
+    <div class="widget" id="w-triage">
+      <div class="w-head"><span class="w-badge">Sorter</span><h4>Reassuring or concerning?</h4></div>
+      <div class="w-body"></div>
+    </div>
+
+    <h3>Family history and the 12-lead ECG</h3>
+    <p>A family history of sudden death should prompt evaluation for genetic syndromes associated with sudden death, including cardiomyopathy, long QT syndrome, and arrhythmogenic right ventricular cardiomyopathy (ARVC) (see below). Any abnormality on the 12-lead ECG warrants further evaluation. Repolarization abnormalities are seen in a number of genetically determined syndromes associated with sudden death, including the long QT syndrome, Brugada syndrome, ARVC, and hypertrophic cardiomyopathy (Fig. 260-1).</p>
+    <figure class="fig" id="fig-260-1">
+      <img src="../assets/img/ch260/fig260-1.png" alt="Two columns of three electrocardiogram panels (panel A on the left, panel B on the right), each showing precordial leads V1, V2, and V3 with lead labels beside the traces. Panel A shows T-wave inversion and small notches at the end of the QRS (epsilon waves) marked by arrows in V1 and V3; panel B shows ST elevation in V1 and V2." width="930" height="642">
+      <figcaption><b>Figure 260-1</b> Electrocardiogram leads depicting Brugada syndrome. Precordial chest leads V1–V3 showing typical abnormalities of arrhythmogenic right ventricular cardiomyopathy (ARVC) (A) and Brugada syndrome (B). In ARVC, there is T inversion and delayed ventricular activation manifest as epsilon waves (arrows). Panel B shows ST elevation in V1 and V2 typical of the Brugada syndrome.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Compare the two columns lead by lead (V1, V2, V3). Panel A (ARVC): look for T inversion and the notch after the QRS marked by arrows, the epsilon wave of delayed ventricular activation. Panel B (Brugada syndrome): look for ST elevation in V1 and V2.</p></aside>
+    </figure>
+    <div class="reveal" data-q="Look at Figure 260-1. What distinguishes the ARVC tracing from the Brugada tracing in V1–V3?">
+      <p>ARVC (panel A) shows T inversion and delayed ventricular activation manifest as epsilon waves (arrows). Brugada syndrome (panel B) shows ST elevation in V1 and V2.</p>
+    </div>
+
+    <h3>Looking for structural abnormality</h3>
+    <p>Structural abnormalities such as mitral valve prolapse and mitral annular disjunction can be associated with papillary muscle PVCs and sudden death. Three tests complete the evaluation:</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Echocardiogram</span><h4>Structure and function</h4><p>An echocardiogram is often necessary to assess ventricular function, wall motion abnormalities, and valvular heart disease.</p></div>
+      <div class="card"><span class="tag">Cardiac MRI</span><h4>Function and scar</h4><p>Contrast-enhanced cardiac magnetic resonance imaging (MRI) is also useful for this purpose and for the detection of ventricular scarring that is the substrate for sustained VT.</p></div>
+      <div class="card"><span class="tag">Exercise</span><h4>Stress testing</h4><p>Exercise stress testing should be performed in patients with effort-related symptoms and for those at risk for coronary artery disease.</p></div>
+    </div>
+    <div class="reveal" data-q="Which test would you add to the echocardiogram to look for ventricular scar, and why does scar matter?">
+      <p>Contrast-enhanced cardiac MRI. Ventricular scarring is the substrate for sustained VT.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="treatment-of-idiopathic-arrhythmias" data-toc="Treating idiopathic">
+    <h2>Treatment of Idiopathic Arrhythmias</h2>
+    <p>For PVCs and NSVT in the absence of structural heart disease or a genetic sudden death syndrome, no specific therapy is needed unless the patient has significant symptoms or evidence that frequent PVCs are depressing ventricular function (see below).</p>
+    <ol class="steps">
+      <li><b>Reassure</b>Reassurance that the arrhythmia is benign is often sufficient to allow the patient to cope with the symptoms, which will often wax and wane in frequency over years.</li>
+      <li><b>Avoid stimulants</b>Avoiding stimulants, such as caffeine and alcohol, is helpful in some patients.</li>
+      <li><b>β-blockers or calcium channel blockers</b>If symptoms require treatment, β-adrenergic blockers and nondihydropyridine calcium channel blockers (verapamil and diltiazem) are sometimes helpful.</li>
+      <li><b>Membrane active drugs or ablation</b>If these fail, more membrane active antiarrhythmic drugs and catheter ablation are options. The antiarrhythmic agents flecainide, propafenone, mexiletine, and amiodarone can be effective, but the potential for side effects warrants careful consideration prior to prescribing these agents for long-term use.</li>
+    </ol>
+    <div class="stats">
+      <div class="stat"><span class="n">~90%</span><span class="l">of patients: arrhythmia suppressed by catheter ablation</span></div>
+    </div>
+    <p>Catheter ablation is effective at suppressing this arrhythmia in ~90% of patients. Failure of ablation is usually due to:</p>
+    <ul>
+      <li>inability to provoke the arrhythmia for mapping in the electrophysiology laboratory, or</li>
+      <li>a site of origin near a vital structure, such as the coronary arteries or His-Purkinje system, or</li>
+      <li>a site of origin that is not accessible because it lies deep within the myocardium.</li>
+    </ul>
+    <div class="reveal" data-q="A patient with symptomatic idiopathic PVCs has had reassurance and stopped caffeine. What do you try next, and what if that fails?">
+      <p>A β-adrenergic blocker or a nondihydropyridine calcium channel blocker (verapamil or diltiazem). If these fail, more membrane active antiarrhythmic drugs (flecainide, propafenone, mexiletine, amiodarone, weighing side effects for long-term use) and catheter ablation, which suppresses the arrhythmia in ~90%, are options.</p>
+    </div>
+    <div class="reveal" data-q="Name three reasons catheter ablation fails.">
+      <p>The arrhythmia cannot be provoked for mapping in the electrophysiology laboratory; the site of origin is near a vital structure such as the coronary arteries or His-Purkinje system; or the site is not accessible because it is deep within the myocardium.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pvcs-and-nsvt-associated-with-acute" data-toc="Acute coronary syndromes">
+    <h2>PVCs and NSVT Associated with Acute Coronary Syndromes</h2>
+    <p>Choose a stage of the infarct to read what the book says about it.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Peri-infarct">
+        <p>In the peri-infarct period, PVCs and NSVT are common and can be an early manifestation of ischemia and a harbinger of subsequent VF. Treatment with β-adrenergic blockers and correction of hypokalemia and hypomagnesemia reduce the risk of VF. Routine administration of antiarrhythmic drugs such as lidocaine or amiodarone does not reduce mortality and is not indicated for suppression of PVCs or asymptomatic NSVT but may be implemented transiently if an episode of sustained VT or VF occurs, with the goal of reducing the likelihood of a subsequent episode.</p>
+      </div>
+      <div class="tab" data-label="After recovery">
+        <p>Following recovery from acute myocardial infarction (MI), frequent PVCs (typically &gt;10 PVCs/h), repetitive PVCs with couplets, and NSVT are markers for depressed ventricular function and increased mortality, but routine antiarrhythmic drug therapy to suppress these arrhythmias has not been shown to improve mortality. Therefore, amiodarone is an option for treatment of symptomatic arrhythmias in this population when the potential benefit outweighs its potential toxicities. β-Adrenergic blockers reduce sudden death but have limited effect on spontaneous arrhythmias.</p>
+      </div>
+      <div class="tab" data-label="ICDs">
+        <p>For survivors of an acute MI, an implantable cardioverter-defibrillator (ICD) reduces mortality in certain high-risk groups: patients who have survived &gt;40 days after the acute MI and have a left ventricular ejection fraction of &lt;30%, or who have an ejection fraction &lt;35% and have symptomatic heart failure (functional class II or III); and patients &gt;5 days after MI who have a reduced left ventricular ejection fraction, NSVT, and inducible sustained VT or VF on electrophysiologic testing. ICDs do not reduce total mortality when routinely implanted early after MI and have not been demonstrated to improve mortality when implanted early after coronary artery revascularization.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="In the first hours of an MI the monitor shows PVCs and brief NSVT, with no sustained VT. Which measures reduce the risk of VF, and which one is not indicated?">
+      <p>β-adrenergic blockers and correction of hypokalemia and hypomagnesemia reduce the risk of VF. Routine lidocaine or amiodarone does not reduce mortality and is not indicated for PVCs or asymptomatic NSVT, though it may be given transiently after an episode of sustained VT or VF.</p>
+    </div>
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>Do not mistake a marker for a target. Frequent PVCs (typically &gt;10 PVCs/h), couplets and NSVT after MI mark depressed ventricular function and increased mortality, but routine drug suppression has not been shown to improve mortality.</p></aside>
+
+    <div class="widget" id="w-icd">
+      <div class="w-head"><span class="w-badge">Decision tool</span><h4>Is an ICD indicated after MI?</h4></div>
+      <div class="w-body"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="pvcs-and-nsvt-associated-with-depressed" data-toc="Heart failure">
+    <h2>PVCs and NSVT Associated with Depressed Ventricular Function and Heart Failure</h2>
+    <p>PVCs and NSVT are common in patients with depressed ventricular function and heart failure and are markers for disease severity and increased mortality, but antiarrhythmic drug therapy to suppress these arrhythmias has not been shown to improve survival.</p>
+    <div class="compare">
+      <div><h4>Drugs</h4>
+        <ul>
+          <li>The use of antiarrhythmic drugs whose major action is blockade of the cardiac sodium channel (flecainide, propafenone, mexiletine, quinidine, and disopyramide) is avoided in patients with structural heart disease because of a risk of proarrhythmia and negative inotropic effects.</li>
+          <li>Amiodarone suppresses ventricular ectopy and reduces sudden death but does not improve overall survival.</li>
+        </ul>
+      </div>
+      <div><h4>ICDs</h4>
+        <ul>
+          <li>ICDs are the major therapy to protect against sudden death in patients at high risk and are recommended for those with a left ventricular ejection fraction &lt;35% and New York Heart Association class II or III heart failure, in whom they reduce mortality from 36 to 29% over 5 years.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="n">36% → 29%</span><span class="l">mortality over 5 years with an ICD (LVEF &lt;35%, NYHA class II or III)</span></div>
+    </div>
+    <div class="reveal" data-q="A patient with an LVEF of 30% and NYHA class II heart failure has frequent PVCs. Would you reach for flecainide or an ICD, and why?">
+      <p>An ICD. Sodium channel blockers (flecainide, propafenone, mexiletine, quinidine, disopyramide) are avoided in structural heart disease because of proarrhythmia and negative inotropic effects, and drug suppression has not been shown to improve survival. An ICD is recommended for LVEF &lt;35% with NYHA class II or III heart failure (mortality 36 to 29% over 5 years).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pvc-and-nsvt-associated-with-other" data-toc="Other cardiac diseases">
+    <h2>PVC and NSVT Associated with Other Cardiac Diseases</h2>
+    <p>Ventricular ectopy is associated with increased mortality in patients with hypertrophic cardiomyopathy or with congenital heart disease associated with right or left ventricular dysfunction. In these patients, management is similar to that for patients with ventricular dysfunction.</p>
+    <ul>
+      <li>Pharmacologic suppression of the arrhythmia has not been shown to improve mortality.</li>
+      <li>ICDs are indicated for patients considered at high risk for sudden cardiac death.</li>
+    </ul>
+    <div class="reveal" data-q="In hypertrophic cardiomyopathy with frequent ventricular ectopy, what does drug suppression achieve for mortality, and what protects the high-risk patient?">
+      <p>Pharmacologic suppression has not been shown to improve mortality. ICDs are indicated for patients considered at high risk for sudden cardiac death.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pvc-induced-ventricular-dysfunction" data-toc="PVC-induced dysfunction">
+    <h2>PVC-Induced Ventricular Dysfunction</h2>
+    <p>Very frequent ventricular ectopy and repetitive NSVT can depress ventricular function, possibly through an effect similar to chronic tachycardia or by inducing ventricular dyssynchrony. Depression of ventricular function rarely occurs unless PVCs account for at least 10–20% of total beats over a 24-h period, and only a minority of patients with PVCs will have a reversible cardiomyopathy.</p>
+
+    <div class="widget" id="w-burden">
+      <div class="w-head"><span class="w-badge">Calculator</span><h4>PVC burden over 24 hours</h4></div>
+      <div class="w-body"></div>
+    </div>
+
+    <h3>Where the PVCs come from</h3>
+    <p>Often the PVCs are idiopathic and unifocal, most commonly originating from the outflow tract regions or left ventricular papillary muscles (Fig. 260-2), where they can be targeted for ablation.</p>
+    <figure class="fig" id="fig-260-2">
+      <img src="../assets/img/ch260/fig260-2.png" alt="A twelve-lead electrocardiogram on pink grid paper, arranged in three rows of four leads (I, aVR, V1, V4; II, aVL, V2, V5; III, aVF, V3, V6). Sinus beats alternate one-for-one with wide, abnormal complexes (ventricular bigeminy), the abnormal beats having a different morphology and axis from the sinus beats." width="1396" height="739">
+      <figcaption><b>Figure 260-2</b> Ventricular bigeminy with premature ventricular contractions (PVCs) originating from the posteromedial papillary muscle. Twelve-lead electrocardiogram showing normal sinus rhythm with ventricular bigeminy. The PVCs have a right bundle branch block configuration in V1 with superiorly directed axis. The leads V4–V6 are negative. The configuration is consistent with a PVC origin in the posteromedial papillary muscle of the left ventricle.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Every other beat is a wide, different complex (bigeminy). Apply the two clues: a right bundle branch block configuration in V1 means a dominant R wave, so a left ventricular origin; a superiorly directed axis means initial depolarization of the inferior wall; V4–V6 are negative.</p></aside>
+    </figure>
+    <p>Other sites of origin such as the mitral and tricuspid valve annuli, right ventricular moderator band, and even the epicardial surface of the heart also occur (Fig. 260-3).</p>
+    <figure class="fig" id="fig-260-3">
+      <img src="../assets/img/ch260/fig260-3.png" alt="Two panels. On the left is a purple three-dimensional electroanatomic shell of the left ventricle seen from above, with a grey catheter curving down into it and small maroon/red dots marking ablation lesions. On the right is a recording screen with the twelve surface leads (I, II, III, aVR, aVL, aVF, V1–V6) shown as paired traces, with a vertical marker and a correlation value printed beside each lead." width="1304" height="1046">
+      <figcaption><b>Figure 260-3</b> Catheter ablation of premature ventricular contractions (PVCs) from the left ventricular outflow tract. Shown is an electroanatomic map on the left and PVC morphology with superimposed pacing morphology on the right. The left ventricle is seen from the atrial side (posteriorly), and an ablation catheter is seen passing through the aortic valve at the top of the electroanatomic map and contacting the anterolateral portion of the left ventricular outflow tract. Maroon dots are ablation lesions that have been delivered at the site of interest. Pacing from the site of interest generates a QRS complex very similar to the clinical PVC as seen on the right.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Left: the electroanatomic map with the ablation catheter at the left ventricular outflow tract; maroon dots are the lesions. Right: the clinical PVC with the pacing morphology superimposed. Pacing from the site of interest generates a QRS complex very similar to the clinical PVC.</p></aside>
+    </figure>
+
+    <h3>Predicting who is at risk</h3>
+    <p>The factors that can potentially predict development of heart failure and increased risk of adverse outcomes include PVC frequency, characteristics of the PVC morphology, and timing of the PVC coupling interval. In addition, the presence of late gadolinium enhancement on cardiac MRI may suggest the presence of an additional underlying cardiomyopathic process.</p>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>The degree of expected recovery of ventricular function with PVC suppression is difficult to predict. Even in the setting of known underlying cardiomyopathy, controlling frequent ventricular ectopy can be helpful to improve ejection fraction and improve other factors such as delivery of resynchronization pacing.</p></aside>
+    <div class="reveal" data-q="Does a high PVC burden guarantee that suppressing the PVCs will restore ejection fraction? Name the clues that suggest another cardiomyopathic process is also present.">
+      <p>No. Only a minority of patients with PVCs will have a reversible cardiomyopathy, and the degree of recovery is difficult to predict. Late gadolinium enhancement on cardiac MRI may suggest an additional underlying cardiomyopathic process. Even so, controlling frequent ectopy can help ejection fraction and delivery of resynchronization pacing.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="accelerated-idioventricular-rhythms" data-toc="AIVR">
+    <h2>Accelerated Idioventricular Rhythms</h2>
+    <aside class="callout def"><p class="callout-title">Definition</p><p>Three or more ventricular beats at a rate slower than 100 beats/min are termed an AIVR (Fig. 260-4).</p></aside>
+    <div class="tabs">
+      <div class="tab" data-label="Mechanism and setting">
+        <p>Automaticity is the likely mechanism, although in some rare cases, a reentrant circuit utilizing diseased myocardium can cause AIVR. Idioventricular rhythms are common during acute MI and may emerge during sinus bradycardia. This rhythm is also common in patients with cardiomyopathies or sleep apnea. It can also be idiopathic, often emerging when the sinus rate slows during sleep.</p>
+      </div>
+      <div class="tab" data-label="Symptoms">
+        <p>Often, they are not symptomatic, but hemodynamic compromise may occur with the loss of atrioventricular synchrony in susceptible patients. Atropine may be administered to increase the sinus rates if this is a concern.</p>
+      </div>
+      <div class="tab" data-label="Treatment">
+        <p>Therapy should target any underlying cause and correction of bradycardia. Specific antiarrhythmic therapy for asymptomatic idioventricular rhythm is not necessary.</p>
+      </div>
+    </div>
+    <figure class="fig" id="fig-260-4">
+      <img src="../assets/img/ch260/fig260-4.png" alt="A twelve-lead electrocardiogram in three rows of four leads (I, aVR, V1, V4; II, aVL, V2, V5; III, aVF, V3, V6) with a continuous lead V1 rhythm strip below. The rhythm is slow, regular, and wide-complex; the fourth and tenth complexes are narrower and more positive in V1 than the surrounding beats." width="1386" height="689">
+      <figcaption><b>Figure 260-4</b> Accelerated idioventricular rhythm. Shown is an example of a slow regular wide-complex rhythm. Fusion beats are seen on complexes 4 and 10, which are more positive in lead V1 and narrower than the rest of the beats. These features are consistent with an accelerated idioventricular rhythm.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Use the continuous lead V1 strip. Look for a slow, regular, wide-complex rhythm, then count to complexes 4 and 10: these narrower, more positive beats are the fusion beats.</p></aside>
+    </figure>
+    <div class="reveal" data-q="Why does AIVR so often appear when the sinus rate slows, and which drug can you give if it causes hemodynamic compromise?">
+      <p>The likely mechanism is automaticity: when the sinus rate slows (sinus bradycardia, or in sleep) the ventricular focus emerges. Hemodynamic compromise may occur with loss of atrioventricular synchrony in susceptible patients, and atropine may be administered to increase the sinus rate if this is a concern.</p>
+    </div>
+    <div class="reveal" data-q="An asymptomatic patient 2 days after MI has a slow regular wide-complex rhythm. Does it need an antiarrhythmic?">
+      <p>No. Specific antiarrhythmic therapy for asymptomatic idioventricular rhythm is not necessary. Therapy should target any underlying cause and correction of bradycardia.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="future-directions">
+    <h2>Future Directions</h2>
+    <aside class="callout note"><p class="callout-title">Active research</p><p>Recently, it has been appreciated that inflammation plays a role in the genesis of PVCs in specific patients with inflammatory cardiomyopathies and even in inherited cardiomyopathies. The roles of early identification of this process and targeted treatment are areas of active research.</p></aside>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Al-Khatib SM et al: 2017 AHA/ACC/HRS guideline for management of patients with ventricular arrhythmias and the prevention of sudden cardiac death: A report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. Heart Rhythm 15:e73, 2018.</li>
+      <li>Callans DJ: Josephson’s Clinical Cardiac Electrophysiology: Techniques and Interpretations, 7th ed. Philadelphia, Wolters Kluwer, 2024.</li>
+      <li>Cronin EM et al: 2019 HRS/EHRA/APHRS/LAHRS expert consensus statement on catheter ablation of ventricular arrhythmias. EP Europace 21:1143, 2019.</li>
+      <li>Jalife J, Stevenson W (eds): Zipes and Jalife’s Cardiac Electrophysiology: From Cell to Bedside, 8th ed. Philadelphia, Elsevier, 2022.</li>
+      <li>Zeppenfeld K et al: 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death: Developed by the task force for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death of the European Society of Cardiology (ESC) Endorsed by the Association for European Paediatric and Congenital Cardiology (AEPC). Eur Heart J 43:3997, 2022.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Premature Ventricular Contractions, Nonsustained Ventricular Tachycardia, and Accelerated Idioventricular Rhythm">
+[
+  {
+    "q": "What mechanisms can cause PVCs?",
+    "a": "Enhanced automaticity, triggered automaticity, or localized reentry."
+  },
+  {
+    "q": "What may broad notching and slurred QRS deflections in a PVC suggest?",
+    "a": "A diseased myocardial substrate; smooth uninterrupted contours and sharp deflections may suggest an ectopic focus in relatively normal myocardium."
+  },
+  {
+    "q": "A PVC has a dominant S wave in V1. What is that configuration called, and where does it arise?",
+    "a": "Left bundle branch block–like; it originates from the right ventricle or interventricular septum."
+  },
+  {
+    "q": "A PVC has a dominant R wave in V1. Where does it arise?",
+    "a": "From the left ventricle."
+  },
+  {
+    "q": "What does a superior frontal plane axis (negative in II, III, aVF) indicate?",
+    "a": "Initial depolarization of the inferior wall (diaphragmatic aspect of the heart)."
+  },
+  {
+    "q": "What does an inferior frontal plane axis (positive in II, III, aVF) indicate?",
+    "a": "An origin in the cranial aspect of the heart."
+  },
+  {
+    "q": "Which PVC configuration is more likely to go with structural heart disease: LBBB-like or RBBB?",
+    "a": "Right bundle branch block configuration; most ventricular arrhythmias without structural heart disease are LBBB-like."
+  },
+  {
+    "q": "Where do idiopathic ventricular arrhythmias frequently originate?",
+    "a": "From the left or right ventricular outflow tracts near the valve annuli (LBBB-like, inferior axis); also papillary muscles and fascicular tissue."
+  },
+  {
+    "q": "Which NSVT features should prompt concern and careful evaluation?",
+    "a": "NSVT that is very rapid, polymorphic, or short-coupled (first beat before the peak of the T wave)."
+  },
+  {
+    "q": "What is the typical benign NSVT?",
+    "a": "Usually monomorphic, with rates <200 beats/min."
+  },
+  {
+    "q": "In acute illness, what should evaluation of new PVCs/NSVT focus on?",
+    "a": "Myocardial ischemia, ventricular dysfunction and electrolyte abnormalities, most commonly hypokalemia."
+  },
+  {
+    "q": "What is the treatment sequence for symptomatic idiopathic PVCs?",
+    "a": "Reassurance, avoid caffeine/alcohol, β-blockers or verapamil/diltiazem, then membrane active antiarrhythmics or catheter ablation."
+  },
+  {
+    "q": "How effective is catheter ablation for idiopathic PVCs, and why does it fail?",
+    "a": "~90% suppression; fails when the arrhythmia cannot be provoked for mapping, the site is near the coronary arteries or His-Purkinje system, or it is deep in the myocardium."
+  },
+  {
+    "q": "What reduces the risk of VF in the peri-infarct period?",
+    "a": "β-Adrenergic blockers and correction of hypokalemia and hypomagnesemia; routine lidocaine or amiodarone does not reduce mortality."
+  },
+  {
+    "q": "After MI, what do >10 PVCs/h, couplets and NSVT mark?",
+    "a": "Depressed ventricular function and increased mortality; routine drug suppression has not been shown to improve mortality."
+  },
+  {
+    "q": "Which post-MI patients benefit from an ICD?",
+    "a": ">40 days post-MI with LVEF <30%; or LVEF <35% with symptomatic HF (class II or III); or >5 days post-MI with reduced LVEF, NSVT and inducible sustained VT or VF."
+  },
+  {
+    "q": "Why are flecainide, propafenone, mexiletine, quinidine and disopyramide avoided in structural heart disease?",
+    "a": "Risk of proarrhythmia and negative inotropic effects."
+  },
+  {
+    "q": "What does an ICD achieve in LVEF <35% with NYHA class II or III heart failure?",
+    "a": "Mortality falls from 36 to 29% over 5 years."
+  },
+  {
+    "q": "What PVC burden can depress ventricular function?",
+    "a": "At least 10–20% of total beats over a 24-h period; only a minority will have a reversible cardiomyopathy."
+  },
+  {
+    "q": "What defines AIVR, and how is asymptomatic AIVR managed?",
+    "a": "Three or more ventricular beats at a rate slower than 100 beats/min; treat the underlying cause and bradycardia, no specific antiarrhythmic therapy needed."
+  }
+]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Premature Ventricular Contractions, Nonsustained Ventricular Tachycardia, and Accelerated Idioventricular Rhythm">
+[
+  {
+    "q": "A PVC shows a dominant S wave in V1 and is positive in II, III and aVF. Where does it most likely originate?",
+    "options": [
+      "Left ventricle, inferior wall",
+      "Right ventricle or interventricular septum, cranial aspect",
+      "Left ventricle, cranial aspect",
+      "Right ventricle or septum, inferior wall"
+    ],
+    "answer": 1,
+    "explain": "A dominant S wave in V1 (LBBB-like) points to the right ventricle or septum, and an inferior axis (positive II, III, aVF) to an origin in the cranial aspect. A dominant R wave would place it in the left ventricle; a superior axis would indicate the inferior wall."
+  },
+  {
+    "q": "Which NSVT finding is most concerning for underlying disease or a sudden-death syndrome?",
+    "options": [
+      "A first beat before the peak of the T wave (short-coupled)",
+      "Monomorphic morphology at 150 beats/min",
+      "Origin in the right ventricular outflow tract",
+      "Symptoms that wax and wane over years"
+    ],
+    "answer": 0,
+    "explain": "Short-coupled, very rapid or polymorphic NSVT is uncommon and should prompt careful evaluation. Monomorphic NSVT at <200 beats/min and outflow tract origin are the benign idiopathic pattern, and fluctuating symptoms are typical of idiopathic ectopy."
+  },
+  {
+    "q": "A hospitalized patient has new asymptomatic NSVT. Which approach is best?",
+    "options": [
+      "Start flecainide",
+      "Correct ischemia, ventricular dysfunction and electrolytes such as hypokalemia",
+      "Implant an ICD",
+      "Start routine lidocaine"
+    ],
+    "answer": 1,
+    "explain": "In acute illness the focus is detection and correction of aggravating factors, most commonly hypokalemia. Asymptomatic PVCs and NSVT do not indicate specific treatment outside the presenting illness."
+  },
+  {
+    "q": "A 30-year-old with a normal heart and ECG has bothersome PVCs. Reassurance and avoiding caffeine did not help. What is a reasonable next drug step?",
+    "options": [
+      "Amiodarone",
+      "Quinidine",
+      "Verapamil or a β-blocker",
+      "Lidocaine infusion"
+    ],
+    "answer": 2,
+    "explain": "β-Adrenergic blockers and nondihydropyridine calcium channel blockers (verapamil, diltiazem) come before membrane active agents such as amiodarone, whose side effects need careful thought for long-term use."
+  },
+  {
+    "q": "Which is a usual reason for catheter ablation of idiopathic PVCs to fail?",
+    "options": [
+      "Origin in the outflow tract",
+      "A left bundle branch block–like configuration",
+      "Frequent PVCs on Holter",
+      "Inability to provoke the arrhythmia for mapping"
+    ],
+    "answer": 3,
+    "explain": "Failure is usually due to inability to provoke the arrhythmia for mapping, a site near the coronary arteries or His-Purkinje system, or a deep site. Outflow tract origin is a common, targetable site."
+  },
+  {
+    "q": "During acute MI, PVCs and brief NSVT appear without sustained VT. Which measure reduces the risk of VF?",
+    "options": [
+      "Routine lidocaine",
+      "Routine amiodarone",
+      "β-Blocker and correction of hypokalemia and hypomagnesemia",
+      "Early ICD implantation"
+    ],
+    "answer": 2,
+    "explain": "β-Blockers and correcting potassium and magnesium reduce VF risk. Routine lidocaine or amiodarone does not reduce mortality, and ICDs implanted early after MI do not reduce total mortality."
+  },
+  {
+    "q": "A patient is 60 days after MI with LVEF 28% and no heart failure symptoms. Per the book, an ICD is:",
+    "options": [
+      "Not indicated until 90 days",
+      "Indicated: survivor >40 days with LVEF <30%",
+      "Indicated only if NSVT is inducible",
+      "Contraindicated"
+    ],
+    "answer": 1,
+    "explain": "Survivors of >40 days with LVEF <30% are in the high-risk group in which an ICD reduces mortality. Inducibility testing defines a different group (>5 days, reduced LVEF, NSVT, inducible VT/VF)."
+  },
+  {
+    "q": "A patient is 3 days after MI with LVEF 25%. What does the book say about an ICD now?",
+    "options": [
+      "ICDs do not reduce total mortality when routinely implanted early after MI",
+      "Implant now; it reduces total mortality",
+      "Implant only after revascularization",
+      "Use amiodarone instead as it improves survival"
+    ],
+    "answer": 0,
+    "explain": "Early routine implantation does not reduce total mortality, and early implantation after revascularization has not been shown to improve mortality. Amiodarone does not improve overall survival either."
+  },
+  {
+    "q": "Which drug class is avoided in structural heart disease because of proarrhythmia and negative inotropic effects?",
+    "options": [
+      "β-Blockers",
+      "Amiodarone",
+      "Verapamil in all patients without heart disease",
+      "Sodium channel blockers such as flecainide and propafenone"
+    ],
+    "answer": 3,
+    "explain": "The sodium channel blockers (flecainide, propafenone, mexiletine, quinidine, disopyramide) are avoided in structural heart disease. Amiodarone suppresses ectopy and reduces sudden death but does not improve overall survival."
+  },
+  {
+    "q": "A Holter shows 18,000 PVCs among 100,000 beats in 24 h and the ejection fraction has fallen. What does this suggest?",
+    "options": [
+      "A burden of 18%, in the range at which PVCs can depress function",
+      "Burden too low to matter",
+      "AIVR",
+      "Proves reversible cardiomyopathy"
+    ],
+    "answer": 0,
+    "explain": "18,000/100,000 is 18%, within the 10–20% or more of total beats at which depression of function occurs. Only a minority recover, and recovery is hard to predict, so it does not prove a reversible cardiomyopathy."
+  },
+  {
+    "q": "An asymptomatic patient after MI has a slow, regular wide-complex rhythm of 3 or more beats at 80 beats/min. The best management is:",
+    "options": [
+      "Amiodarone",
+      "Specific antiarrhythmic drug",
+      "Treat the underlying cause and correct bradycardia; no antiarrhythmic needed",
+      "ICD"
+    ],
+    "answer": 2,
+    "explain": "This is AIVR (three or more ventricular beats <100 beats/min). Therapy targets any underlying cause and bradycardia; atropine may raise the sinus rate if hemodynamic compromise is a concern."
+  },
+  {
+    "q": "Figure 260-2 shows PVCs with RBBB configuration in V1, superior axis and negative V4–V6. Where is the origin?",
+    "options": [
+      "Right ventricular outflow tract",
+      "Right ventricular moderator band",
+      "Posteromedial papillary muscle of the left ventricle",
+      "Mitral annulus only"
+    ],
+    "answer": 2,
+    "explain": "The figure caption states that this configuration is consistent with an origin in the posteromedial papillary muscle of the left ventricle. A dominant R wave in V1 already places the focus in the left ventricle."
+  }
+]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

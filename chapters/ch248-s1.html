@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="en" data-part="6">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 248 · Noninvasive Cardiac Imaging: Echocardiography, Nuclear Cardiology, and Magnetic Resonance/ Computed Tomography Imaging — Harrison’s 22e · Part 6</title>
+<meta name="description" content="Principles, uses and trade-offs of echocardiography, radionuclide imaging, cardiac CT and cardiac MR, and how each assesses ventricular structure and function.">
+<meta name="theme-color" content="#f3ede1">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch248-s1.js"></script>
+<!-- Page-only styles go in one <style> block here, scoped under this page's widget ids, using CSS variables only. -->
+</head>
+<body data-ch="248" data-section="ch248-s1" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="248">
+    <p class="eyebrow">Part 6 · Chapter 248 · Page 1 of 3</p>
+    <h1>Noninvasive Cardiac Imaging: Echocardiography, Nuclear Cardiology, and Magnetic Resonance/ Computed Tomography Imaging</h1>
+    <p class="authors">Noninvasive Cardiac Imaging - Echocardiography Nuclear Cardiology and Magnetic Resonance- · Marcelo F. DiCarli, Raymond Y. Kwong, Scott D. Solomon</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~40 min</span>
+      <span class="chip">7 figures</span>
+      <span class="chip">2 tables</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">Almost every cardiovascular diagnosis now passes through an echo, a nuclear scan, a CT or a cardiac MR, so you need to know what each test can and cannot show. This page teaches the physics only as far as it changes the choice of test, then how to match the question to the modality.</p>
+    <div class="hero-trace" aria-hidden="true">
+      <svg viewBox="0 0 1200 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+        <path d="M0 44 H70 l8-9 9 9 H150 l6 2 5-24 9 52 7-40 5 10 H330 l8-10 9 10 H430 l6 2 5-24 9 52 7-40 5 10 H620 l8-10 9 10 H720 l6 2 5-24 9 52 7-40 5 10 H920 l8-10 9 10 H1020 l6 2 5-24 9 52 7-40 5 10 H1200"/>
+      </svg>
+    </div>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Explain how Doppler shift gives a pressure gradient using p = 4v², and name the limits of each Doppler type.</li>
+    <li>Choose between transthoracic, transesophageal, stress and handheld echocardiography for a given question.</li>
+    <li>Select the stress agent and radiotracer for SPECT or PET perfusion and viability imaging.</li>
+    <li>Describe what cardiac CT (calcium score, coronary CTA) and CMR pulse sequences each show.</li>
+    <li>Calculate ejection fraction, fractional area change and global longitudinal strain, and say which modality is most accurate for each chamber.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>Echocardiography is the primary tool for structure and function; Doppler turns blood velocity into a pressure gradient (p = 4v²).</li>
+      <li>TEE gives sharper pictures of small or posterior lesions, at the cost of sedation and procedural risk.</li>
+      <li>Exercise is the preferred stress for perfusion imaging; vasodilators or dobutamine are used when exercise is not possible.</li>
+      <li>PET gives absolute flow and flow reserve and lower radiation than SPECT; 99mTc SPECT can be injected during pain and imaged later.</li>
+      <li>Cardiac CT: calcium scoring needs no contrast; coronary CTA needs a slow heart rate and contrast. CMR characterizes tissue (LGE, T2, T2*).</li>
+      <li>Tomographic methods (CMR, CT, radionuclide) are more accurate and reproducible than echo for volumes and EF, and CMR is best for the right ventricle.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="overview">
+    <h2>Overview</h2>
+    <p>The ability to image the heart and blood vessels noninvasively has been one of the greatest advances in cardiovascular medicine since the development of the electrocardiogram (ECG).</p>
+    <p>Cardiac imaging complements history taking and physical examination, blood and laboratory testing, and exercise testing in the diagnosis and management of most diseases of the cardiovascular system. Modern cardiovascular imaging consists of echocardiography (cardiac ultrasound), nuclear scintigraphy including positron emission tomography (PET) imaging, magnetic resonance imaging (MRI), and computed tomography (CT). These studies, often used in conjunction with exercise or pharmacologic stress testing, can be used independently or can provide complementary information for patient diagnosis or prognosis. In this chapter, we review the principles of each of these modalities and the utility and relative benefits of each for the most common cardiovascular diseases.</p>
+    <div class="reveal" data-q="Which four modalities make up modern cardiovascular imaging, and why would you combine them?">
+      <p>Echocardiography (cardiac ultrasound), nuclear scintigraphy including positron emission tomography (PET), magnetic resonance imaging (MRI), and computed tomography (CT). They are often used with exercise or pharmacologic stress and can be used independently or can provide complementary information for diagnosis or prognosis.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="principles-of-multimodality-cardiac">
+    <h2>Principles of Multimodality Cardiac Imaging</h2>
+    <h3>ECHOCARDIOGRAPHY</h3>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>Ultrasound gives structure and, through the Doppler shift, blood velocity. Higher frequency means finer detail but less penetration.</p></aside>
+    <p>Echocardiography uses high-frequency sound waves (ultrasound) to penetrate the body, reflect from relevant structures, and generate an image. The basic physical principles of echocardiography are identical to other types of ultrasound imaging, although the hardware and software are optimized for evaluation of cardiac structure and function.</p>
+    <p>Early echocardiography machines displayed “M-mode” echocardiograms in which a single ultrasound beam was displayed over time on a moving sheet of paper (Fig. 248-1, left panel). Modern echocardiographic machinery uses phased array transducers that contain up to 512 elements and emit ultrasound in sequence. The reflected ultrasound is then sensed by the receiving elements, and images are generated by microprocessors that use information about the timing and magnitude of the reflected ultrasound to generate an image (Fig. 248-1, right panel). This sequence happens repeatedly in “real time” to generate moving images with frame rates that are typically &gt;30 frames per second but can exceed 100 frames per second.</p>
+    <figure class="fig" id="fig-248-1">
+      <img src="../assets/img/ch248/fig248-1.png" alt="A schematic of ultrasound image generation. At upper left a phased-array transducer with piezoelectric elements emits ultrasound pulses into the heart and receives echoes; the echoes pass to a &quot;Processing and scan conversion&quot; box. The output appears at lower right as an M-mode trace (distance/depth on the vertical axis, time on the horizontal, labeled LV, with an ECG below) and as a fan-shaped 2D sector image of the left ventricle." width="1156" height="676">
+      <figcaption><b>Figure 248-1</b> Principle of image generation in two-dimensional (2D) echocardiography. An electronically steerable phased-array transducer emits ultrasound from piezoelectric elements, and returning echoes are used to generate a 2D image (right) using a scan converter. Early echocardiography machines used a single ultrasound beam to generate an “M-mode” echocardiogram (see text), although modern equipment generates M-mode echocardiograms digitally from the 2D data. LV, left ventricle.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Top left: the transducer sends pulses and receives echoes. Bottom: the single-beam M-mode trace (depth against time, with an ECG) and the fan-shaped 2D image built by processing and scan conversion.</p></aside>
+    </figure>
+    <p>The gray scale of the image features indicates the intensity of the reflected ultrasound; fluid or blood appears black, and highly reflective structures, such as calcifications on cardiac valves or the pericardium, appear white. Tissues such as myocardium appear grayer, and tissues such as muscle display a unique speckle pattern.</p>
+    <div class="reveal" data-q="In an echo image, what shade are blood, a calcified valve and myocardium?">
+      <p>Fluid or blood appears black; highly reflective structures such as calcifications on cardiac valves or the pericardium appear white; tissues such as myocardium appear grayer, and muscle shows a unique speckle pattern.</p>
+    </div>
+    <p>The spatial resolution of ultrasound is dependent on the frequency of the ultrasound (inverse of wavelength). The higher the frequency of the ultrasound beam, the greater the spatial resolution and ability to discern small structures, but at the cost of penetration, which is decreased at higher frequencies. Thus, higher frequencies are used in pediatric imaging or transesophageal echocardiography where the transducer is typically much closer to the structures being interrogated.</p>
+    <div class="reveal" data-q="Higher ultrasound frequency improves resolution. Why is it not used for every study, and where is it used?">
+      <p>Penetration decreases at higher frequencies. So higher frequencies are used in pediatric imaging or transesophageal echocardiography, where the transducer is typically much closer to the structures being interrogated.</p>
+    </div>
+    <p>Three-dimensional ultrasound transducers use a waffle-like matrix array transducer and receive a pyramidal data sector. Three-dimensional echocardiography is being increasingly used for assessment of congenital heart disease and valves, particularly with transesophageal echocardiography, although current image quality lags behind two-dimensional (2D) ultrasound (Fig. 248-2).</p>
+    <figure class="fig" id="fig-248-2">
+      <img src="../assets/img/ch248/fig248-2.png" alt="Left, a 3D matrix-array transducer with its stacked matrix array elements acquiring a pyramidal &quot;3D scan&quot; volume of the heart. Right, a 3D-rendered echocardiographic image of the heart beside a color-segmented 3D left ventricular model labeled 3D." width="720" height="526">
+      <figcaption><b>Figure 248-2</b> Three-dimensional (3D) probe and 3D image.</figcaption>
+    </figure>
+    <p>In addition to the generation of 2D images that provide information about cardiac structure and function, echocardiography can be used to interrogate blood flow within the heart and blood vessels by using the Doppler principle to ascertain the velocity of blood flow. When ultrasound emitted from a transducer reflects off red blood cells that are moving toward the transducer, the reflected ultrasound will return at a slightly higher frequency than emitted; the opposite is true when flow moves away from the transducer. That frequency difference, termed the Doppler shift, is directly related to the velocity of the flow of the red blood cells.</p>
+    <p>The velocity of blood flow between two chambers will be directly related to the pressure gradient between those chambers. A modified form of the Bernoulli equation, p = 4v<sup>2</sup> where p = the pressure gradient and v = the velocity of blood flow in meters per second, can be used to calculate this pressure gradient in most clinical circumstances. This principle can be used to determine the pressure gradient between chambers and across valves and has become central to the quantitative assessment of valvular heart disease.</p>
+    <div class="widget" id="w-doppler">
+      <div class="w-head"><span class="w-badge">Calculator</span><h4>From Doppler velocity to pressure gradient</h4></div>
+      <div class="w-body"></div>
+    </div>
+    <p>There are three types of Doppler ultrasound that are typically used in standard echocardiographic examinations: spectral Doppler, which consists of both pulsed wave Doppler and continuous wave Doppler, and color flow Doppler. Both types of spectral Doppler will display a waveform representing the velocity of blood flow, with time on the horizontal axis and velocity on the vertical axis.</p>
+    <figure class="fig" id="fig-248-3">
+      <img src="../assets/img/ch248/fig248-3.png" alt="Three echocardiographic Doppler displays labeled A, B, and C. A and B show spectral pulsed-wave and continuous-wave Doppler waveforms with velocity (cm/s) on the vertical axis and time on the horizontal axis; C shows color flow Doppler superimposed on a 2D grayscale sector image, with a color velocity scale at the right." width="1454" height="431">
+      <figcaption><b>Figure 248-3</b> Three types of Doppler ultrasound. A and B. Pulsed and continuous wave Doppler waveforms with time on horizontal axis and velocity of blood flow on vertical axis. C. Color flow Doppler, where velocities are encoded by colors according to scale on right side of screen and superimposed on a two-dimensional grayscale image.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>A and B are spectral Doppler: time runs left to right and velocity of blood flow is on the vertical axis. C is color flow Doppler: velocities are color-coded using the scale on the right and superimposed on the grayscale 2D image.</p></aside>
+    </figure>
+    <div class="tabs">
+    <div class="tab" data-label="Pulsed wave">
+    <p>Pulsed wave Doppler is used to interrogate relatively low velocity flow and has the ability to determine blood flow velocity at a particular location within the heart.</p>
+    </div>
+    <div class="tab" data-label="Continuous wave">
+    <p>Continuous wave Doppler is used to assess high velocity flow but can only identify the highest velocity in a particular direction and cannot interrogate the velocity at a specific depth location.</p>
+    </div>
+    <div class="tab" data-label="Color flow">
+    <p>Color flow Doppler is a form of pulsed wave Doppler in which the velocity of blood flow is color encoded according to a scale and superimposed on a 2D grayscale image in real time, giving the appearance of real-time flow within the heart.</p>
+    </div>
+    </div>
+    <p>Both techniques can only accurately assess velocities that are in the direction of the ultrasound scan lines, and velocities that are at an angle to the direction of the ultrasound beam will be underestimated.</p>
+    <p>The Doppler principle can also be used to assess the velocity of myocardial motion, which is a sensitive way to assess myocardial function (Fig. 248-3).</p>
+    <p>A standard full transthoracic echocardiographic examination consists of a series of 2D views made up of different imaging planes from various scanning locations and spectral and color flow Doppler assessment.</p>
+    <div class="reveal" data-q="Which Doppler technique would you choose for a high-velocity jet, and what is its limitation?">
+      <p>Continuous wave Doppler assesses high velocity flow but can only identify the highest velocity in a particular direction and cannot interrogate the velocity at a specific depth location. Pulsed wave Doppler is used for relatively low velocity flow and can give the velocity at a particular location. For both, velocities at an angle to the beam are underestimated.</p>
+    </div>
+
+    <h4>Transesophageal Echocardiography</h4>
+    <p>Transesophageal echocardiography is a form of echocardiography in which the transducer is located on the tip of an endoscope that can be inserted into the esophagus.</p>
+    <div class="compare">
+    <div><h4>What TEE offers</h4>
+    <p>This procedure allows closer, less obstructed views of cardiac structures, without having to penetrate through chest wall, muscle, and ribs. Because less penetration is needed, a higher frequency probe can be used, and image quality and spatial resolution are generally higher than with standard transthoracic imaging, particularly for structures that are more posterior. Transesophageal echocardiography has become the test of choice for assessment of small lesions in the heart such as valvular vegetations, especially in the setting of a prosthetic valve disease, and intracardiac thrombi, including assessment of the left atrial appendage, which is difficult to visualize with standard transthoracic imaging, and for assessment of congenital abnormalities.</p>
+    <p>Transesophageal echocardiography can be carried out in intubated patients and is routinely used for intraoperative monitoring during cardiac surgery.</p>
+    </div>
+    <div><h4>What it requires, and its risks</h4>
+    <p>Transesophageal echocardiography requires both topical and systemic anesthesia, generally conscious sedation, and carries additional risks such as potential damage to the esophagus, including the rare possibility of perforation, aspiration, and anesthesia-related complications. Patients generally need to give consent for transesophageal echocardiography and be monitored during and after the procedure.</p>
+    </div>
+    </div>
+    <div class="reveal" data-q="Why do TEE images usually beat transthoracic images for posterior structures?">
+      <p>The transducer sits on an endoscope tip in the esophagus, so there is no chest wall, muscle or ribs to penetrate. Because less penetration is needed, a higher frequency probe can be used, giving generally higher image quality and spatial resolution, particularly for more posterior structures.</p>
+    </div>
+
+    <h4>Stress Echocardiography</h4>
+    <p>Stress echocardiography is routinely used to assess cardiac function during exercise and can be used to identify myocardial ischemia or to assess valvular function under exercise conditions. Stress echocardiography is typically performed in conjunction with treadmill or bicycle exercise testing but can also be performed using pharmacologic stress most typically with an intravenous infusion of dobutamine (see section on stress imaging below).</p>
+    <h4>Point-of-Care/Handheld Echocardiography</h4>
+    <p>Whereas typical echocardiographic equipment is large, bulky, and expensive, small handheld or point-of-care ultrasound (POCUS) equipment developed over the last decade now offers diagnostic quality imaging in a package small enough to be carried on rounds (Fig. 248-4). These relatively inexpensive point-of-care devices are gaining full diagnostic capabilities and currently represent an excellent screening tool if used by an experienced operator. As these units become even smaller and less expensive, they are being increasingly used not just by cardiologists, but also by emergency medicine physicians, intensivists, anesthesiologists, and internists.</p>
+    <figure class="fig" id="fig-248-4">
+      <img src="../assets/img/ch248/fig248-4.png" alt="Photographs of two handheld ultrasound units side by side: a fold-open V-Scan device (General Electric, left) with its small display screen and probe, and a Sonosite unit (right) with a display screen and control buttons." width="853" height="476">
+      <figcaption><b>Figure 248-4</b> Two examples of handheld ultrasound equipment: V-Scan (General Electric, left) and Sonosite (right).</figcaption>
+    </figure>
+
+    <p>Nevertheless, echocardiography is a nontomographic modality. The image obtained is dependent on the skill of the operator who, holding a transducer, identifies standard views from which measurements can be made. Images that are obtained off-axis can result in incorrect measurements such as chamber volumes or ejection fraction.</p>
+    <p>As point-of-care echocardiography becomes more commonplace, practitioners will need sufficient training to obtain and interpret images. Artificial intelligence has been incorporated into several devices to help guide the user to obtain optimal images and to help with interpretation (see below).</p>
+    <aside class="callout def"><p class="callout-title">Myocardial strain</p>
+    <p>Myocardial strain or deformation imaging has emerged as an alternative way to assess cardiac contractile performance. Global and/or regional myocardial strain can be assessed by either Doppler or, more commonly, 2D echocardiography.</p>
+    <p>Global longitudinal strain is assessed from the apical view and calculated as the endocardial perimeter length in end-diastole minus the endocardial perimeter length in end-systole and divided by the endocardial perimeter length in end-diastole. It is a more robust measure of contractile function than volumetric-based ejection fraction and has been shown to be predictive of outcome in a variety of cardiac diseases, including heart failure and following myocardial infarction.</p>
+    </aside>
+    <div class="reveal" data-q="Why can an off-axis image mislead you, and what does strain add to ejection fraction?">
+      <p>Echocardiography is nontomographic and depends on the operator identifying standard views; images obtained off-axis can give incorrect measurements such as chamber volumes or ejection fraction. Global longitudinal strain is a more robust measure of contractile function than volumetric-based ejection fraction and predicts outcome in diseases including heart failure and after myocardial infarction.</p>
+    </div>
+
+    <h3>RADIONUCLIDE IMAGING</h3>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>A radiotracer is injected, trapped in heart or vascular cells, and decays by emitting gamma rays; SPECT or PET scanners turn that into a tomographic image.</p></aside>
+    <p>Radionuclide imaging techniques are commonly used for the evaluation of patients with known or suspected coronary artery disease (CAD), including for initial diagnosis and risk stratification as well as the assessment of myocardial viability. In addition, radionuclide imaging is commonly used in the evaluation of patients with suspected cardiac amyloidosis, myocardial and vascular inflammation, and infective endocarditis.</p>
+    <p>These techniques use small amounts of radiopharmaceuticals (Table 248-1), which are injected intravenously and trapped in the heart and/or vascular cells. Radioactivity within the heart and vasculature decays by emitting gamma rays. The interaction between these gamma rays and the detectors in specialized scanners (single-photon emission computed tomography [SPECT] and PET) creates a scintillation event or light output, which can be captured by digital recording equipment to form an image of the heart and vasculature.</p>
+    <p>Like CT and MRI, radionuclide images also generate tomographic (three-dimensional) views of the heart and vasculature.</p>
+    <h4>Radiopharmaceuticals Used in Clinical Imaging</h4>
+    <p>Table 248-1 summarizes the most commonly used radiopharmaceuticals in clinical SPECT and PET imaging.</p>
+    <div class="table-block" id="table-248-1">
+      <p class="table-cap"><span class="t-label">Table 248-1</span><span class="t-title">Radiopharmaceuticals for Clinical Nuclear Cardiology</span></p>
+      <table class="data">
+      <thead>
+      <tr><th>RADIOPHARMACEUTICAL</th><th>IMAGING TECHNIQUE</th><th>PHYSICAL HALF-LIFE</th><th>APPLICATION</th></tr>
+      </thead>
+      <tbody>
+      <tr><td>Technetium-99m sestamibi</td><td>SPECT</td><td>6 h</td><td>Myocardial perfusion imaging</td></tr>
+      <tr><td>Technetium-99m tetrofosmin</td><td>SPECT</td><td>6 h</td><td>Myocardial perfusion imaging</td></tr>
+      <tr><td>Thalium-201</td><td>SPECT</td><td>72 h</td><td>Myocardial perfusion imaging</td></tr>
+      <tr><td>Iodine-123 metaiodobenzylguanidine (MIBG)</td><td>SPECT</td><td>13 h</td><td>Cardiac sympathetic innervation</td></tr>
+      <tr><td>Rubidium-82</td><td>PET</td><td>76 s</td><td>Myocardial perfusion imaging</td></tr>
+      <tr><td><sup>13</sup>N-ammonia</td><td>PET</td><td>10 min</td><td>Myocardial perfusion imaging</td></tr>
+      <tr><td><sup>18</sup>F-fluorodeoxyglucose</td><td>PET</td><td>110 min</td><td>Myocardial viability, infection and inflammation imaging</td></tr>
+      <tr><td>Technetium-99m pyrophosphate (PYP), technetium-99m hydroxymethylene diphosphonate (HMDP), technetium-99m 3,3-diphosphono-1,2-propanodicarboxylic acid (DPD)</td><td>SPECT</td><td>6 h</td><td>Cardiac amyloidosis</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: PET, positron emission tomography; SPECT, single-photon emission computed tomography.</p>
+    </div>
+    <div class="reveal" data-q="Using Table 248-1, which tracers are PET agents, and which has the shortest half-life?">
+      <p>Rubidium-82 (76 s), 13N-ammonia (10 min) and 18F-fluorodeoxyglucose (110 min) are PET agents; the rest are SPECT. Rubidium-82, at 76 s, has the shortest half-life, and thallium-201 (72 h) the longest.</p>
+    </div>
+
+    <h4>Protocols for Stress Myocardial Perfusion Imaging</h4>
+    <p>Both exercise and pharmacologic stress can be used for myocardial perfusion imaging. Exercise stress is generally preferred because it is physiologic and provides additional clinically important information (i.e., clinical and hemodynamic responses, ST-segment changes, exercise duration, and functional status). However, submaximal effort will lower the sensitivity of the test and should be avoided, especially if the test is requested for initial diagnosis of CAD.</p>
+    <div class="reveal" data-q="Why should submaximal exercise be avoided when the test is for initial diagnosis of CAD?">
+      <p>Submaximal effort will lower the sensitivity of the test. Exercise is otherwise preferred because it is physiologic and provides clinically important information: clinical and hemodynamic responses, ST-segment changes, exercise duration, and functional status.</p>
+    </div>
+    <p>In patients who are unable to exercise or who exercise submaximally, pharmacologic stress offers an adequate alternative to exercise stress testing. Pharmacologic stress can be accomplished either with coronary vasodilators, such as adenosine, dipyridamole, or regadenoson, or β<sub>1</sub>-receptor agonists, such as dobutamine. For patients unable to exercise, vasodilators are the most commonly used stress agents in combination with myocardial perfusion imaging.</p>
+    <p>Dobutamine is a potent β<sub>1</sub>-receptor agonist that increases myocardial oxygen demand by augmenting contractility, heart rate, and blood pressure such as exercise. It is generally used as an alternative to vasodilator stress in patients with chronic pulmonary disease, in whom vasodilators may be contraindicated. Dobutamine is also commonly used as a pharmacologic alternative to stress testing in stress echocardiography.</p>
+    <div class="widget" id="w-stress">
+      <div class="w-head"><span class="w-badge">Choose the stress</span><h4>Which stress for which patient?</h4></div>
+      <div class="w-body"></div>
+    </div>
+
+    <h4>Myocardial Perfusion and Viability Imaging Protocols</h4>
+    <p>Imaging protocols are tailored to the individual patient based on the clinical question, patient’s risk, ability to exercise, body mass index, and other factors.</p>
+    <div class="tabs">
+    <div class="tab" data-label="SPECT">
+    <p>For SPECT imaging, technetium-99m (<sup>99m</sup>Tc)-labeled tracers are the most used imaging agents because they are associated with the best image quality and the lowest radiation dose to the patient (Fig. 248-5). Selection of the protocol (stress-only, single-day, or 2-day) depends on the patient and clinical question.</p>
+    <p>After intravenous injection, myocardial uptake of <sup>99m</sup>Tc-labeled tracers is rapid (1–2 min). After uptake, these tracers become trapped intracellularly in mitochondria and show minimal change over time. This is why <sup>99m</sup>Tc tracers can be helpful in patients with chest pain of unclear etiology occurring at rest because patients can be injected while having chest pain and imaged sometime later after symptoms subside. Indeed, a normal myocardial perfusion study following a rest injection in a patient with active chest pain effectively excludes myocardial ischemia as the cause of chest pain (high negative predictive value).</p>
+    <p>While used commonly in the past for perfusion imaging, thallium-201 protocols are now rarely used because they are associated with a higher radiation dose to the patient.</p>
+    </div>
+    <div class="tab" data-label="PET">
+    <p>PET myocardial perfusion imaging is an alternative to SPECT and is associated with improved diagnostic accuracy and lower radiation dose to patients (Table 248-1). The ultra-short half-life of some PET radiopharmaceuticals in clinical use (e.g., rubidium-82) is the primary reason why imaging is generally combined with pharmacologic stress, as opposed to exercise. However, exercise is possible for relatively longer-lived radiotracers (e.g., <sup>13</sup>N-ammonia).</p>
+    <p>PET imaging protocols are typically faster than SPECT, but more expensive. In comparison to SPECT, PET has improved spatial and contrast resolution and provides absolute measures of myocardial perfusion (in mL/min per gram of tissue), thereby providing the patients’ regional and global coronary flow reserve. The latter helps improve diagnostic accuracy and risk stratification, especially in obese patients, women, and higher risk individuals (e.g., diabetes mellitus) (Fig. 248-6).</p>
+    <p>Contemporary PET and SPECT scanners are combined with a CT scanner (so-called hybrid PET/CT and SPECT/CT). CT is used primarily to guide patient positioning in the field of view and for correcting inhomogeneities in radiotracer distribution due to attenuation by soft tissues (so-called attenuation correction). However, it can also be used to obtain diagnostic data including coronary artery calcium (CAC) score and/or CT coronary angiography (discussed below).</p>
+    </div>
+    <div class="tab" data-label="Viability and inflammation">
+    <p>For the evaluation of myocardial viability in patients with ischemic cardiomyopathy, myocardial perfusion imaging (with SPECT or PET) is usually combined with metabolic imaging (i.e., fluorodeoxyglucose [FDG] PET). In hospital settings lacking access to PET scanning, thallium-201 SPECT imaging is an excellent alternative. FDG-PET is also used in the evaluation of myocardial and vascular inflammation and in patients with suspected infective endocarditis.</p>
+    </div>
+    <div class="tab" data-label="Amyloidosis">
+    <p>Bone scintigraphy with SPECT is currently used for the evaluation of patients with suspected cardiac amyloidosis. As discussed below under applications in new-onset heart failure, bone-seeking <sup>99m</sup>Tc radiotracers (Table 248-1) are currently used to diagnose transthyretin cardiac amyloidosis with high accuracy.</p>
+    </div>
+    </div>
+    <figure class="fig" id="fig-248-5">
+      <img src="../assets/img/ch248/fig248-5.png" alt="A multi-panel technetium-99m sestamibi SPECT study. Rows of short-axis, horizontal long-axis, and vertical long-axis stress/rest slices are shown, with a set of electrocardiogram-gated perfusion slices at lower left, and at right three pairs of bull&#x27;s-eye plots (perfusion and defect blackout map) demonstrating a large anterior and anteroseptal defect at stress with partial reversibility at rest." width="1362" height="812">
+      <figcaption><b>Figure 248-5</b> Tomographic stress (top of each pair) and rest myocardial perfusion images with technetium-99m sestamibi single-photon emission computed tomography imaging demonstrating a large perfusion defect throughout the anterior and anteroseptal walls. The right panel demonstrates the quantitative extent of the perfusion abnormality at stress (top bull’s-eye) and at rest (middle bull’s-eye), and the extent of defect reversibility (lower bull’s-eye). The lower left panel demonstrates electrocardiogram-gated myocardial perfusion images from which one can determine the presence of regional wall motion abnormalities and calculate left ventricular volumes and ejection fraction.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Each pair shows stress (top) over rest slices. The bull’s-eye maps at right show the extent of the defect at stress, at rest, and its reversibility. The gated images at lower left give wall motion, volumes and ejection fraction.</p></aside>
+    </figure>
+    <figure class="fig" id="fig-248-6">
+      <img src="../assets/img/ch248/fig248-6.png" alt="A multi-panel PET cardiac imaging protocol. Upper left shows stress and rest short-axis myocardial perfusion images (frames 23, 31, 36); lower left shows stress and rest bull&#x27;s-eye total perfusion images above a quantitative myocardial blood flow and flow reserve table (LAD, LCX, RCA, TOT; flow in ml/min/g). Upper right shows electrocardiogram-gated perfusion images, and lower right shows stress and rest time-activity curves (flow against frame index)." width="1348" height="1015">
+      <figcaption><b>Figure 248-6</b> Multidimensional cardiac imaging protocol with positron emission tomography. The left upper panel demonstrates stress and rest short-axis images of the left and right ventricles demonstrating normal regional myocardial perfusion. The middle panel demonstrates the quantitative bull’s-eye display to evaluate the extent and severity of perfusion defects. The lower right panel illustrates the time-activity curves for quantification of myocardial blood flow. The right upper panel demonstrates electrocardiogram-gated myocardial perfusion images from which one can determine the presence of regional wall motion abnormalities and calculate left ventricular volumes and ejection fraction. LAD, left anterior descending artery; LCX, left circumflex artery; RCA, right coronary artery; TOT, total left ventricle.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Upper left: stress and rest short-axis perfusion. Middle: bull’s-eye extent and severity of defects. Lower right: time-activity curves used to quantify myocardial blood flow, which gives flow reserve (stress flow against rest flow). Upper right: gated images for wall motion and ejection fraction.</p></aside>
+    </figure>
+    <div class="reveal" data-q="A patient has chest pain at rest and a 99mTc sestamibi study after a rest injection during the pain is normal. What does this tell you, and why does the timing work?">
+      <p>It effectively excludes myocardial ischemia as the cause of the chest pain (high negative predictive value). 99mTc tracers are taken up rapidly (1–2 min) and become trapped intracellularly in mitochondria with minimal change over time, so the patient can be injected during pain and imaged later after symptoms subside.</p>
+    </div>
+    <div class="reveal" data-q="Why is PET perfusion generally paired with pharmacologic rather than exercise stress, and what does PET add over SPECT?">
+      <p>The ultra-short half-life of some PET radiopharmaceuticals (e.g., rubidium-82) is the primary reason; exercise is possible with relatively longer-lived tracers such as 13N-ammonia. PET adds improved spatial and contrast resolution and absolute measures of myocardial perfusion (mL/min per gram), giving regional and global coronary flow reserve, with improved diagnostic accuracy and lower radiation dose, though it is more expensive.</p>
+    </div>
+
+    <h3>CARDIAC COMPUTED TOMOGRAPHY</h3>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>CT reads tissue density in Hounsfield units. Calcium shows without contrast; coronary lumens and soft plaque need iodinated contrast.</p></aside>
+    <p>CT acquires images by passing a thin x-ray beam through the body at many angles to generate cross-sectional images. The x-ray transmission measurements are collected by a detector array and digitized into pixels that form an image. The grayscale information in individual pixels is determined by the attenuation of the x-ray beam along its path by tissues of different densities, referenced to the value for water in units known as Hounsfield units. In the resulting CT images, bone appears bright white, air is black, and blood and muscle show varying shades of gray. However, due to the limited contrast between cardiac chambers and vascular structures, iodinated contrast agents are necessary for most cardiovascular indications.</p>
+    <p>Cardiac CT produces tomographic images of the heart and surrounding structures. With modern CT scanners, a three-dimensional dataset of the heart can be acquired in 5–15 s with submillimeter spatial resolution.</p>
+    <h4>CT Calcium Scoring</h4>
+    <p>CT calcium scoring is the simplest application of cardiac CT and does not require administration of iodinated contrast. The presence of coronary artery calcification has been associated with increased burden of atherosclerosis and cardiovascular mortality. Coronary calcium is then quantified (e.g., Agatston score) and categorized as minimal (0–10), mild (10–100), moderate (100–400), or severe (&gt;400) (Fig. 248-7). CAC scores are then normalized by age and gender and reported as percentile scores. Population-based studies in asymptomatic cohorts have reported high cardiac prognostic value of CT calcium score. With appropriate techniques, the radiation dose associated with CAC scanning is very low (~1–2 mSv).</p>
+    <div class="widget" id="w-cac">
+      <div class="w-head"><span class="w-badge">Slider</span><h4>Agatston score categories</h4></div>
+      <div class="w-body"></div>
+    </div>
+
+    <h4>CT Coronary Angiography</h4>
+    <p>Coronary CT angiography (CTA) is a clinically important alternative to stress testing in selected patients with suspected CAD.</p>
+    <p>Imaging of the coronary arteries by CT is challenging because of their small luminal size and because of cardiac and respiratory motion.</p>
+    <ol class="steps">
+    <li><b>Reduce motion</b>
+    Respiratory motion can be reduced by breath-holding, and cardiac motion is best reduced by slowing the patient’s heart rate, ideally to under 60 beats/min, using intravenous or oral beta blockade or other rate-lowering drugs.
+    </li>
+    <li><b>Enlarge the lumen</b>
+    When performing a coronary CTA, image quality is further enhanced using sublingual nitroglycerin to enlarge the coronary lumen just prior to contrast injection.
+    </li>
+    <li><b>Time the contrast</b>
+    Imaging the whole-heart volume is synchronized to the administration of weight-based and appropriately timed intravenous iodinated contrast.
+    </li>
+    <li><b>Trigger on the ECG</b>
+    Image acquisition is linked to the timing of the cardiac cycle through ECG triggering.
+    </li>
+    <li><b>Postprocess</b>
+    The resulting images are then postprocessed using a three-dimensional workstation, which facilitates interpretation of the coronary anatomy and estimation of the severity of atherosclerosis (Fig. 248-7).
+    </li>
+    </ol>
+    <p>A modified version of the enhanced protocol outlined for coronary CTA is used for the evaluation of patients with structural heart disease, especially for preprocedural planning of those undergoing transcatheter valve replacement.</p>
+    <figure class="fig" id="fig-248-7">
+      <img src="../assets/img/ch248/fig248-7.png" alt="Four coronary CT panels labeled A to D. A is a noncontrast scan showing bright calcified plaque in the distal left main and proximal LAD (labels Ao, PA, LAD); B shows a mixed plaque; C shows a calcified plaque; D shows a noncalcified plaque on contrast-enhanced scans (labels Ao, RCA, LAD)." width="854" height="626">
+      <figcaption><b>Figure 248-7</b> Examples of non-contrast- and contrast-enhanced coronary imaging with computed tomography (CT). A. Calcified coronary plaques in the distal left main and proximal left anterior descending coronary artery (LAD) in a noncontrast cardiac CT scan. Calcium deposits are dense and present as bright white structures on CT, even without contrast enhancement. B, C, and D. Different types of atherosclerotic plaques on contrast-enhanced CT scans. Importantly, noncalcified plaques are evident only on contrast-enhanced CT scans. AO, aorta; PA, pulmonary artery; RCA, right coronary artery.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Panel A is a noncontrast scan: calcium is bright white without contrast. Panels B, C and D are contrast-enhanced and show different plaque types (mixed, calcified, noncalcified). Only contrast-enhanced CT shows noncalcified plaque.</p></aside>
+    </figure>
+    <div class="reveal" data-q="Before a coronary CTA, what is done to the heart rate and the coronary lumen, and why?">
+      <p>Coronary arteries are small and move with the heart and breathing. Cardiac motion is best reduced by slowing the heart rate, ideally to under 60 beats/min, using intravenous or oral beta blockade or other rate-lowering drugs; respiratory motion is reduced by breath-holding. Sublingual nitroglycerin just before contrast injection enlarges the coronary lumen and further enhances image quality.</p>
+    </div>
+
+    <h3>CARDIAC MAGNETIC RESONANCE</h3>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>CMR images hydrogen protons; different pulse sequences extract structure, function, flow, perfusion or tissue characteristics.</p></aside>
+    <p>Cardiac magnetic resonance (CMR) imaging is based on imaging of protons in hydrogen, which is an advantage, given the abundance of water in the human body. When the body is placed inside an MRI scanner, protons in different tissues, such as in simple fluid or complex macromolecules such as fat or protein, interact with the magnetic field at their unique frequencies.</p>
+    <p>A set of orthogonal gradient coils in the scanner is designed to locate protons spatially so that radiofrequency (RF) energy pulses can be delivered to select imaging planes of interest. Once the RF pulses stop, the energy absorbed will be released, collected by the phased-array receiver coils placed on the patient’s body surface, digitally recorded in a data matrix known as the K-space, then reconstructed into a magnetic resonance image.</p>
+    <p>The large arrays of software methods of delivering RF pulses are known as pulse sequences, which aim to extract different types of cardiac structural or physiologic information. In CMR, T1-weighted pulse sequences are most common, and they assess cardiac structure and function, blood flow, and myocardial perfusion with pharmacologic stress.</p>
+    <p>T2-weighted and T2*-weighted pulse sequences, on the other hand, evaluate myocardial edema and myocardial iron infiltration, respectively.</p>
+    <p>In recent years, T1 and T2 mapping have become routinely used in experienced centers in quantifying myocardial tissue characteristics, with T1 mapping most commonly used to scale the spectrum of myocardial inflammation or fibrosis and T2 mapping for myocardial edema.</p>
+    <div class="reveal" data-q="Which CMR sequences evaluate edema and iron, and what does T1 mapping scale?">
+      <p>T2-weighted sequences evaluate myocardial edema and T2*-weighted sequences evaluate myocardial iron infiltration. T1 and T2 mapping are routinely used in experienced centers: T1 mapping most commonly scales the spectrum of myocardial inflammation or fibrosis, and T2 mapping is used for myocardial edema.</p>
+    </div>
+    <p>Using a combination of these methods above, a CMR can accurately assess cardiac structures and function, myocardial infarction and viability, ischemia, and infiltration.</p>
+    <p>Currently, the most common indications for a CMR include assessing the etiology of cardiomyopathy, myocardial ischemia from chest pain syndromes, myocardial viability for benefits of revascularization, pericardial diseases, and myocardial substrates of arrhythmias.</p>
+    <p>Vector ECG-gating and repetitive patient breath-holding are used by convention to suppress cardiac and respiratory motions, respectively. However, with technical advent, rapid data collection algorithms and diaphragmatic position gating have eliminated the need for ECG gating and breath-holding in challenging situations. A list of common pulse sequences used in CMR is shown in Table 248-2.</p>
+    <div class="table-block" id="table-248-2">
+      <p class="table-cap"><span class="t-label">Table 248-2</span><span class="t-title">Clinical Cardiac Magnetic Resonance Pulse Sequences and Their Application</span></p>
+      <table class="data">
+      <thead>
+      <tr><th>PULSE SEQUENCE</th><th>KEY IMAGING INTERESTS</th></tr>
+      </thead>
+      <tbody>
+      <tr><td colspan="2"><strong>Cardiac Morphology</strong></td></tr>
+      <tr><td>Still frame imaging (black or bright blood)</td><td>Cardiac structures</td></tr>
+      <tr><td colspan="2"><strong>Cardiac Function</strong></td></tr>
+      <tr><td>Cine imaging</td><td>Left ventricular volume and function</td></tr>
+      <tr><td>Cine myocardial tagging</td><td>Left ventricular deformation (strain)</td></tr>
+      <tr><td colspan="2"><strong>Blood Flow Imaging</strong></td></tr>
+      <tr><td>Velocity-encoded phase contrast</td><td>Cardiac and great vessel flow</td></tr>
+      <tr><td colspan="2"><strong>Stress Testing</strong></td></tr>
+      <tr><td>Myocardial perfusion imaging</td><td>Regional myocardial blood flow</td></tr>
+      <tr><td>Cine imaging</td><td>Regional wall motion</td></tr>
+      <tr><td colspan="2"><strong>Myocardial Tissue Characterization</strong></td></tr>
+      <tr><td>Late gadolinium enhancement</td><td>Myocardial infarction and infiltrative disease</td></tr>
+      <tr><td>T2-weighted imaging</td><td>Myocardial edema</td></tr>
+      <tr><td>Iron content imaging</td><td>Myocardial iron infiltration</td></tr>
+      <tr><td colspan="2"><strong>Magnetic Resonance Angiography</strong></td></tr>
+      <tr><td>Aorta, peripheral and coronary arteries</td><td>Luminal stenosis and vessel wall remodeling</td></tr>
+      </tbody>
+      </table>
+    </div>
+    <div class="widget" id="w-cmr">
+      <div class="w-head"><span class="w-badge">Match</span><h4>Which CMR pulse sequence answers the question?</h4></div>
+      <div class="w-body"></div>
+    </div>
+
+  </section>
+
+  <section class="sec" id="assessment-of-cardiac-structure-and">
+    <h2>Assessment of Cardiac Structure and Function</h2>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>Echocardiography is the primary method, but tomographic techniques (CMR, CT) are more accurate for volumes and mass because they need no geometric assumptions.</p></aside>
+    <div class="widget" id="w-modality">
+      <div class="w-head"><span class="w-badge">Choose the test</span><h4>Match the question to the modality</h4></div>
+      <div class="w-body"></div>
+    </div>
+    <p>Echocardiography, CMR, and cardiac CT are all capable of assessing cardiac structure and function, although echocardiography is generally considered the primary imaging method for these assessments. Radionuclide imaging can also be used to assess left ventricular regional and global systolic function. Echocardiography is most often used to assess the size of all four chambers and thickness of ventricular walls, which are affected by both cardiac and systemic diseases.</p>
+    <p>The structure of the left ventricle is generally assessed by determining its volume and mass. Left ventricular volumes can be easily estimated from 2D echocardiography by using methods incorporating geometric assumptions. The accuracy of these echocardiographic methods is reduced when foreshortening of the imaging plane leads to underestimation of volumes. Moreover, these methods require accurate delineation of the endocardial border. In this regard, high-resolution tomographic techniques such as CMR or cardiac CT are more accurate for volumetric assessment. Three-dimensional (3D) echocardiography does not require any geometric assumptions about the left ventricle for quantification of volumes and ejection fraction. However, 3D echocardiographic imaging requires substantial expertise and currently is not widely used in practice.</p>
+    <div class="reveal" data-q="Why can echocardiographic LV volumes be wrong, and which methods are more accurate?">
+      <p>Echo volumes use geometric assumptions, need accurate delineation of the endocardial border, and are underestimated when foreshortening of the imaging plane occurs. High-resolution tomographic techniques such as CMR or cardiac CT are more accurate; 3D echo needs no geometric assumptions but requires substantial expertise.</p>
+    </div>
+
+    <p>Left ventricular dilatation is common to several cardiac diseases. For example, regional dysfunction secondary to myocardial infarction can ultimately lead to progressive ventricular dilatation or remodeling. Although dilatation often begins in the region affected by the infarction, subsequent compensatory dilatation can occur in remote myocardial regions as well.</p>
+    <p>The presence of regional wall motion abnormalities associated with ventricular thinning (reflecting scar) in a coronary distribution is strongly suggestive of an ischemic etiology. Regional wall motion can be accurately assessed by echocardiography, CMR, and cardiac CT.</p>
+    <p>Direct assessment of infarcted myocardium is possible with both CMR (evident as areas of late gadolinium enhancement [LGE]) and radionuclide imaging (as assessed by regional perfusion or metabolic defects at rest). CMR can be particularly useful in determining etiology of cardiomegaly and ventricular dysfunction, with LGE in coronary distributions being nearly pathognomonic for infarction (Video 248-1).</p>
+    <div class="reveal" data-q="A dilated, poorly contracting left ventricle shows late gadolinium enhancement in a coronary distribution. What is the likely etiology?">
+      <p>Infarction: LGE in coronary distributions is nearly pathognomonic for infarction. Regional wall motion abnormalities with ventricular thinning (reflecting scar) in a coronary distribution are also strongly suggestive of an ischemic etiology; idiopathic nonischemic cardiomyopathies typically give global dilatation and dysfunction with thinned walls.</p>
+    </div>
+
+    <p>More global ventricular dilatation is seen in cardiomyopathy and dilatation due to valvular heart disease. Idiopathic, nonischemic cardiomyopathies will typically result in global ventricular dilatation and dysfunction, with thinning of the walls. Patients with substantial ventricular dyssynchrony due to conduction abnormalities will have a typical pattern of contraction (e.g., delay of contraction of the lateral wall with left bundle branch block).</p>
+    <p>As discussed later in this chapter, regurgitant lesions of either the mitral or aortic valves can lead to substantial ventricular dilatation, and assessment of ventricular size is integral in the evaluation and timing of surgical correction. Because changes in ventricular size are used clinically to determine which patients should undergo valve surgery, accurate assessment of changes in ventricular size is essential. Although serial echocardiography can provide these data, serial assessment by CMR may be more accurate when appreciation of subtle changes over time is important.</p>
+    <p>Left ventricular wall thickness and mass are also important measures of cardiac and systemic disease. The left ventricle will hypertrophy under any condition in which its afterload is increased, including conditions that obstruct outflow, such as aortic stenosis, hypertrophic cardiomyopathy, and subaortic membranes; in postcardiac aortic obstruction seen in coarctation; or in systemic conditions characterized by increased afterload, such as hypertension. The pattern of ventricular hypertrophy can change depending on the etiology.</p>
+    <div class="compare">
+    <div><h4>Afterload overload</h4>
+    <p>Aortic stenosis and hypertension are typically characterized by concentric hypertrophy, in which the ventricular walls thicken “concentrically” and cavity size is usually small.</p>
+    </div>
+    <div><h4>Volume overload</h4>
+    <p>In volume overload conditions such as mitral or aortic regurgitation, there may be minimal increase in ventricular wall thickness, but substantial ventricular dilatation leads to marked increases in left ventricular mass.</p>
+    </div>
+    </div>
+
+    <p>Ventricular wall thickness can be measured, and ventricular mass can be calculated by either echocardiography or CMR. Although radionuclide imaging and cardiac CT can also provide measures of left ventricular mass, they are not generally used for this purpose. Although measurement of wall thickness with echocardiography is relatively straightforward and accurate, determining left ventricular mass by echocardiography requires using one of several formulas that consider both wall thickness and ventricular cavity dimensions. Assessment of left ventricular mass volumetrically by CMR has the advantage of not requiring geometric assumptions and is thus more accurate than echocardiography.</p>
+    <div class="reveal" data-q="Which is more accurate for LV mass, echocardiography or CMR, and why?">
+      <p>CMR. Echo wall thickness is relatively straightforward and accurate, but mass requires one of several formulas using wall thickness and cavity dimensions. CMR assesses mass volumetrically without geometric assumptions. Radionuclide imaging and cardiac CT can also measure mass but are not generally used for this.</p>
+    </div>
+    <h3>ASSESSMENT OF LEFT VENTRICULAR SYSTOLIC FUNCTION</h3>
+    <p>Assessment of ejection fraction, or the percentage of blood ejected with each beat, has been the primary method to assess systolic function and is generally calculated by subtracting end-systolic volume from end-diastolic volume and dividing by end-diastolic volume. All cardiac imaging modalities can provide direct measurements of left ventricular ejection fraction (LVEF). As discussed above, tomographic techniques (e.g., CMR, CT, and radionuclide imaging) are generally more accurate and reproducible than echocardiography because there are no geometric assumptions and these techniques are not dependent on operator skill, although echocardiography remains the most utilized method.</p>
+    <p>A LVEF of 55% or greater is generally considered normal, and an LVEF of 50–55% is considered in the low-normal range, although these can vary widely, and normal ejection fraction tends to be higher in women than in men.</p>
+    <div class="widget" id="w-calc">
+      <div class="w-head"><span class="w-badge">Calculator</span><h4>Ejection fraction, fractional area change and strain</h4></div>
+      <div class="w-body"></div>
+    </div>
+    <p>Newer methods to assess systolic function, such as myocardial strain or deformation imaging using speckle-tracking methods on echocardiography, myocardial tagging, and more recently, feature tracking on CMR, can provide a more sensitive approach to the detection of systolic dysfunction, in part because these measures are geometric assumption-independent. Additional assessments based on these novel methods include assessment of myocardial twist and torsion.</p>
+    <p>Regional strain patterns can differ in various diseases. For example, in subtypes of cardiac amyloidosis, it is common to see a reduction in myocardial strain at the base of the heart with relative sparing of the apex. Strain imaging is being increasingly utilized in conditions such as valvular heart disease and early detection of cardiotoxicity following chemotherapy and/or radiation therapy.</p>
+    <p>In addition to the estimation or calculation of ejection fraction, stroke volume can be assessed by any of the imaging methods by subtracting the end-systolic volume from the end-diastolic volume or by quantifying forward flows using echocardiographic Doppler methods or phase-contrast CMR imaging. They offer an estimated measure of cardiac output other than LVEF.</p>
+    <div class="reveal" data-q="What is the normal range for LVEF, and why are tomographic methods more accurate than echo?">
+      <p>An LVEF of 55% or greater is generally considered normal and 50–55% low-normal, though normal ejection fraction tends to be higher in women. CMR, CT and radionuclide imaging are generally more accurate and reproducible because there are no geometric assumptions and they do not depend on operator skill, although echocardiography remains the most utilized method.</p>
+    </div>
+
+    <h3>ASSESSMENT OF LEFT VENTRICULAR DIASTOLIC FUNCTION</h3>
+    <p>Echocardiography remains the primary method for clinical assessment of diastolic function, in part because echocardiography has the highest temporal resolution of all the imaging techniques.</p>
+    <p>Recent advances in Doppler tissue imaging allow for accurate assessment of the velocity of myocardial wall motion by assessing the excursion of the mitral annulus in diastole. Mitral annular relaxation velocity, or E′, is inversely related to the time constant of relaxation, tau, and has been shown to have prognostic significance in patients with heart failure. Dividing the standard mitral inflow maximal velocity, E, by the mitral annular relaxation velocity yields E/E′, which has been shown to correlate with left ventricular filling pressures.</p>
+    <p>The utility of standard E and A wave ratios for assessment of diastolic function has been questioned. Mitral deceleration time can be a useful measure if very short (&lt;150  ms), suggesting restrictive physiology and severe diastolic dysfunction. Left atrial volume is considered an integrator of diastolic function, and minimal volume may be more reflective of left ventricular filling pressures than maximal volume.</p>
+    <p>Several grading methods for diastolic function have been proposed that take into account a number of diastolic parameters, including Doppler tissue-based relaxation velocities, pulmonary venous Doppler, and left atrial size (Fig. 248-8). Diastolic function worsens with aging, and most diastolic parameters need to be adjusted for age.</p>
+    <div class="flip-grid">
+      <div class="flip"><div class="front">E′ (mitral annular relaxation velocity)</div><div class="back">Inversely related to the time constant of relaxation, tau; prognostic in heart failure.</div></div>
+      <div class="flip"><div class="front">E/E′</div><div class="back">Mitral inflow maximal velocity E divided by E′; correlates with left ventricular filling pressures.</div></div>
+      <div class="flip"><div class="front">Mitral deceleration time</div><div class="back">Useful if very short (&lt;150 ms): suggests restrictive physiology and severe diastolic dysfunction.</div></div>
+      <div class="flip"><div class="front">Left atrial volume</div><div class="back">An integrator of diastolic function; minimal volume may reflect LV filling pressures better than maximal volume.</div></div>
+    </div>
+    <div class="reveal" data-q="Why is echocardiography the primary method for diastolic function, and what does E/E′ estimate?">
+      <p>It has the highest temporal resolution of all the imaging techniques. E/E′ (mitral inflow E divided by the annular relaxation velocity E′) correlates with left ventricular filling pressures. Diastolic function worsens with aging, so most parameters need age adjustment.</p>
+    </div>
+
+    <h3>ASSESSMENT OF RIGHT VENTRICULAR FUNCTION</h3>
+    <p>Right ventricular size and function have been shown to be prognostically important in a variety of conditions, and can be assessed by echocardiography, CMR, CT, or radionuclide imaging methods. CMR is considered the most accurate noninvasive technique to evaluate the structure and ejection fraction of the right ventricle (Video 248-2).</p>
+    <p>Assessment of the right ventricle by echocardiography has generally been qualitative, owing in part to the unusual geometry of the right ventricle. However, several quantitative methods are available for assessment of right ventricular function, including fractional area change (FAC = [diastolic area – systolic area]/diastolic area), which has been shown to correlate with outcomes in heart failure and after myocardial infarction. Excursion of the tricuspid annulus (tricuspid annular plane systolic excursion [TAPSE]) is another method to assess right ventricular function, although it is mostly used in research settings.</p>
+    <p>Abnormalities of right ventricular size and function are generally secondary to either diseases that affect the right ventricle intrinsically or diseases in which the right ventricle responds to abnormalities elsewhere in the heart or pulmonary vasculature. Intrinsic diseases that affect the right ventricle include congenital abnormalities, including hypoplastic right ventricle and arrhythmogenic right ventricular dysplasia, and acquired conditions, such as right ventricular infarction and infiltrative diseases.</p>
+    <p>Right ventricular dilatation can occur due to both chronic and acute processes.</p>
+    <div class="compare">
+    <div><h4>Chronic</h4>
+    <p>Long-standing pulmonary hypertension or pulmonary outflow tract obstruction leads to right ventricular hypertrophy and ultimately dilatation.</p>
+    </div>
+    <div><h4>Acute</h4>
+    <p>An acute process that can cause profound right ventricular dilatation and dysfunction is acute pulmonary embolism. In the setting of acute occlusion of a pulmonary artery or branch, an acute rise in pulmonary vascular resistance causes a previously normal right ventricle to dilate and fail due to the increased afterload. In acute pulmonary embolism, right ventricular dilatation and dysfunction are signs of substantial hemodynamic compromise and are associated with a marked increased risk of death.</p>
+    </div>
+    </div>
+    <p>In addition to right ventricular dilatation, acute pulmonary embolism is often associated with a specific pattern of regional right ventricular dysfunction, commonly referred to as the McConnell sign, characterized by preservation of right ventricular wall motion in the basal and apical regions and dyskinesis in the region of the mid right ventricular free wall. This abnormality is highly specific for acute pulmonary embolism and is likely secondary to acute increases in right ventricular load.</p>
+    <div class="reveal" data-q="Acute pulmonary embolism often causes a specific regional RV pattern. What is it called and how specific is it?">
+      <p>The McConnell sign: preservation of right ventricular wall motion in the basal and apical regions with dyskinesis in the region of the mid right ventricular free wall. This abnormality is highly specific for acute pulmonary embolism and is likely secondary to acute increases in right ventricular load.</p>
+    </div>
+    <p>Any disease that causes increased pulmonary vascular resistance can lead to right ventricular dilatation and dysfunction. For example, long-standing chronic obstructive pulmonary disease increases pulmonary vascular resistance and results in cor pulmonale. Acute pneumonia can cause findings that are similar to acute pulmonary embolism, and right ventricular dysfunction has been a hallmark of severe COVID-19 disease due to either macro- or microthrombosis in the pulmonary vasculature.</p>
+    <p>In patients with right ventricular dilatation without obvious pulmonary disease, intracardiac shunts should be considered. The increased flow through the pulmonary vasculature resulting from an atrial septal or ventricular septal defect can, over time, result in elevation in pulmonary vascular resistance with subsequent dilatation and hypertrophy of the right ventricle. Right ventricular dilatation and dysfunction can be seen in left-sided heart disease, and patients who develop right ventricular dilatation and dysfunction due to predominantly left-sided disease have worse outcomes.</p>
+    <div class="widget" id="w-rv">
+      <div class="w-head"><span class="w-badge">Sort</span><h4>Why is the right ventricle dilated?</h4></div>
+      <div class="w-body"></div>
+    </div>
+    <p>In addition to assessment of left and right ventricular structure and function, assessment of the other cardiac chambers also provides important clues to intracardiac and systemic diseases. Enlargement of the left atrium is common in patients with hypertension and is also suggestive of increased left ventricular filling pressures; indeed, left atrial size is often termed the “hemoglobin A1c” of diastolic function, because left atrial enlargement reflects long-standing increase in left-sided filling pressures. Right atrial dilatation and dilatation of the inferior vena cava are common in conditions in which central venous pressure is elevated.</p>
+    <div class="reveal" data-q="Why is left atrial size called the “hemoglobin A1c” of diastolic function?">
+      <p>Left atrial enlargement reflects long-standing increase in left-sided filling pressures, just as hemoglobin A1c reflects long-standing glucose. It is common in hypertension and suggests increased left ventricular filling pressures.</p>
+    </div>
+
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Noninvasive Cardiac Imaging: Echocardiography, Nuclear Cardiology, and Magnetic Resonance/ Computed Tomography Imaging">
+      [
+  {
+    "q": "What does the Doppler shift tell you?",
+    "a": "Ultrasound reflecting off red blood cells moving toward the transducer returns at a higher frequency; the frequency difference (Doppler shift) is directly related to flow velocity."
+  },
+  {
+    "q": "Modified Bernoulli equation for a pressure gradient?",
+    "a": "p = 4v², where p is the pressure gradient and v the velocity of blood flow in m/s."
+  },
+  {
+    "q": "Which Doppler is for low-velocity flow at a specific location?",
+    "a": "Pulsed wave Doppler."
+  },
+  {
+    "q": "Which Doppler assesses high-velocity flow, and what can it not do?",
+    "a": "Continuous wave Doppler; it identifies only the highest velocity in a direction and cannot interrogate a specific depth."
+  },
+  {
+    "q": "What happens to Doppler velocity at an angle to the beam?",
+    "a": "It is underestimated; both techniques accurately assess only velocities in the direction of the scan lines."
+  },
+  {
+    "q": "What is color flow Doppler?",
+    "a": "A form of pulsed wave Doppler in which velocity is color-encoded on a scale and superimposed on a 2D grayscale image in real time."
+  },
+  {
+    "q": "Frequency trade-off in ultrasound?",
+    "a": "Higher frequency gives better spatial resolution but less penetration, so it is used in pediatric imaging and TEE."
+  },
+  {
+    "q": "Three best uses of TEE?",
+    "a": "Small lesions such as valvular vegetations (especially with prosthetic valves), intracardiac thrombi including the left atrial appendage, and congenital abnormalities."
+  },
+  {
+    "q": "Risks and requirements of TEE?",
+    "a": "Topical and systemic anesthesia (conscious sedation), consent and monitoring; esophageal damage including rare perforation, aspiration and anesthesia-related complications."
+  },
+  {
+    "q": "How is global longitudinal strain calculated?",
+    "a": "Endocardial perimeter length in end-diastole minus that in end-systole, divided by that in end-diastole, from the apical view."
+  },
+  {
+    "q": "Preferred stress for perfusion imaging, and why?",
+    "a": "Exercise: it is physiologic and gives clinical and hemodynamic responses, ST changes, duration and functional status. Submaximal effort lowers sensitivity."
+  },
+  {
+    "q": "Stress agent in chronic pulmonary disease?",
+    "a": "Dobutamine, a β1-receptor agonist, because vasodilators may be contraindicated."
+  },
+  {
+    "q": "Why are 99mTc tracers useful in rest chest pain?",
+    "a": "They are trapped intracellularly with minimal change, so injection during pain can be imaged later; a normal study effectively excludes ischemia."
+  },
+  {
+    "q": "Why is thallium-201 now rarely used for perfusion?",
+    "a": "It carries a higher radiation dose; it remains an alternative for viability where PET is unavailable."
+  },
+  {
+    "q": "Why is PET perfusion paired with pharmacologic stress?",
+    "a": "Ultra-short half-life tracers such as rubidium-82 (76 s); exercise is possible with longer-lived 13N-ammonia."
+  },
+  {
+    "q": "What does PET add over SPECT?",
+    "a": "Better spatial and contrast resolution, lower radiation dose, and absolute perfusion (mL/min per gram) giving coronary flow reserve."
+  },
+  {
+    "q": "Imaging combination for viability in ischemic cardiomyopathy?",
+    "a": "Perfusion imaging (SPECT or PET) plus metabolic FDG PET; thallium-201 SPECT if PET is unavailable."
+  },
+  {
+    "q": "Test for suspected transthyretin cardiac amyloidosis?",
+    "a": "Bone scintigraphy with SPECT using 99mTc PYP, HMDP or DPD."
+  },
+  {
+    "q": "Agatston score categories?",
+    "a": "Minimal 0–10, mild 10–100, moderate 100–400, severe >400; dose ~1–2 mSv, no iodinated contrast."
+  },
+  {
+    "q": "Target heart rate before coronary CTA?",
+    "a": "Ideally under 60 beats/min with beta blockade or other rate-lowering drugs, plus breath-holding and sublingual nitroglycerin."
+  },
+  {
+    "q": "What do T2- and T2*-weighted CMR sequences show?",
+    "a": "T2: myocardial edema. T2*: myocardial iron infiltration."
+  },
+  {
+    "q": "What does LGE in a coronary distribution suggest?",
+    "a": "Infarction: nearly pathognomonic."
+  },
+  {
+    "q": "Pattern of hypertrophy in aortic stenosis and hypertension?",
+    "a": "Concentric hypertrophy with usually small cavity size; volume overload (mitral or aortic regurgitation) gives minimal wall thickening but marked dilatation and increased mass."
+  },
+  {
+    "q": "How is LVEF calculated, and what is normal?",
+    "a": "(End-diastolic volume − end-systolic volume) / end-diastolic volume; 55% or greater is normal and 50–55% low-normal."
+  },
+  {
+    "q": "What does E/E′ estimate?",
+    "a": "Left ventricular filling pressures."
+  },
+  {
+    "q": "Mitral deceleration time &lt;150 ms suggests what?",
+    "a": "Restrictive physiology and severe diastolic dysfunction."
+  },
+  {
+    "q": "Most accurate noninvasive test for RV structure and EF?",
+    "a": "CMR."
+  },
+  {
+    "q": "Formula for RV fractional area change?",
+    "a": "FAC = (diastolic area − systolic area) / diastolic area."
+  },
+  {
+    "q": "What is the McConnell sign?",
+    "a": "In acute PE, preserved basal and apical RV wall motion with mid free-wall dyskinesis; highly specific for acute PE."
+  },
+  {
+    "q": "Why is left atrial size the “hemoglobin A1c” of diastolic function?",
+    "a": "Enlargement reflects long-standing increase in left-sided filling pressures."
+  }
+]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Noninvasive Cardiac Imaging: Echocardiography, Nuclear Cardiology, and Magnetic Resonance/ Computed Tomography Imaging">
+      [
+  {
+    "q": "A velocity of 3 m/s is measured across a valve by Doppler. Using the modified Bernoulli equation, the pressure gradient is:",
+    "options": [
+      "12 mmHg",
+      "36 mmHg",
+      "9 mmHg",
+      "144 mmHg"
+    ],
+    "answer": 1,
+    "explain": "p = 4v² = 4 × 9 = 36 mmHg. 12 is 4 × v and 9 is v² alone; 144 would be at 6 m/s."
+  },
+  {
+    "q": "A continuous wave Doppler is aligned at a wide angle to a jet. The most likely result is:",
+    "options": [
+      "Overestimation of velocity",
+      "No change in velocity",
+      "Loss of the spectral waveform only",
+      "Underestimation of velocity"
+    ],
+    "answer": 3,
+    "explain": "Velocities at an angle to the ultrasound beam are underestimated. Overestimation is the opposite error; the angle matters for both Doppler techniques."
+  },
+  {
+    "q": "Which patient is the best candidate for TEE over transthoracic echo?",
+    "options": [
+      "Screening on a medical ward",
+      "Routine estimate of LV ejection fraction",
+      "Assessment of a pleural effusion",
+      "Suspected vegetation on a prosthetic valve"
+    ],
+    "answer": 3,
+    "explain": "TEE is the test of choice for small lesions such as vegetations, especially with prosthetic valves. Screening and EF assessment are better served by transthoracic or handheld echo, which carry no sedation risk."
+  },
+  {
+    "q": "A patient with severe COPD cannot exercise and needs perfusion imaging. The best stress agent is:",
+    "options": [
+      "Adenosine",
+      "Dipyridamole",
+      "Dobutamine",
+      "Regadenoson"
+    ],
+    "answer": 2,
+    "explain": "Dobutamine is the alternative in chronic pulmonary disease, where vasodilators may be contraindicated. The three others are vasodilators, normally the most common agents for patients who cannot exercise."
+  },
+  {
+    "q": "A woman with chest pain at rest receives 99mTc sestamibi during the pain and the later images are normal. This:",
+    "options": [
+      "Is uninterpretable because the injection was at rest",
+      "Effectively excludes ischemia as the cause",
+      "Suggests a viable myocardium with scar",
+      "Requires repeat imaging with thallium-201"
+    ],
+    "answer": 1,
+    "explain": "A normal study after a rest injection during active pain effectively excludes ischemia (high negative predictive value). Timing is not a problem because the tracer is trapped in mitochondria with minimal change."
+  },
+  {
+    "q": "An obese diabetic patient needs perfusion imaging with quantification of coronary flow reserve. The best modality is:",
+    "options": [
+      "Handheld echocardiography",
+      "Thallium-201 SPECT",
+      "PET",
+      "CT calcium scoring"
+    ],
+    "answer": 2,
+    "explain": "PET provides absolute perfusion in mL/min per gram and so flow reserve, which improves accuracy and risk stratification in obese patients, women and diabetes. Thallium SPECT gives no absolute flow and a higher dose."
+  },
+  {
+    "q": "Why is rubidium-82 PET typically done with pharmacologic stress?",
+    "options": [
+      "Its half-life is 76 s",
+      "It is a β1 agonist",
+      "It requires gadolinium",
+      "Its half-life is 72 h"
+    ],
+    "answer": 0,
+    "explain": "Its ultra-short half-life makes exercise impractical. Thallium-201 has the 72 h half-life; rubidium-82 is not a drug-like agonist and gadolinium belongs to CMR."
+  },
+  {
+    "q": "Which test is appropriate for suspected transthyretin cardiac amyloidosis?",
+    "options": [
+      "FDG PET",
+      "99mTc bone scintigraphy with SPECT",
+      "Calcium scoring",
+      "Stress echocardiography"
+    ],
+    "answer": 1,
+    "explain": "Bone-seeking 99mTc tracers (PYP, HMDP, DPD) diagnose transthyretin amyloid with high accuracy. FDG PET is for viability, inflammation and infection."
+  },
+  {
+    "q": "A calcium score of 250 falls in which category?",
+    "options": [
+      "Minimal",
+      "Mild",
+      "Moderate",
+      "Severe"
+    ],
+    "answer": 2,
+    "explain": "Moderate is 100–400; mild is 10–100 and severe is >400. The scan needs no iodinated contrast and the dose is ~1–2 mSv."
+  },
+  {
+    "q": "Which preparation is NOT part of a coronary CTA protocol as described?",
+    "options": [
+      "Slowing the heart rate to under 60 beats/min",
+      "Sublingual nitroglycerin",
+      "ECG triggering",
+      "Radiotracer injection during exercise"
+    ],
+    "answer": 3,
+    "explain": "Radiotracers belong to nuclear imaging. CTA uses rate control, nitroglycerin to enlarge the lumen, timed iodinated contrast and ECG triggering."
+  },
+  {
+    "q": "T2*-weighted CMR sequences are used to assess:",
+    "options": [
+      "Myocardial edema",
+      "Myocardial iron infiltration",
+      "Infarct scar",
+      "Great vessel flow"
+    ],
+    "answer": 1,
+    "explain": "T2* evaluates iron. T2-weighted imaging is for edema; LGE for scar and infiltrative disease; phase contrast for flow."
+  },
+  {
+    "q": "A patient has end-diastolic volume 150 mL and end-systolic volume 60 mL. The ejection fraction is:",
+    "options": [
+      "40%",
+      "50%",
+      "60%",
+      "90%"
+    ],
+    "answer": 2,
+    "explain": "(150 − 60) / 150 = 60%, in the normal range (55% or greater). 40% is 60/150; 90 mL is the stroke volume."
+  },
+  {
+    "q": "Which hypertrophy pattern is typical of aortic stenosis?",
+    "options": [
+      "Concentric with small cavity",
+      "Eccentric with marked dilatation",
+      "Wall thinning with dilatation",
+      "Isolated apical hypertrophy"
+    ],
+    "answer": 0,
+    "explain": "Aortic stenosis and hypertension give concentric hypertrophy. Volume overload (regurgitation) gives dilatation with marked mass but minimal wall thickening."
+  },
+  {
+    "q": "Which technique is most accurate noninvasively for right ventricular ejection fraction?",
+    "options": [
+      "Qualitative echo",
+      "TAPSE",
+      "CMR",
+      "Handheld echo"
+    ],
+    "answer": 2,
+    "explain": "CMR is considered the most accurate. The RV’s unusual geometry makes echo generally qualitative, and TAPSE is mostly used in research settings."
+  },
+  {
+    "q": "A patient with acute PE shows preserved basal and apical RV wall motion with mid free-wall dyskinesis. This is:",
+    "options": [
+      "Hallmark of cor pulmonale",
+      "McConnell sign",
+      "Arrhythmogenic dysplasia",
+      "Normal"
+    ],
+    "answer": 1,
+    "explain": "The McConnell sign is highly specific for acute PE. Cor pulmonale follows long-standing COPD with chronic RV changes."
+  },
+  {
+    "q": "Which echo measure correlates with left ventricular filling pressures?",
+    "options": [
+      "E/E′",
+      "TAPSE",
+      "FAC",
+      "Global longitudinal strain"
+    ],
+    "answer": 0,
+    "explain": "E/E′ correlates with filling pressures. FAC and TAPSE assess the right ventricle; strain assesses contractile function."
+  }
+]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

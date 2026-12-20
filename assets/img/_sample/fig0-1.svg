@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="figTitle figDesc">
+  <title id="figTitle">PR, QRS and QT intervals on ECG paper</title>
+  <desc id="figDesc">One P-QRS-T complex drawn on a 1 mm grid at 25 mm per second, with brackets under the PR, QRS and QT intervals and a 1 mV calibration pulse at the right.</desc>
+  <rect width="900" height="520" fill="#fffdf6"/>
+  <g stroke="#f2cfc9" stroke-width="1">
+    <path d="M0 20h900M0 40h900M0 60h900M0 80h900M0 100h900M0 120h900M0 140h900M0 160h900M0 180h900M0 200h900M0 220h900M0 240h900M0 260h900M0 280h900M0 300h900M0 320h900M0 340h900M0 360h900M0 380h900M0 400h900M0 420h900M0 440h900M0 460h900M0 480h900M0 500h900"/>
+    <path d="M20 0v520M40 0v520M60 0v520M80 0v520M100 0v520M120 0v520M140 0v520M160 0v520M180 0v520M200 0v520M220 0v520M240 0v520M260 0v520M280 0v520M300 0v520M320 0v520M340 0v520M360 0v520M380 0v520M400 0v520M420 0v520M440 0v520M460 0v520M480 0v520M500 0v520M520 0v520M540 0v520M560 0v520M580 0v520M600 0v520M620 0v520M640 0v520M660 0v520M680 0v520M700 0v520M720 0v520M740 0v520M760 0v520M780 0v520M800 0v520M820 0v520M840 0v520M860 0v520M880 0v520"/>
+  </g>
+  <g stroke="#e7aaa4" stroke-width="1.4">
+    <path d="M0 100h900M0 200h900M0 300h900M0 400h900M0 500h900"/>
+    <path d="M100 0v520M200 0v520M300 0v520M400 0v520M500 0v520M600 0v520M700 0v520M800 0v520"/>
+  </g>
+
+  <!-- calibration pulse: 10 mm = 1 mV -->
+  <path d="M780 340v-100h40v100" fill="none" stroke="#2e3945" stroke-width="2"/>
+  <text x="800" y="228" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#565f6b">1 mV</text>
+
+  <!-- one beat -->
+  <path d="M40 340H130q12-20 24 0q12 20 24 0H232l10 6 8-62 14 112 10-84 8 28H352q28-64 70 0q18 32 42 8H760" fill="none" stroke="#151d27" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- interval brackets -->
+  <g stroke="#9e2f29" stroke-width="1.8" fill="none">
+    <path d="M154 268h-6v14h6M232 268h-6v14h6M154 275h78"/>
+    <path d="M232 218h-6v14h6M294 218h-6v14h6M232 225h62"/>
+    <path d="M232 438h-6v14h6M492 438h-6v14h6M232 445h260"/>
+  </g>
+  <g font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" fill="#9e2f29" font-weight="600">
+    <text x="192" y="258" text-anchor="middle">PR 120–200 ms</text>
+    <text x="263" y="208" text-anchor="middle">QRS &lt; 120 ms</text>
+    <text x="362" y="430" text-anchor="middle">QT — rate dependent</text>
+  </g>
+
+  <!-- wave labels -->
+  <g font-family="ui-monospace, monospace" font-size="14" fill="#2e3945">
+    <text x="166" y="312" text-anchor="middle">P</text>
+    <text x="263" y="292" text-anchor="middle">QRS</text>
+    <text x="410" y="300" text-anchor="middle">T</text>
+  </g>
+  <text x="40" y="490" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#565f6b">25 mm/s · 10 mm/mV · one small square = 40 ms</text>
+</svg>

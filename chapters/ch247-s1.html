@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="en" data-part="6">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 247 · Electrocardiography — Harrison’s 22e · Part 6</title>
+<meta name="description" content="Learn to read the ECG: waveforms, intervals, leads and axis, chamber enlargement, bundle branch blocks, ischemia and infarction, metabolic and drug effects, with calculators, sorters and a 14-parameter checklist.">
+<meta name="theme-color" content="#f3ede1">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch247-s1.js"></script>
+<style>
+#w-axis-sort .so-item, #w-bbb-sort .so-item, #w-st-sort .so-item, #w-metab-sort .so-item { border: 1px solid var(--line-strong); border-radius: 10px; padding: 10px 12px; margin: 0 0 10px; background: var(--surface); min-width: 0; }
+#w-axis-sort .so-item.ok, #w-bbb-sort .so-item.ok, #w-st-sort .so-item.ok, #w-metab-sort .so-item.ok { border-color: var(--green); }
+#w-axis-sort .so-item.no, #w-bbb-sort .so-item.no, #w-st-sort .so-item.no, #w-metab-sort .so-item.no { border-color: var(--coral); }
+#w-axis-sort .so-q, #w-bbb-sort .so-q, #w-st-sort .so-q, #w-metab-sort .so-q { margin: 0 0 8px; font-weight: 600; color: var(--ink); }
+#w-axis-sort .so-lab, #w-bbb-sort .so-lab, #w-st-sort .so-lab, #w-metab-sort .so-lab { font-size: .9rem; color: var(--muted); margin-right: 6px; }
+#w-axis-sort .so-res, #w-bbb-sort .so-res, #w-st-sort .so-res, #w-metab-sort .so-res { margin: 8px 0 0; font-size: .95rem; color: var(--ink-soft); }
+#w-axis-sort .so-foot, #w-bbb-sort .so-foot, #w-st-sort .so-foot, #w-metab-sort .so-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 6px; }
+#w-axis-sort .so-score, #w-bbb-sort .so-score, #w-st-sort .so-score, #w-metab-sort .so-score { font-weight: 650; }
+#w-axis-sort .w-select, #w-bbb-sort .w-select, #w-st-sort .w-select, #w-metab-sort .w-select { max-width: 100%; font-size: 16px; }
+#w-polarity .pol-table { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 6px; margin-top: 10px; }
+#w-polarity .pol-row { display: flex; gap: 8px; align-items: center; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); min-width: 0; font-size: .92rem; }
+#w-polarity .pol-row b { min-width: 2.8em; font-family: var(--mono); }
+#w-localize .loc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(66px, 1fr)); gap: 8px; }
+#w-localize .loc-btn { min-height: 48px; border: 1.5px solid var(--line-strong); border-radius: 10px; background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 4px; }
+#w-localize .loc-btn span { font: 700 1.2rem/1 var(--mono); }
+#w-localize .loc-btn[data-state="1"] { border-color: var(--accent); background: var(--accent-soft); }
+#w-localize .loc-btn[data-state="2"] { border-color: var(--blue); background: color-mix(in srgb, var(--blue) 14%, var(--surface)); }
+#w-checklist .ck-detail { margin: 0 0 8px 40px; font-size: .95rem; color: var(--ink-soft); }
+</style>
+</head>
+<body data-ch="247" data-section="ch247-s1" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="247">
+    <p class="eyebrow">Part 6 · Chapter 247 · Page 1 of 1</p>
+    <h1>Electrocardiography</h1>
+    <p class="authors">Electrocardiography · Ary L. Goldberger</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~45 min</span>
+      <span class="chip">17 figures</span>
+      <span class="chip">1 tables</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">The ECG is the first test you will order and read at the bedside in chest pain, syncope, palpitations, electrolyte emergencies and drug overdose, and many errors in reading it are errors of omission. This page teaches you to measure it, to reason from the depolarization vector to the pattern, and to avoid both missing and over-calling ischemia.</p>
+    <div class="hero-trace" aria-hidden="true">
+      <svg viewBox="0 0 1200 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+        <path d="M0 44 H70 l8-9 9 9 H150 l6 2 5-24 9 52 7-40 5 10 H330 l8-10 9 10 H430 l6 2 5-24 9 52 7-40 5 10 H620 l8-10 9 10 H720 l6 2 5-24 9 52 7-40 5 10 H920 l8-10 9 10 H1020 l6 2 5-24 9 52 7-40 5 10 H1200"/>
+      </svg>
+    </div>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Calculate heart rate, the Framingham QTc and the QRS axis category, and state the normal limits for each.</li>
+    <li>Predict whether a deflection will be positive, negative or biphasic in a lead from the direction of the depolarization vector.</li>
+    <li>Distinguish atrial abnormality, left and right ventricular hypertrophy, RBBB, LBBB and fascicular blocks from their ECG patterns.</li>
+    <li>Localize acute ischemia by wall, and separate it from the look-alikes of ST-segment elevation in Table 247-1.</li>
+    <li>Recognize the ECG signatures of hyperkalemia, hypokalemia, calcium disorders, hypothermia, QT-prolonging drugs and pericardial tamponade.</li>
+    <li>Apply the 14-parameter systematic read and know where computerized interpretation falls short.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>The ECG records only the depolarization and repolarization of the working atrial and ventricular myocardium; a deflection is positive when the wave spreads toward a lead’s positive pole and biphasic when it is at right angles.</li>
+      <li>At 25 mm/s, 1 mm = 40 ms: rate is 300 divided by large squares (or 1500 by small squares); PR is 120–200 ms, QRS 100–110 ms or less, and QTc upper limits are 460 ms in women and 450 ms in men.</li>
+      <li>Normal ventricular depolarization is a septal vector then a left-ventricle-dominated vector; the normal QRS axis is −30° to +100°, and each deviation has a short list of causes.</li>
+      <li>Ischemia shifts the ST vector outward (ST elevation) or inward (ST depression); the leads show the wall, but ST elevation has many mimics (Table 247-1) and a single normal ECG does not exclude infarction.</li>
+      <li>Potassium, calcium, temperature, drugs and intracranial bleeds each have a recognizable ECG signature; low voltage with alternans and sinus tachycardia points to pericardial effusion.</li>
+      <li>Read every ECG systematically on 14 parameters, compare with old tracings, and never accept a computer read without clinician review.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="overview" data-toc="Overview">
+    <h2>Overview</h2>
+    <p>An electrocardiogram (ECG or EKG) is a graphical representation of electrical activity generated by the heart. The signals, detected by means of metallic electrodes attached to the extremities and chest wall, are amplified and recorded by the electrocardiograph device. ECG leads are configured to display the instantaneous differences in electrical potentials between specific sets of electrodes.</p>
+    <div class="reveal" data-q="Before reading on: the ECG detects arrhythmias, conduction disturbances and ischemia/infarction. What else can it reveal, and why is it so widely used?"><p>The utility of the ECG derives from its immediate availability as a noninvasive, inexpensive, and highly versatile test. In addition to its use in detecting arrhythmias, conduction disturbances, and myocardial ischemia/infarction, the ECG may reveal findings related to life-threatening metabolic disturbances, drug toxicities, and increased susceptibility to sudden cardiac arrest (see also Chaps. 317 and 420). The importance of electrocardiologic abnormalities in the diagnosis, prognosis, and management of muscular dystrophies and other hereditary neuromuscular diseases is discussed separately (see Chap. 360).</p></div>
+  </section>
+
+  <section class="sec" id="electrophysiologic-background" data-toc="Electrophysiologic background">
+    <h2>Electrophysiologic Background</h2>
+    <p>Depolarization of the heart is the initiating event for cardiac contraction. The electrical currents that spread through the heart are produced by three components: cardiac pacemaker cells, specialized conduction tissue, and the heart muscle itself.</p>
+    <div class="reveal" data-q="Pacemaker cells, specialized conduction tissue and heart muscle all generate current. Which of them does the surface ECG actually record, and what does it record?"><p>The ECG records only the depolarization (stimulation) and repolarization (recovery) electrical activity generated by the “working” atrial and ventricular myocardium (see also Chaps. 251 and 253).</p></div>
+    <h3>The path of the impulse</h3>
+    <ol class="steps"><li><b>Sinoatrial (SA) node</b>The stimulus initiating the normal heartbeat originates in the sinoatrial (SA) node (Fig. 247-1), which possesses spontaneous automaticity.</li><li><b>Atria</b>Spread of the depolarization wave through the right and left atria induces contraction of these chambers.</li><li><b>AV junction</b>Next, the impulse stimulates specialized conduction tissues in the atrioventricular (AV) nodal and His-bundle areas; together, these two regions constitute the AV junction.</li><li><b>Bundle branches and Purkinje fibers</b>The bundle of His bifurcates into two main divisions, the right and left bundle branches, which rapidly transmit depolarization wavefronts in a synchronous way to the right and left ventricular myocardium via the Purkinje fibers. The main left bundle fans out into left anterior and left posterior fascicular subdivisions.</li><li><b>Ventricular wall</b>The depolarization wavefronts then spread through the ventricular wall, from endocardium to epicardium, triggering coordinated ventricular contraction.</li></ol>
+        <figure class="fig" id="fig-247-1">
+      <img src="../assets/img/ch247/fig247-1.png" alt="A cutaway frontal view of the heart showing the right atrium (RA), left atrium (LA), right ventricle (RV), and left ventricle (LV), with the sinoatrial (SA) node, AV junction (AV node and His bundle), right and left bundle branches, Purkinje fibers, ventricular septum, and ventricular myocardium labeled." width="698" height="573">
+      <figcaption><b>Figure 247-1</b> Schematic of the cardiac conduction system. AV, atrioventricular; LA, left atrium; LV, left ventricle; RA, right atrium; RV, right ventricle.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Follow the impulse in the order of the steps above: SA node, atria, AV junction (AV node and His bundle), right and left bundle branches, Purkinje fibers, ventricular myocardium.</p></aside>
+    </figure>
+    <p>Since the cardiac depolarization and repolarization wavefronts have direction and magnitude, they can be represented by vectors.</p>
+  </section>
+
+  <section class="sec" id="basic-ecg-waveforms-and-intervals" data-toc="Waveforms and intervals">
+    <h2>Basic ECG Waveforms and Intervals</h2>
+    <p>The ECG waveforms are labeled alphabetically, beginning with the P wave, which represents atrial depolarization (Fig. 247-2). The QRS complex represents ventricular depolarization; the ST-T-U complex (ST segment, T wave, and U wave) represents ventricular repolarization. The J point is the junction between the end of the QRS complex and the beginning of the ST segment. Atrial repolarization waveforms (ST-Ta) are usually too low in amplitude to be detected, but they may become apparent in acute pericarditis, atrial infarction, and AV heart block syndromes.</p>
+        <figure class="fig" id="fig-247-2">
+      <img src="../assets/img/ch247/fig247-2.png" alt="A single stylized ECG complex labeled P, QRS, ST, T, and U from left to right, with the J point marked by an arrow at the end of the QRS complex; brackets below mark the PR interval, QRS interval, and QT interval." width="721" height="545">
+      <figcaption><b>Figure 247-2</b> Basic ECG waveforms and intervals. Not shown is the RR interval, the time between consecutive QRS complexes.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Read left to right: P, QRS, ST, T and U. The J point sits at the end of the QRS complex. The brackets below the tracing mark the PR, QRS and QT intervals.</p></aside>
+    </figure>
+    <h3>From the action potential to the surface ECG</h3>
+    <p>The QRS-T waveforms of the surface ECG correspond to sequential phases of simultaneously obtained ventricular action potentials, the intracellular recordings from single myocardial fibers (Chap. 251).</p>
+    <div class="cards"><div class="card"><span class="tag">Phase 0</span><h4>Rapid upstroke</h4><p>The rapid upstroke (phase 0) of the action potential corresponds to the onset of QRS.</p></div><div class="card"><span class="tag">Phases 2 and 3</span><h4>Plateau and active repolarization</h4><p>The plateau (phase 2) corresponds to the isoelectric ST segment, and active repolarization (phase 3) corresponds to the inscription of the T wave.</p></div></div>
+    <div class="reveal" data-q="A drug blocks the Na⁺ influx that drives phase 0; another prolongs phase 2 or 3. Which interval lengthens with each, and what shortens the QT?"><p>Factors that decrease the slope of phase 0 by impairing the influx of Na⁺ (e.g., hyperkalemia and drugs such as flecainide) tend to increase QRS duration. Factors that prolong phase 2 or 3 (e.g., amiodarone, hypocalcemia) increase the QT interval. In contrast, factors (e.g., hypercalcemia, digoxin) associated with shortening of ventricular repolarization duration abbreviate the QT. The hereditary short QT syndrome and its relationship to sudden cardiac arrest are discussed in Chap. 262.</p></div>
+    <h3>Paper, rate and intervals</h3>
+    <div class="stats"><div class="stat"><span class="n">25 mm/s</span><span class="l">usual recording (sweep) speed</span></div><div class="stat"><span class="n">1 mm = 40 ms</span><span class="l">smallest horizontal division</span></div><div class="stat"><span class="n">5 mm = 200 ms</span><span class="l">heavier lines (0.20 s)</span></div><div class="stat"><span class="n">1 mV = 10 mm</span><span class="l">standard calibration</span></div></div>
+    <p>The ECG is usually recorded on graph paper divided into a grid of 1-mm² boxes. When the recording (sweep) speed is 25 mm/s, the smallest (1 mm) horizontal divisions correspond to 40 ms (0.04 s), with heavier lines at intervals of 200 ms (0.20 s). Vertically, the ECG graph measures the amplitude of a specific wave or deflection (1 mV = 10 mm with standard calibration; the voltage criteria for hypertrophy mentioned below are given in millimeters).</p>
+    <p>There are four major sets of ECG intervals: RR, PR, QRS, and QT/QTc (Fig. 247-2).</p>
+    <p>The instantaneous heart rate (beats per minute) can be computed from the interbeat (RR) interval by dividing the number of large (0.20 s) time units between consecutive R waves into 300 or the number of small (40 ms) segments into 1500.</p>
+    <div class="reveal" data-q="Two consecutive R waves are exactly 4 large squares apart. What is the rate? And if they are 25 small squares apart?"><p>Four large squares: 300 ÷ 4 = 75 beats per minute. Twenty-five small squares: 1500 ÷ 25 = 60 beats per minute.</p></div>
+    <div class="widget" id="w-rate"><div class="w-head"><span class="w-badge">Lead tool</span><h4>Rate from the R–R interval</h4></div><div class="w-body"><p class="w-note">Slide the R–R interval and watch the rate. This tool needs JavaScript.</p></div></div>
+    <div class="cards"><div class="card"><span class="tag">PR</span><h4>PR interval</h4><p>The PR interval measures the time (normally 120–200 ms) between atrial and ventricular depolarization, which includes the physiologic delay imposed by stimulation of cells in the AV junction area.</p></div><div class="card"><span class="tag">QRS</span><h4>QRS interval</h4><p>The QRS interval (normally 100–110 ms or less) reflects the duration of ventricular depolarization.</p></div><div class="card"><span class="tag">QT</span><h4>QT interval</h4><p>The QT interval subtends both ventricular depolarization and (primarily) repolarization times and varies inversely with the heart rate.</p></div></div>
+    <h3>Rate-corrected QT (QTc)</h3>
+    <p>A variety of formulas has been proposed for computing a rate-corrected QT interval, termed QTc, but without formal consensus.</p>
+    <div class="reveal" data-q="The classic “square root” QTc formula is widely taught. What is it, what is its weakness, and which alternative does the book give?"><p>The classic “square root” formula (QTc = QT/√RR, computed in second units) has been criticized for systematic errors at both lower and higher heart rates.</p><p>One alternative is the Framingham formula (given here for units of milliseconds): QTc = QT + 0.154 (1000 – RR).</p></div>
+    <p>The following upper normal limits (based visually on the longest QT) have been proposed: QTc of 460 ms in women and 450 ms in men.</p>
+    <div class="reveal" data-q="Figure 247-7 is a normal ECG at 75 beats per minute with a QT of 360 ms. Use the Framingham formula: what QTc do you get?"><p>RR = 60 000 ÷ 75 = 800 ms, so QTc = 360 + 0.154 × (1000 – 800) = 360 + 30.8 ≈ 391 ms, consistent with the “about 390 ms” printed in the caption of Figure 247-7 (the caption prints the QT as “360 s”; the arithmetic here uses 360 ms).</p></div>
+    <div class="widget" id="w-qtc"><div class="w-head"><span class="w-badge">Lead tool</span><h4>QTc calculator</h4></div><div class="w-body"><p class="w-note">Set the QT, the rate and the sex. This tool needs JavaScript.</p></div></div>
+    <p>Lower limits are less well defined. Visual or electronic QT/QTc measurements should be assessed in light of inherent limitations in their precise determination from standard ECGs waveforms.</p>
+  </section>
+
+  <section class="sec" id="ecg-leads" data-toc="ECG leads">
+    <h2>ECG Leads</h2>
+    <p>The 12 conventional ECG leads are divided into two groups: six limb (extremity) leads and six chest (precordial) leads. The limb leads record potentials transmitted onto the frontal plane (Fig. 247-3A); the chest leads record potentials transmitted onto the horizontal plane (Fig. 247-3B).</p>
+        <figure class="fig" id="fig-247-3">
+      <img src="../assets/img/ch247/fig247-3.png" alt="Two panels. A shows a torso with the six frontal plane lead axes radiating from the center, each labeled with its positive and negative poles (aVR, aVL, I, II, III, aVF) and surrounded by Superior, Inferior, Right, and Left. B shows a horizontal cross-section of the chest with the six precordial leads V1–V6 placed around the heart, labeled Posterior, Anterior, Right, and Left." width="870" height="429">
+      <figcaption><b>Figure 247-3</b> The six frontal plane (A) and six horizontal plane (B) leads provide a three-dimensional representation of cardiac electrical activity.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Panel A shows the six limb leads in the frontal plane; panel B shows the six chest leads in the horizontal plane. Together they give a three-dimensional view of the same electrical events.</p></aside>
+    </figure>
+    <p>The orientation and polarity of the frontal plane leads are represented on a hexaxial diagram (Fig. 247-4). The six chest leads are obtained by exploring electrodes as shown in Fig. 247-5.</p>
+        <figure class="fig" id="fig-247-4">
+      <img src="../assets/img/ch247/fig247-4.png" alt="A hexaxial circle divided into sectors labeled Normal axis, Left axis deviation, Extreme axis deviation, and Right axis deviation, with each lead&#x27;s positive and negative poles marked at its angle relative to the positive pole of lead I (0°), for example +I at 0°, –aVF at –90°, +aVF at +90°, and –I at 180°." width="774" height="700">
+      <figcaption><b>Figure 247-4</b> The frontal plane (limb or extremity) leads are represented on a hexaxial diagram. Each ECG lead has a specific spatial orientation and polarity. The positive pole of each lead axis (solid line) and the negative pole (hatched line) are designated by their angular position relative to the positive pole of lead I (0°). The mean electrical axis of the QRS complex is measured with respect to this display.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Find a lead on the circle: the solid line is its positive pole and the hatched line its negative pole, each labeled with its angle relative to lead I (0°). The colored sectors name the axis categories used later on this page.</p></aside>
+    </figure>
+        <figure class="fig" id="fig-247-5">
+      <img src="../assets/img/ch247/fig247-5.png" alt="A torso showing the positions of the precordial electrodes V1 through V6 across the chest, with V3R and V4R also placed on the right chest." width="726" height="574">
+      <figcaption><b>Figure 247-5</b> The horizontal plane (chest or precordial) leads are obtained with electrodes in the locations shown. Additional posterior leads are sometimes placed on the same horizontal plane as V4 to facilitate detection of acute posterolateral infarction (V7, midaxillary line; V8, posterior axillary line; and V9, posterior scapular line). Right chest leads (V3R–V6R) may enhance detection of right ventricular involvement in the context of inferior infarction.</figcaption>
+    </figure>
+    <p>Each lead is analogous to a different video camera angle “looking” at the same events—atrial and ventricular depolarization and repolarization—from different spatial orientations.</p>
+    <div class="reveal" data-q="You suspect acute right ventricular involvement, or a posterolateral infarct. Which extra leads would you add to the standard 12?"><p>The 12-lead ECG can be supplemented with additional leads in special circumstances. For example, right precordial leads V3R to V6R are useful in detecting evidence of acute right ventricular ischemia/infarction.</p><p>Figure 247-5 adds that posterior leads V7–V9 may help detect acute posterolateral infarction, and that right chest leads V3R–V6R may enhance detection of right ventricular involvement in the context of inferior infarction.</p></div>
+    <p>Bedside monitors and ambulatory ECGs (e.g., Holter monitors, event recorders, patch electrode and other medical wearable devices) usually employ only one or two modified leads.</p>
+    <p>The standard ECG leads are configured such that a positive (upright) deflection is recorded in a lead if a wave of depolarization spreads toward the positive pole of that lead, and a negative deflection is recorded if the wave spreads toward the negative pole.</p>
+    <div class="reveal" data-q="A depolarization wave moves at exactly 90° to a lead axis. What does that lead record?"><p>If the mean orientation of the depolarization vector is at right angles to a particular lead axis, a biphasic (equally positive and negative) deflection will be inscribed.</p></div>
+    <div class="widget" id="w-polarity"><div class="w-head"><span class="w-badge">Lead tool</span><h4>Which way is the deflection? Vector angle to lead polarity</h4></div><div class="w-body"><p class="w-note">Drag the vector around the hexaxial circle. This tool needs JavaScript.</p></div></div>
+  </section>
+
+  <section class="sec" id="genesis-of-the-normal-ecg" data-toc="Genesis of the normal ECG">
+    <h2>Genesis of the Normal ECG</h2>
+    <h3>P WAVE</h3>
+    <p>The normal atrial depolarization vector is oriented downward and toward the subject’s left, reflecting the spread of depolarization from the sinus node to the right and then the left atrial myocardium.</p>
+    <div class="reveal" data-q="The atrial vector points downward and to the left, toward the positive pole of lead II. What is a sinus P wave in II and in aVR, and what changes if the pacemaker is low in the atrium or in the AV junction?"><p>Since this vector points toward the positive pole of lead II and toward the negative pole of lead aVR, the sinus-generated P wave will be positive in lead II and negative in aVR.</p><p>By contrast, activation of the atria from an ectopic pacemaker in the lower part of either atrium or in the AV junction region may produce retrograde P waves (negative in II, positive in aVR).</p></div>
+    <p>The normal P wave in lead V1 may be biphasic with a positive component reflecting right atrial depolarization, followed by a small (&lt;1 mm²) negative component reflecting left atrial depolarization.</p>
+    <h3>QRS COMPLEX</h3>
+    <p>Normal ventricular depolarization proceeds as a rapid, continuous spread of activation wave fronts. This complex process can be divided into two major sequential phases, and each can be represented by a mean vector (Fig. 247-6).</p>
+    <ol class="steps"><li><b>Vector 1: the septum</b>The first and shortest phase is depolarization of the interventricular septum, proceeding from the left to the right and anteriorly (vector 1).</li><li><b>Vector 2: both ventricles</b>The second and major phase results from the simultaneous depolarization of the right and left ventricles (vector 2). This phase is normally dominated by the more massive left ventricle, so that vector 2 points leftward and posteriorly.</li></ol>
+    <div class="reveal" data-q="Given those two vectors, what will V1 record, and what will V6 record?"><p>Therefore, a right precordial lead (V1) will record this biphasic depolarization process with a small positive deflection (septal r wave) followed by a larger negative deflection (S wave). A left precordial lead, for example, V6, will record the same sequence with a small negative deflection (septal q wave) followed by a relatively tall positive deflection (R wave).</p></div>
+        <figure class="fig" id="fig-247-6">
+      <img src="../assets/img/ch247/fig247-6.png" alt="Three panels. A shows a ventricular cross-section with vector 1 directed from the left side of the septum toward the right, with the corresponding small r wave in V1 and small q wave in V6. B shows vector 2 directed leftward and posteriorly, with the R wave in V6 and S wave in V1. C places vectors 1 and 2 on the horizontal plane precordial lead diagram." width="484" height="908">
+      <figcaption><b>Figure 247-6</b> Ventricular depolarization can be divided into two major phases, each represented by a vector. A. The first phase (arrow 1) denotes depolarization of the ventricular septum, beginning on the left side and spreading to the right. This process is represented by a small “septal” r wave in lead V1 and a small septal q wave in lead V6. B. Simultaneous depolarization of the left and right ventricles (LV and RV) constitutes the second phase. Vector 2 is oriented to the left and posteriorly, reflecting the electrical predominance of the LV. C. Vectors (arrows) representing these two phases are shown in reference to the horizontal plane leads. (Reproduced with permission from AL Goldberger et al: Goldberger’s Clinical Electrocardiography: A Simplified Approach, 10th ed. Philadelphia, Elsevier, 2024.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Arrow 1 is the short septal vector (left to right: small r in V1, small q in V6). Arrow 2 is the large vector of both ventricles, pointing left and posteriorly (S in V1, tall R in V6).</p></aside>
+    </figure>
+    <p>Intermediate leads show a relative increase in R-wave amplitude (normal R-wave progression) and a decrease in S-wave amplitude progressing across the chest from right to left. The lead where the R and S waves are of about equal amplitude is referred to as the transition zone (usually V3 or V4) (Fig. 247-7).</p>
+        <figure class="fig" id="fig-247-7">
+      <img src="../assets/img/ch247/fig247-7.png" alt="A 12-lead ECG on standard ECG grid paper arranged in three rows of four leads (I, aVR, V1, V4; II, aVL, V2, V5; III, aVF, V3, V6), showing sinus rhythm at 75 beats per minute with normal R-wave progression across the precordial leads." width="1029" height="515">
+      <figcaption><b>Figure 247-7</b> Normal electrocardiogram from a healthy male subject. Sinus rhythm is present with a heart rate of 75 beats per minute. PR interval is 160 ms; QRS interval (duration) is 80 ms; QT interval is 360 s; QTc (Framingham formula) is about 390 ms; the mean QRS axis is about +70°. The precordial leads show normal R-wave progression with the transition zone (R wave ≈ S wave) in lead V3.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Use this as the model normal: sinus rhythm at 75 beats per minute, PR 160 ms, QRS 80 ms, QTc about 390 ms, mean QRS axis about +70°, and a transition zone in V3.</p></aside>
+    </figure>
+    <p>The QRS pattern in the extremity leads may vary considerably from one normal subject to another depending on the electrical axis of the QRS, which describes the mean orientation of the QRS vector with reference to the six frontal plane leads.</p>
+    <p>Normally, the QRS axis ranges from –30° to +100° (Fig. 247-4).</p>
+    <p>An axis more negative than –30° is referred to as left axis deviation, and an axis more positive than +90 to +100° is referred to as right axis deviation.</p>
+    <div class="compare"><div><h4>Left axis deviation</h4><p>Left axis deviation may occur as a normal variant but is more commonly associated with left ventricular hypertrophy, a block in the anterior fascicle of the left bundle system (left anterior fascicular block or hemiblock), or inferior myocardial infarction.</p></div><div><h4>Right axis deviation</h4><p>Right axis deviation also may occur as a normal variant (particularly in children and young adults), as a spurious finding due to reversal of the left and right arm electrodes, or in conditions such as right ventricular overload (acute or chronic), lateral infarction, dextrocardia, left pneumothorax, and left posterior fascicular block.</p></div></div>
+    <div class="widget" id="w-axis-sort"><div class="w-head"><span class="w-badge">Sorter</span><h4>Left or right axis deviation?</h4></div><div class="w-body"><p class="w-note">Sort the causes. This tool needs JavaScript.</p></div></div>
+    <h3>T WAVE AND U WAVE</h3>
+    <p>Normally, the mean T-wave vector is oriented roughly concordant with the mean QRS vector (within about 45° in the frontal plane).</p>
+    <div class="reveal" data-q="Depolarization and repolarization are electrically opposite processes, yet the T-wave and QRS vectors normally point the same way. What does that imply about the direction of repolarization?"><p>Since depolarization and repolarization are electrically opposite processes, this normal QRS–T-wave vector concordance indicates that repolarization normally must proceed in the reverse direction from depolarization (i.e., from ventricular epicardium to endocardium).</p></div>
+    <p>The normal U wave is a small, rounded deflection (≤1 mm) that follows the T wave and usually has the same polarity as the T wave.</p>
+    <p>An abnormal increase in U-wave amplitude is most commonly due to hypokalemia or drugs (e.g., dofetilide, amiodarone, sotalol, quinidine).</p>
+    <p>Very prominent U waves, as part of prolonged ventricular repolarization syndromes, are a marker of increased susceptibility to torsades de pointes (Chap. 253).</p>
+  </section>
+
+  <section class="sec" id="major-ecg-abnormalities" data-toc="Major ECG abnormalities">
+    <h2>Major ECG Abnormalities</h2>
+    <p>This section works through the patterns you will be asked to recognize: chamber enlargement, bundle branch blocks, ischemia and infarction, metabolic and drug effects, low voltage and alternans.</p>
+    <h3>CARDIAC ENLARGEMENT AND HYPERTROPHY</h3>
+    <div class="tabs"><div class="tab" data-label="Right atrium"><p>Right atrial overload (acute or chronic) may lead to an increase in P-wave amplitude (≥2.5 mm) (Fig. 247-8), previously referred to as “P-pulmonale.”</p></div><div class="tab" data-label="Left atrium"><p>Left atrial overload typically produces a biphasic P wave in V1 with a broad negative component or a broad (≥120 ms), often with a notched P wave in one or more limb leads (Fig. 247-8). This pattern, historically referred to as “P-mitrale,” may occur with interatrial conduction delays in the absence of actual atrial enlargement, leading to the more general designation of left atrial abnormality.</p></div><div class="tab" data-label="Right ventricle"><p>Right ventricular hypertrophy due to a sustained, severe pressure load (e.g., with pulmonic valve stenosis or certain pulmonary artery hypertension syndromes) is characterized by a relatively tall R wave in lead V1 (R ≥ S wave), usually with right axis deviation (Fig. 247-9); alternatively, there may be a qR pattern in V1 or V3R. ST depression and T-wave inversion in the right to mid-precordial leads are also often present. This pattern, formerly called right ventricular “strain,” is attributable to repolarization abnormalities in acutely or chronically overloaded muscle. Prominent S waves may occur in the left lateral precordial leads.</p><p>Right ventricular hypertrophy due to ostium secundum atrial septal defects, with the accompanying right ventricular volume overload, is commonly associated with an incomplete or complete right bundle branch block pattern in concert with a rightward QRS axis.</p></div><div class="tab" data-label="Acute cor pulmonale"><p>Acute cor pulmonale due to pulmonary thromboembolism (Chap. 290) or acute respiratory distress syndromes (e.g., COVID-19) may be associated with a normal ECG or a variety of abnormalities. Sinus tachycardia is the most common arrhythmia, although other tachyarrhythmias, such as atrial fibrillation or flutter, may occur. The QRS axis may shift to the right, sometimes in concert with the so-called S1Q3T3 pattern (prominence of the S wave in lead I and the Q wave in lead III, with T-wave inversion in lead III). Acute right ventricular dilation also may be associated with slow R-wave progression and ST-T abnormalities in V1 to V4 simulating acute anterior infarction. A right ventricular conduction disturbance may appear.</p></div><div class="tab" data-label="Chronic cor pulmonale"><p>Chronic cor pulmonale due to obstructive lung disease (Chap. 307) usually does not produce the classic ECG patterns of right ventricular hypertrophy noted above. Instead of tall right precordial R waves, emphysema is more typically associated with diminished r waves in right to mid-precordial leads (slow R-wave progression) due in part to downward displacement of the diaphragm and the heart. Low-voltage complexes are commonly present, owing to hyperaeration.</p></div></div>
+        <figure class="fig" id="fig-247-8">
+      <img src="../assets/img/ch247/fig247-8.png" alt="A top drawing shows the atria with right (RA) and left (LA) depolarization and the position of lead V1; a table below compares the P wave in leads II and V1 for Normal, Right atrial abnormality, and Left atrial abnormality, labeling the RA and LA components. Right atrial abnormality shows a tall peaked P wave, and left atrial abnormality a broad notched P wave in II and a biphasic P wave in V1." width="635" height="634">
+      <figcaption><b>Figure 247-8</b> Right atrial (RA) overload may cause tall, peaked P waves in the limb or precordial leads. Left atrial (LA) abnormality may cause broad, often notched P waves in the limb leads and a biphasic P wave in lead V1 with a prominent negative component representing delayed depolarization of the LA. (Reproduced with permission from MK Park, WG Guntheroth: How to Read Pediatric ECGs, 4th ed. St. Louis, Mosby/Elsevier, 2006.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>The top row shows lead II and the bottom row V1 for a normal, right atrial and left atrial P wave. Look for the tall peaked right atrial wave and the broad notched (lead II) or biphasic (V1) left atrial wave.</p></aside>
+    </figure>
+        <figure class="fig" id="fig-247-9">
+      <img src="../assets/img/ch247/fig247-9.png" alt="A display headed “QRS in hypertrophy” compares the QRS in leads V1 and V6 for Normal, LVH, and RVH, beside a “Main QRS vector” column showing the corresponding vector on a ventricular cross-section: leftward and posterior in LVH, rightward in RVH." width="681" height="774">
+      <figcaption><b>Figure 247-9</b> Left ventricular hypertrophy (LVH) increases the amplitude of electrical forces directed to the left and posteriorly. In addition, repolarization abnormalities may cause ST-segment depression and T-wave inversion in leads with a prominent R wave. Right ventricular hypertrophy (RVH) may shift the QRS vector to the right; this effect usually is associated with an R, RS, or qR complex in lead V1. T-wave inversions may be present in right precordial leads.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Compare V1 and V6 for Normal, LVH and RVH. The vector column shows the main QRS vector: leftward and posterior in LVH, rightward in RVH.</p></aside>
+    </figure>
+    <p>Multiple voltage criteria for left ventricular hypertrophy (Fig. 247-9) have been proposed based on the presence of tall left precordial R waves and deep right precordial S waves (e.g., SV1 + [RV5 or RV6] &gt;35 mm).</p>
+    <p>Repolarization abnormalities (ST depression with T-wave inversions, formerly called the left ventricular “strain” pattern) may appear in leads with prominent R waves.</p>
+    <div class="reveal" data-q="The voltage criteria are met in a 20-year-old athlete, and not met in a 60-year-old smoker with a hypertensive history. How far can you trust each result?"><p>However, prominent precordial voltages occur as a common normal variant, especially in athletic or young individuals.</p><p>The sensitivities of conventional voltage criteria for left ventricular hypertrophy are low in middle age to older adults and may be decreased further in obese persons and smokers, as well as with right bundle branch block.</p></div>
+    <p>Left ventricular hypertrophy may increase limb lead voltage with or without increased precordial voltage (e.g., RaVL + SV3 &gt;20 mm in women and &gt;28 mm in men).</p>
+    <div class="widget" id="w-lvh"><div class="w-head"><span class="w-badge">Calculator</span><h4>Voltage criteria for left ventricular hypertrophy</h4></div><div class="w-body"><p class="w-note">Enter the amplitudes. This tool needs JavaScript.</p></div></div>
+    <p>The presence of left atrial abnormality increases the likelihood of underlying left ventricular hypertrophy in cases with borderline voltage criteria.</p>
+    <p>Left ventricular hypertrophy often progresses to incomplete or complete left bundle branch block.</p>
+    <p>ECG evidence for left ventricular hypertrophy is a major noninvasive marker of increased risk of cardiovascular morbidity and mortality rates, including sudden cardiac death.</p>
+    <aside class="callout key"><p class="callout-title">Limits of the ECG in enlargement</p><p>However, because of false-positive and false-negative diagnoses, the ECG is of limited utility in diagnosing atrial or ventricular enlargement. More definitive anatomic and functional information is provided by echocardiographic and cardiac magnetic resonance imaging studies (Chaps. 248 and A9).</p></aside>
+    <h3>BUNDLE BRANCH BLOCKS AND RELATED PATTERNS</h3>
+    <p>Intrinsic impairment of conduction in either the right or the left bundle system (intraventricular conduction disturbances) leads to prolongation of the QRS interval.</p>
+    <div class="stats"><div class="stat"><span class="n">≥120 ms</span><span class="l">widest QRS interval with complete bundle branch block</span></div><div class="stat"><span class="n">110–120 ms</span><span class="l">QRS interval with incomplete block</span></div></div>
+    <p>With complete bundle branch blocks, the widest QRS interval is ≥120 ms in duration; with incomplete blocks, the QRS interval is between about 110 and 120 ms.</p>
+    <p>The QRS vector usually is oriented in the direction of the myocardial region where depolarization is delayed (Fig. 247-10).</p>
+    <div class="compare"><div><h4>Right bundle branch block</h4><p>Thus, with right bundle branch block, the terminal QRS vector is oriented to the right and anteriorly (rSR′ in V1 and qRS in V6, typically).</p></div><div><h4>Left bundle branch block</h4><p>Left bundle branch block alters both early and later phases of ventricular depolarization. The major QRS vector is directed to the left and posteriorly. In addition, the normal early left-to-right pattern of septal activation is disrupted such that septal depolarization proceeds from right to left as well. As a result, left bundle branch block generates wide, predominantly negative (QS) complexes in lead V1 and entirely positive (R) complexes in V6.</p></div></div>
+        <figure class="fig" id="fig-247-10">
+      <img src="../assets/img/ch247/fig247-10.png" alt="Stacked tracings of leads V1 and V6 for Normal, RBBB, and LBBB. RBBB shows an rSR′ complex in V1 with a secondary T-wave inversion (arrow) and a broad S wave in V6; LBBB shows a wide QS complex in V1 and a wide R wave in V6 with secondary T-wave inversion (arrow)." width="567" height="690">
+      <figcaption><b>Figure 247-10</b> Comparison of typical QRS-T patterns in right bundle branch block (RBBB) and left bundle branch block (LBBB) with the normal pattern in leads V1 and V6. Note the secondary T-wave inversions (arrows) in leads with an rSR′ complex with RBBB and in leads with a wide R wave with LBBB.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Compare V1 (left) and V6 (right) in the Normal, RBBB and LBBB rows. The arrows point to the secondary T-wave inversions, which lie opposite to the last QRS deflection.</p></aside>
+    </figure>
+    <p>Waveform patterns identical to those of left bundle branch block, preceded by a sharp (sometimes very low amplitude) spike, are seen in most cases of electronic right ventricular pacing due to the relative delay in left ventricular activation.</p>
+    <p>Bundle branch block may occur in a variety of conditions.</p>
+    <p>In subjects without structural heart disease, right bundle branch block is seen more commonly than left bundle branch block. Right bundle branch block also occurs with heart disease, both congenital (e.g., atrial septal defect) and acquired (e.g., valvular, ischemic).</p>
+    <p>Left bundle branch block is often a marker of one of four underlying conditions associated with increased risk of cardiovascular morbidity and mortality rates:</p>
+    <ul><li>coronary heart disease (frequently with impaired left ventricular function)</li><li>hypertensive heart disease</li><li>aortic valve disease (including after transcatheter aortic valve replacement)</li><li>and cardiomyopathy.</li></ul>
+    <p>Bundle branch blocks may be chronic or intermittent. A bundle branch block may be rate-related, most commonly observed when the heart rate exceeds some critical value.</p>
+    <p>Bundle branch blocks and depolarization abnormalities secondary to artificial pacemakers not only affect ventricular depolarization (QRS) but also are characteristically associated with secondary repolarization (ST-T) abnormalities.</p>
+    <div class="reveal" data-q="In bundle branch block, is the T wave expected to point the same way as the last deflection of the QRS or the opposite way, and why?"><p>With bundle branch blocks, the T wave is typically opposite in polarity to the last deflection of the QRS (Fig. 247-10).</p><p>This discordance of the QRS–T-wave vectors is caused by the altered sequence of repolarization that occurs as a consequence of altered depolarization.</p></div>
+    <p>In contrast, primary repolarization abnormalities are independent of QRS changes and are related instead to actual alterations in the electrical properties of the myocardial fibers themselves (e.g., in the resting membrane potential or action potential duration), not just to changes in the sequence of repolarization.</p>
+    <p>Ischemia, electrolyte imbalance, and drugs such as digoxin all cause such primary ST–T-wave changes.</p>
+    <p>Primary and secondary T-wave changes may coexist. For example, T-wave inversions in the right precordial leads with left bundle branch block or in the left precordial leads with right bundle branch block may be important markers of underlying ischemia or other abnormalities.</p>
+    <p>A distinctive abnormality simulating right bundle branch block with ST-segment elevations in the right chest leads is seen with the Brugada pattern (Chap. 262).</p>
+    <p>Partial blocks in the left bundle system (left anterior or posterior fascicular blocks; formerly called hemiblocks) generally do not prolong the QRS duration substantially.</p>
+    <p>Instead, they are associated with shifts in the frontal plane QRS axis (leftward or rightward, respectively).</p>
+    <div class="compare"><div><h4>Left anterior fascicular block</h4><p>Left anterior fascicular block (QRS axis more negative than –45°) is probably the most common cause of marked left axis deviation in adults.</p></div><div><h4>Left posterior fascicular block</h4><p>In contrast, left posterior fascicular block (QRS axis more rightward than +110–120°) is extremely rare as an isolated finding and requires exclusion of other factors causing right axis deviation.</p></div></div>
+    <p>Intraventricular conduction delays also can be caused by factors extrinsic (toxic) to the conduction system that slow ventricular conduction, particularly hyperkalemia or drugs (e.g., class 1 antiarrhythmic agents, tricyclic antidepressants, phenothiazines).</p>
+    <p>Prolongation of QRS duration does not necessarily indicate a conduction delay but may be due to preexcitation of the ventricles via a bypass tract, as in Wolff-Parkinson-White (WPW) patterns (Chap. 256) and related variants.</p>
+    <div class="widget" id="w-bbb-sort"><div class="w-head"><span class="w-badge">Sorter</span><h4>Name the conduction pattern</h4></div><div class="w-body"><p class="w-note">Sort the descriptions. This tool needs JavaScript.</p></div></div>
+    <h3>MYOCARDIAL ISCHEMIA AND INFARCTION</h3>
+    <p>(See also Chap. 286) The ECG is central to the diagnosis of acute and chronic ischemic heart disease.</p>
+    <p>Ischemia exerts complex time-dependent effects on the electrical properties of myocardial cells.</p>
+    <ol class="steps"><li><b>Membrane and action potential</b>Severe, acute ischemia lowers the resting membrane potential and shortens the duration of the action potential.</li><li><b>Voltage gradient</b>Such changes cause a voltage gradient between normal and ischemic zones.</li><li><b>Current flow</b>As a consequence, current flows between those regions.</li><li><b>ST deviation</b>These currents of injury are represented on the surface ECG by deviation of the ST segment (Fig. 247-11).</li></ol>
+    <div class="reveal" data-q="If the acute ischemia is transmural, in which direction does the ST vector shift, and what do the overlying leads record?"><p>When the acute ischemia is transmural, the ST vector usually is shifted in the direction of the outer (epicardial) layers, producing ST elevations and sometimes, in the earliest stages of ischemia, tall, positive so-called hyperacute T waves over the ischemic zone.</p></div>
+    <p>With ischemia confined primarily to the subendocardium, the ST vector typically shifts toward the subendocardium and ventricular cavity, so that overlying (e.g., anterior precordial) leads show ST-segment depression (with ST elevation in lead aVR).</p>
+        <figure class="fig" id="fig-247-11">
+      <img src="../assets/img/ch247/fig247-11.png" alt="Two panels, each showing a ventricular wall cross-section beside a lead V5 tracing. A shows a subendocardial ischemic zone (red) and an ST vector directed inward toward the cavity, with lead V5 showing ST depression. B shows a transmural (epicardial) ischemic zone with the ST vector directed outward, with lead V5 showing ST elevation." width="1007" height="268">
+      <figcaption><b>Figure 247-11</b> Acute ischemia causes a current of injury. A. With predominant subendocardial ischemia, the resultant ST vector will be directed toward the inner layer of the affected ventricle and the ventricular cavity. Overlying leads therefore will record ST depression. B. With ischemia involving the outer ventricular layer (transmural or epicardial injury), the ST vector will be directed outward. Overlying leads will record ST elevation.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Panel A (subendocardial ischemia): the ST vector points inward toward the cavity and lead V5 shows ST depression. Panel B (transmural or epicardial injury): the ST vector points outward and V5 shows ST elevation.</p></aside>
+    </figure>
+    <p>Multiple factors affect the amplitude of acute ischemic ST deviations. Profound ST elevation or depression in multiple leads usually indicates very severe ischemia.</p>
+    <aside class="callout key"><p class="callout-title">Why the ST-elevation split matters</p><p>The division of acute myocardial infarction due to obstructive coronary artery disease into ST-segment elevation and non-ST elevation types is useful since the consistent efficacy of emergency (minutes to hours) reperfusion therapy is limited to the former group.</p><p>Indications for acute reperfusion therapy in non-ST elevation myocardial infarction are a focus of ongoing investigation (Chap. 285).</p><p>Takotsubo syndrome, as well as other causes of myocardial infarction without atherosclerotic coronary disease, can simulate the patterns of acute or evolving ST-segment elevation or non-ST-segment elevation infarction (Chap. 285).</p></aside>
+    <p>The ECG leads are usually more helpful in localizing regions of ST elevation than non-ST elevation ischemia.</p>
+    <h3>Localizing the wall</h3>
+    <div class="cards two"><div class="card"><span class="tag">Anterior</span><h4>Anterior (including apical and lateral)</h4><p>For example, acute transmural anterior (including apical and lateral) wall ischemia is reflected by ST elevations or increased T-wave positivity in one or more of the precordial leads (V1–V6) and leads I and aVL.</p></div><div class="card"><span class="tag">Inferior</span><h4>Inferior wall</h4><p>Inferior wall ischemia produces changes in leads II, III, and aVF.</p></div><div class="card"><span class="tag">Posterior</span><h4>“Posterior” wall</h4><p>“Posterior” wall ischemia (almost always associated with lateral or inferior involvement) may be indirectly recognized by reciprocal ST depressions in leads V1 to V3 (thus constituting an ST elevation “equivalent” acute coronary syndrome).</p></div><div class="card"><span class="tag">Right ventricle</span><h4>Right ventricle</h4><p>Acute right ventricular ischemia usually produces ST elevations in right-sided chest leads (Fig. 247-5).</p></div></div>
+    <div class="widget" id="w-localize"><div class="w-head"><span class="w-badge">Lead tool</span><h4>Which wall? Mark the ST changes</h4></div><div class="w-body"><p class="w-note">Tap the leads. This tool needs JavaScript.</p></div></div>
+    <p>When ischemic ST elevations occur as the earliest sign of acute infarction, they typically are followed within a period ranging from hours to days by evolving T-wave inversions and often by Q waves occurring in the same lead distribution.</p>
+    <div class="reveal" data-q="A patient with coronary vasospasm (Prinzmetal’s angina) has transient ST elevation. Will Q waves develop?"><p>Reversible transmural ischemia, for example, due to coronary vasospasm (Prinzmetal’s angina) may cause transient ST-segment elevations without development of Q waves.</p><p>Depending on the severity and duration of ischemia, ischemic ST elevations may resolve completely in minutes or be followed by T-wave inversions that persist for hours or even days.</p></div>
+    <div class="reveal" data-q="Ischemic chest pain, no ST elevation, but deep T-wave inversions across V1–V4 (sometimes with I and aVL). Which vessel do you suspect?"><p>Patients with ischemic chest pain who present with deep T-wave inversions in multiple precordial leads (e.g., V1–V4, and sometimes I and aVL) with or without cardiac enzyme elevations typically have severe obstruction in the left anterior descending coronary artery (Fig. 247-12).</p></div>
+        <figure class="fig" id="fig-247-12">
+      <img src="../assets/img/ch247/fig247-12.png" alt="Six precordial ECG leads (V1–V6) showing deep, symmetric T-wave inversions, most prominent in the mid-precordial leads." width="1079" height="239">
+      <figcaption><b>Figure 247-12</b> Severe anterior wall ischemia (with or without infarction) may cause prominent T-wave inversions in the precordial leads and in leads I and aVL. This pattern (sometimes referred to as the Wellens T wave sign) is usually associated with a high-grade stenosis of the left anterior descending coronary artery.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Look for deep, symmetric T-wave inversions across the precordial leads, most prominent mid-chest (the Wellens T wave sign).</p></aside>
+    </figure>
+    <p>With infarction, depolarization (QRS) changes often accompany repolarization (ST-T) abnormalities. Necrosis of sufficient myocardial tissue may lead to decreased R-wave amplitude or abnormal Q waves (even in the absence of transmural ischemia) in the anterior or inferior leads (Fig. 247-13).</p>
+    <div class="reveal" data-q="Are abnormal Q waves a reliable marker of transmural infarction? What was once believed, and how are evolving or chronic infarcts classified now?"><p>Abnormal Q waves were once considered markers of transmural myocardial infarction, whereas subendocardial infarcts were thought not to produce Q waves.</p><p>However, transmural infarcts may occur without Q waves, and subendocardial (nontransmural) infarcts may be associated with Q waves.</p><p>Therefore, evolving or chronic infarcts are more appropriately classified as “Q-wave” or “non-Q-wave” (Chap. A7).</p></div>
+        <figure class="fig" id="fig-247-13">
+      <img src="../assets/img/ch247/fig247-13.png" alt="Two sequences, each with an Acute and an Evolving row. A (anterior infarction) shows ST elevation in leads I, aVL, and V2–V6 with reciprocal ST depression in II, III, and aVF; B (inferior infarction) shows ST elevation in II, III, and aVF with reciprocal depression in I and aVL." width="1370" height="719">
+      <figcaption><b>Figure 247-13</b> Sequence of depolarization and repolarization changes with acute and evolving anterior (A) and (B) inferior ST-elevation/Q-wave infarctions. With anterior infarcts, ST elevation in leads I and aVL and the precordial leads may be accompanied by reciprocal ST depressions in leads II, III, and aVF. Conversely, acute inferior (or posterolateral) infarcts may be associated with reciprocal ST depressions in leads V1 to V3. (Reproduced with permission from AL Goldberger et al: Goldberger’s Clinical Electrocardiography: A Simplified Approach, 10th ed. Philadelphia, Elsevier, 2024.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Panel A (anterior): ST elevation in I, aVL and the precordial leads with reciprocal ST depression in II, III and aVF. Panel B (inferior): ST elevation in II, III and aVF with reciprocal depression in I and aVL and in V1 to V3. Each shows the Acute row and the Evolving row.</p></aside>
+    </figure>
+    <p>Loss of depolarization forces due to posterior or lateral infarction may cause reciprocal increases in R-wave amplitude in leads V1 and V2 without diagnostic Q waves in any of the conventional leads. (Additional leads V7–V9 may show acute changes.)</p>
+    <p>In the weeks and months after infarction, these ECG changes may persist or begin to resolve. Complete normalization of the ECG after Q-wave infarction is uncommon but may occur, particularly with smaller infarcts.</p>
+    <aside class="callout pearl"><p class="callout-title">Persistent ST elevation</p><p>In contrast, ST-segment elevations that persist for several weeks or more after a Q-wave infarct usually correlate with a severe underlying wall motion disorder, although not necessarily a frank ventricular aneurysm.</p></aside>
+    <h3>Limits and look-alikes</h3>
+    <p>The ECG has important limitations in both sensitivity and specificity in the diagnosis of acute and chronic ischemic heart disease.</p>
+    <div class="reveal" data-q="Prolonged chest pain, but the first ECG is normal. Does that exclude acute infarction, and what should you do next?"><p>Although a single normal ECG does not exclude ischemia or even acute infarction, a normal ECG throughout the course of an acute infarct is distinctly uncommon.</p><p>Prolonged chest pain without diagnostic ECG changes therefore should always prompt a careful search for other noncoronary causes of chest pain (Chap. 15).</p></div>
+    <aside class="callout pitfall"><p class="callout-title">Masked changes</p><p>Furthermore, the diagnostic changes of acute or evolving ischemia are often masked by the presence of left bundle branch block, electronic ventricular pacemaker patterns, and WPW preexcitation.</p></aside>
+    <p>However, clinicians may also overdiagnose ischemia or infarction based on the presence of ST-segment elevations or depressions; T-wave inversions; tall, positive T waves; or Q waves not related to ischemic heart disease (pseudoinfarct patterns).</p>
+    <div class="tabs"><div class="tab" data-label="ST elevation"><p>For example, ST-segment elevations simulating acute ischemia/infarction may occur with acute pericarditis or myocarditis, including COVID-19 infections, as a normal variant (including the typical “early repolarization” pattern), or in a variety of other conditions (Table 247-1).</p><p>ST-segment elevations and tall, positive T waves are common findings in leads V1 and V2 in left bundle branch block or left ventricular hypertrophy in the absence of ischemia.</p></div><div class="tab" data-label="Tall T waves"><p>Similarly, tall T waves do not invariably represent hyperacute ischemic changes but may also be caused by normal variants, hyperkalemia, or cerebrovascular injury, among other causes.</p></div><div class="tab" data-label="ST depression"><p>Ventricular hypertrophy, hypokalemia, drugs such as digoxin, and a variety of other factors may cause ST-segment depression mimicking subendocardial ischemia.</p></div><div class="tab" data-label="Q waves"><p>The differential diagnosis of Q waves includes physiologic or positional variants, ventricular hypertrophy, acute or chronic noncoronary myocardial injury, hypertrophic cardiomyopathy, and ventricular conduction disorders.</p></div><div class="tab" data-label="T-wave inversion"><p>Prominent T-wave inversion may occur with ventricular hypertrophy, cardiomyopathies, myocarditis, and “stress cardiomyopathies” associated with takotsubo syndrome and cerebrovascular injury (particularly intracranial bleeds), among others causes.</p><p>Diagnostic confusion may also occur when nonischemic T-wave inversions (“cardiac memory” effect) appear in normally conducted beats in patients with intermittent wide QRS complexes, most commonly due to ventricular pacing or to left bundle branch block.</p></div></div>
+        <div class="table-block" id="table-247-1">
+      <p class="table-cap"><span class="t-label">Table 247-1</span><span class="t-title">Differential Diagnosis of ST-Segment Elevations</span></p>
+      <table class="data">
+      <tbody>
+      <tr>
+      <td><b>Myocardial ischemia/infarction</b></td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;Noninfarction transmural ischemia (e.g., Prinzmetal’s syndrome)</td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;Acute myocardial infarction</td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Due to atherosclerotic coronary occlusion</td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Due to nonatherosclerotic causes (e.g., takotsubo syndrome, coronary dissection)</td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;Post-myocardial infarction (left ventricular motion abnormality/aneurysm)</td>
+      </tr>
+      <tr>
+      <td><b>Acute pericarditis</b></td>
+      </tr>
+      <tr>
+      <td><b>Normal variants (including benign “early repolarization” patterns)</b></td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;Left ventricular hypertrophy/left bundle branch block<sup>a</sup></td>
+      </tr>
+      <tr>
+      <td><b>Other (rarer)</b></td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;Acute pulmonary embolism<sup>a</sup></td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;Brugada patterns (right bundle branch block–like morphology with ST elevations in right precordial leads)</td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;Class 1C antiarrhythmic drugs<sup>a</sup></td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;DC cardioversion (transient)</td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;Hypercalcemia<sup>a</sup></td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;Hyperkalemia<sup>a</sup></td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;Hypothermia (J [Osborn] waves)</td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;Nonischemic myocardial injury</td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Myocarditis syndromes (infectious and noninfectious)</td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Tumor invading left ventricle</td>
+      </tr>
+      <tr>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;Trauma to ventricles</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>Usually localized to V<sub>1</sub>–V<sub>2</sub> or V<sub>3</sub>. Source: Modified from AL Goldberger et al: Goldberger’s Clinical Electrocardiography: A Simplified Approach, 10th ed. Elsevier, 2024.</p>
+    </div>
+    <div class="widget" id="w-st-sort"><div class="w-head"><span class="w-badge">Sorter</span><h4>Table 247-1: where does each cause sit?</h4></div><div class="w-body"><p class="w-note">Sort the causes. This tool needs JavaScript.</p></div></div>
+    <h3>METABOLIC FACTORS AND DRUG EFFECTS</h3>
+    <p>A variety of metabolic abnormalities and pharmacologic agents alter the ECG and, in particular, cause changes in repolarization (ST-T-U) and sometimes QRS prolongation. Certain life-threatening electrolyte disturbances may be diagnosed initially and monitored from the ECG.</p>
+    <ol class="steps"><li><b>Earliest</b>Hyperkalemia produces a sequence of changes (Fig. 247-14), usually beginning with narrowing and peaking (tenting) of the T waves.</li><li><b>Further</b>Further elevation of extracellular K⁺ leads to AV conduction disturbances, diminution in P-wave amplitude, and widening of the QRS interval.</li><li><b>Severe</b>Severe hyperkalemia eventually causes cardiac arrest with a slow sinusoidal type of mechanism (“sine-wave” pattern) followed by asystole.</li></ol>
+        <figure class="fig" id="fig-247-14">
+      <img src="../assets/img/ch247/fig247-14.png" alt="Three groups of ECG strips headed Hyperkalemia and graded Mild-Moderate, Moderate-Severe, and Very Severe. Mild-moderate shows peaked T waves in V1 and V2; moderate-severe shows widened QRS complexes, diminished or absent P waves, and very tall T waves; very severe shows a sine-wave pattern in leads I and II, with 1 s and 1 mV calibration marks." width="1440" height="652">
+      <figcaption><b>Figure 247-14</b> The earliest ECG change with hyperkalemia is usually peaking (“tenting”) of the T waves. With further increases in the serum potassium concentration, the QRS complexes widen, the P waves decrease in amplitude and may disappear, and finally a sine-wave pattern leads to asystole unless emergency therapy is given. (Reproduced with permission from AL Goldberger et al: Goldberger’s Clinical Electrocardiography: A Simplified Approach, 10th ed. Philadelphia, Elsevier, 2024.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Read the three groups from left to right: mild-moderate, moderate-severe and very severe hyperkalemia. Watch the T waves peak, then the QRS widen and the P waves fade, then the sine-wave pattern.</p></aside>
+    </figure>
+    <div class="widget" id="w-hyperk"><div class="w-head"><span class="w-badge">Lead tool</span><h4>Hyperkalemia: how the tracing changes</h4></div><div class="w-body"><p class="w-note">Slide through the stages. This tool needs JavaScript.</p></div></div>
+    <div class="reveal" data-q="Serum potassium keeps rising and emergency therapy is not given. Describe the sequence of ECG changes from first to last."><p>First the T waves narrow and peak (“tenting”). Then AV conduction disturbances, smaller P waves and a wider QRS appear. Finally a slow sine-wave pattern leads to cardiac arrest with asystole.</p></div>
+    <div class="tabs"><div class="tab" data-label="Hypokalemia"><p>Hypokalemia (Fig. 247-15) prolongs ventricular repolarization, often with prominent U waves.</p></div><div class="tab" data-label="QT-prolonging drugs"><p>Prolongation of the QT interval is also seen with drugs that increase the duration of the ventricular action potential: class 1A antiarrhythmic agents and related drugs (e.g., quinidine, procainamide, tricyclic antidepressants, phenothiazines) and class III agents (e.g., amiodarone [Fig. 247-15], dofetilide, sotalol, ibutilide).</p></div><div class="tab" data-label="Hypothermia"><p>Systemic hypothermia (Fig. 247-15) also prolongs repolarization, usually with a distinctive convex elevation of the J point (Osborn wave) and bradycardia.</p></div><div class="tab" data-label="Intracranial bleeds"><p>Marked QT prolongation, sometimes with deep, wide T-wave inversions, may occur with intracranial bleeds, particularly subarachnoid hemorrhage (“CVA T-wave” pattern) (Fig. 247-15).</p></div><div class="tab" data-label="Calcium"><p>Hypocalcemia typically prolongs the QT interval (ST portion), whereas hypercalcemia shortens it (Fig. 247-16).</p></div><div class="tab" data-label="Digitalis"><p>Digitalis glycosides also shorten the QT interval, often with a characteristic “scooping” of the ST–T-wave complex (digitalis effect).</p></div></div>
+        <figure class="fig" id="fig-247-15">
+      <img src="../assets/img/ch247/fig247-15.png" alt="A panel of ECG strips labeled Hypokalemia (leads II and V3, with a prominent U wave), Hypothermia (V5, with a convex J-point “hump,” arrow), Amiodarone (V4), Tricyclic overdose (I and V2, with QRS and QT prolongation and sinus tachycardia), and Subarachnoid hemorrhage (III and V3, with deep, wide T-wave inversions)." width="1084" height="563">
+      <figcaption><b>Figure 247-15</b> A variety of metabolic derangements, drug effects, and other factors may prolong ventricular repolarization with QT prolongation or prominent U waves. Prominent repolarization prolongation, particularly if due to hypokalemia, inherited “channelopathies,” or certain pharmacologic agents, indicates increased susceptibility to torsades des pointes ventricular tachycardia (Chap. 261). Marked systemic hypothermia is associated with a distinctive convex “hump” at the J point (Osborn wave, arrow) attributed to altered transmural ventricular action potential characteristics. Note QRS and QT prolongation along with sinus tachycardia in the case of tricyclic antidepressant overdose.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Each strip is labeled with its cause: hypokalemia (prominent U wave), hypothermia (the Osborn wave at the J point, arrow), amiodarone, tricyclic overdose (QRS and QT prolongation with sinus tachycardia) and subarachnoid hemorrhage (deep, wide T-wave inversions).</p></aside>
+    </figure>
+        <figure class="fig" id="fig-247-16">
+      <img src="../assets/img/ch247/fig247-16.png" alt="Three panels labeled Hypocalcemia, Normal, and Hypercalcemia, each showing leads I and II with the QT values printed below: hypocalcemia QT=480 ms and QTc=500 ms; normal QT=360 ms and QTc=400 ms; hypercalcemia QT=260 ms and QTc=350 ms." width="737" height="434">
+      <figcaption><b>Figure 247-16</b> Prolongation of the Q-T interval (ST-segment portion) is typical of hypocalcemia. Hypercalcemia may cause abbreviation of the ST segment with relative or absolute shortening of the QT interval.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Compare the QT and QTc printed under each panel: 480/500 ms in hypocalcemia, 360/400 ms normal and 260/350 ms in hypercalcemia.</p></aside>
+    </figure>
+    <div class="widget" id="w-metab-sort"><div class="w-head"><span class="w-badge">Sorter</span><h4>Name the cause from the ECG clue</h4></div><div class="w-body"><p class="w-note">Match the clues. This tool needs JavaScript.</p></div></div>
+    <h3>NONSPECIFIC ST-T CHANGES AND LOW QRS VOLTAGE</h3>
+    <p>Many other factors are associated with ECG changes, particularly alterations in ventricular repolarization. T-wave flattening, minimal T-wave inversions, or slight ST-segment depression (“nonspecific ST–T-wave changes”) may occur with a variety of electrolyte and acid-base disturbances, infectious or inflammatory processes, central nervous system disorders, endocrine abnormalities, many drugs, ischemia, hypoxia, and virtually any type of cardiopulmonary abnormality, in addition to physiologic changes (e.g., with posture or after meals).</p>
+    <div class="stats"><div class="stat"><span class="n">≤5 mm</span><span class="l">peak-to-trough QRS in the six limb leads</span></div><div class="stat"><span class="n">≤10 mm</span><span class="l">peak-to-trough QRS in the chest leads</span></div></div>
+    <p>Low QRS voltage is arbitrarily defined as peak-to-trough QRS amplitudes of ≤5 mm in the six limb leads and/or ≤10 mm in the chest leads. Multiple factors may be responsible. Among the most serious include pericardial (Fig. 247-17) or pleural effusions, chronic obstructive pulmonary disease, cardiac amyloid, and anasarca.</p>
+    <div class="reveal" data-q="Low QRS voltage is defined by two amplitude cut-offs. What are they, and which causes are among the most serious?"><p>Peak-to-trough QRS amplitudes of ≤5 mm in the six limb leads and/or ≤10 mm in the chest leads. Among the most serious causes are pericardial or pleural effusions, chronic obstructive pulmonary disease, cardiac amyloid, and anasarca.</p></div>
+    <h3>ELECTRICAL ALTERNANS SYNDROMES</h3>
+    <p>Electrical alternans—a beat-to-beat alternation in one or more components of the ECG signal—is a common type of nonlinear cardiovascular response to a variety of hemodynamic and electrophysiologic perturbations.</p>
+    <div class="compare"><div><h4>Total alternans (P-QRS-T)</h4><p>Total electrical alternans (P-QRS-T) with sinus tachycardia is a relatively specific sign of pericardial effusion, usually with cardiac tamponade (Fig. 247-17).</p></div><div><h4>Repolarization alternans (ST-T or U wave)</h4><p>In contrast, pure repolarization (ST-T or U wave) alternans is a sign of electrical instability and may precede life-threatening ventricular tachyarrhythmias.</p></div></div>
+    <div class="reveal" data-q="Which three ECG findings together form the classic triad for pericardial effusion with tamponade, and what is the catch?"><p>(1) Sinus tachycardia, (2) low QRS voltages and (3) electrical alternans. The triad is highly suggestive of pericardial effusion, usually with tamponade physiology, but is of limited sensitivity (Figure 247-17).</p></div>
+        <figure class="fig" id="fig-247-17">
+      <img src="../assets/img/ch247/fig247-17.png" alt="A 12-lead ECG showing sinus tachycardia, low QRS voltage in the limb leads, and beat-to-beat alternation of QRS amplitude (electrical alternans) in leads V3 and V4 (arrows)." width="1476" height="554">
+      <figcaption><b>Figure 247-17</b> Classic triad of findings for pericardial effusion with cardiac tamponade: (1) sinus tachycardia; (2) low QRS voltages and (3) electrical alternans (best seen in leads V3 and V4 in this case; arrows). This triad is highly suggestive of pericardial effusion, usually with tamponade physiology, but is of limited sensitivity. (Adapted from LA Nathanson et al: ECG Wave-Maven. ecg.bidmc.harvard.edu.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Look for three things: a fast regular sinus rhythm, small QRS complexes in the limb leads, and alternate tall and short QRS complexes in V3 and V4 (arrows).</p></aside>
+    </figure>
+  </section>
+
+  <section class="sec" id="clinical-interpretation-of-the-ecg" data-toc="Clinical interpretation">
+    <h2>Clinical Interpretation of the ECG</h2>
+    <p>Accurate analysis of ECGs requires thoroughness and care. The patient’s age, biologic sex, and clinical status should always be considered.</p>
+    <p>Many mistakes in ECG interpretation are errors of omission.</p>
+    <p>Therefore, a systematic approach is essential.</p>
+    <p>The following 14 parameters should be analyzed carefully in every ECG: (1) standardization (calibration) and technical features (including lead placement and artifacts); (2) rhythm; (3) heart rate; (4) PR interval/AV conduction; (5) QRS interval; (6) QT/QTc intervals; (7) mean QRS electrical axis; (8) P waves; (9) QRS voltages; (10) precordial R-wave progression; (11) abnormal Q waves; (12) ST segments; (13) T waves; and (14) U waves. Comparison with any previous ECGs is invaluable.</p>
+    <div class="widget" id="w-checklist"><div class="w-head"><span class="w-badge">Checklist</span><h4>The 14-parameter read</h4></div><div class="w-body"><p class="w-note">Tick off the parameters. This tool needs JavaScript.</p></div></div>
+  </section>
+
+  <section class="sec" id="computerized-electrocardiography" data-toc="Computerized ECG">
+    <h2>Computerized Electrocardiography</h2>
+    <p>Computerized systems are widely used for storage and immediate retrieval of vast numbers of ECG records.</p>
+    <div class="reveal" data-q="Can you accept a fully automated computerized ECG analysis as it stands?"><p>Fully automated computerized ECG analyses still have major limitations and, therefore, should not be accepted without careful clinician review.</p></div>
+  </section>
+
+  <section class="sec" id="further-reading" data-toc="Further reading">
+    <h2>Further Reading</h2>
+    <details class="more"><summary>Further Reading <span class="hint">6 references</span></summary>
+      <div class="body">
+    <ul>
+      <li>Cook DA et al: Accuracy of physicians’ electrocardiogram interpretations: A systematic review and meta-analysis. JAMA Intern Med 180:1461, 2020.</li>
+      <li>Goldberger AL et al: Goldberger’s Clinical Electrocardiography: A Simplified Approach, 10th ed. Philadelphia, Elsevier, 2024.</li>
+      <li>Ismail H et al: Neuromuscular disorders and the role of the clinical electrophysiologist. J Am Coll Cardiol Clin Electrophysiol 3:1069, 2017.</li>
+      <li>Mirvis DM, Goldberger AL: Electrocardiography, in Braunwald’s Heart Disease: A Textbook of Cardiovascular Medicine, 12th ed, Libby P et al (eds). Philadelphia, Elsevier, 2021, pp. 141-174.</li>
+      <li>Nathanson LA et al: ECG Wave-Maven. Self-assessment program for students and physicians. Available at ecg.bidmc.harvard.edu.  Accessed January 1, 2024.</li>
+      <li>Sharma S et al: International recommendations for electrocardiographic interpretation in athletes. Eur Heart J 39:1466, 2018.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Electrocardiography">
+[
+  {
+    "q": "What does the ECG record?",
+    "a": "Only the depolarization (stimulation) and repolarization (recovery) electrical activity generated by the “working” atrial and ventricular myocardium."
+  },
+  {
+    "q": "Order of normal impulse spread?",
+    "a": "SA node → atria → AV junction (AV node and His bundle) → right and left bundle branches → Purkinje fibers → ventricular wall from endocardium to epicardium."
+  },
+  {
+    "q": "What does the P wave, the QRS complex and the ST-T-U complex represent?",
+    "a": "P: atrial depolarization. QRS: ventricular depolarization. ST-T-U: ventricular repolarization."
+  },
+  {
+    "q": "Which action-potential phase gives the QRS, the ST segment and the T wave?",
+    "a": "Phase 0 (rapid upstroke): onset of QRS. Phase 2 (plateau): isoelectric ST segment. Phase 3 (active repolarization): T wave."
+  },
+  {
+    "q": "At 25 mm/s, what do 1 mm and 5 mm represent, and what is 1 mV?",
+    "a": "1 mm = 40 ms; 5 mm = 200 ms. 1 mV = 10 mm with standard calibration."
+  },
+  {
+    "q": "Two ways to compute heart rate from the RR interval?",
+    "a": "300 divided by the number of large (0.20 s) squares, or 1500 divided by the number of small (40 ms) squares, between consecutive R waves."
+  },
+  {
+    "q": "Normal PR interval and QRS interval?",
+    "a": "PR 120–200 ms; QRS 100–110 ms or less."
+  },
+  {
+    "q": "Framingham QTc formula and upper normal limits?",
+    "a": "QTc = QT + 0.154 (1000 – RR), in ms. Upper normal limits: 460 ms in women, 450 ms in men."
+  },
+  {
+    "q": "Which drugs and conditions lengthen the QRS or the QT?",
+    "a": "QRS: impaired Na⁺ influx (hyperkalemia, flecainide). QT: prolonged phase 2 or 3 (amiodarone, hypocalcemia). Shortened QT: hypercalcemia, digoxin."
+  },
+  {
+    "q": "A deflection is biphasic in a lead. How is the mean vector oriented?",
+    "a": "At right angles to that lead axis. Toward the positive pole gives an upright deflection; toward the negative pole, a negative one."
+  },
+  {
+    "q": "Normal P wave in II, aVR and V1?",
+    "a": "Positive in II, negative in aVR; in V1 biphasic with a positive right atrial and a small (<1 mm²) negative left atrial component. Retrograde P waves (negative in II, positive in aVR) come from a low atrial or AV junctional pacemaker."
+  },
+  {
+    "q": "Describe the two phases of normal ventricular depolarization.",
+    "a": "Vector 1: the septum, left to right and anteriorly (r in V1, q in V6). Vector 2: both ventricles, dominated by the LV, leftward and posteriorly (S in V1, R in V6)."
+  },
+  {
+    "q": "Normal QRS axis and the axis deviations?",
+    "a": "−30° to +100°. More negative than −30°: left axis deviation. More positive than +90 to +100°: right axis deviation."
+  },
+  {
+    "q": "Causes of left axis deviation vs right axis deviation?",
+    "a": "Left: normal variant, LVH, left anterior fascicular block, inferior infarction. Right: normal variant (children, young adults), arm-electrode reversal, right ventricular overload, lateral infarction, dextrocardia, left pneumothorax, left posterior fascicular block."
+  },
+  {
+    "q": "Normal T wave and U wave?",
+    "a": "T vector roughly concordant with the QRS (within about 45°); repolarization runs epicardium to endocardium. U wave: small, rounded, ≤1 mm, same polarity as the T wave; prominent in hypokalemia or drugs such as dofetilide, amiodarone, sotalol and quinidine."
+  },
+  {
+    "q": "P-wave criteria for right and left atrial abnormality?",
+    "a": "Right atrial overload: P amplitude ≥2.5 mm. Left atrial abnormality: biphasic P in V1 with a broad negative component, or a broad (≥120 ms), often notched P in limb leads."
+  },
+  {
+    "q": "ECG of right ventricular hypertrophy?",
+    "a": "Tall R in V1 (R ≥ S) usually with right axis deviation, or a qR in V1 or V3R; ST depression and T inversion in right to mid-precordial leads; prominent left lateral S waves."
+  },
+  {
+    "q": "Voltage criteria for LVH?",
+    "a": "S in V1 + (R in V5 or V6) >35 mm; R in aVL + S in V3 >20 mm in women and >28 mm in men. Often a normal variant in athletic or young people; low sensitivity in older adults."
+  },
+  {
+    "q": "QRS duration in complete vs incomplete bundle branch block?",
+    "a": "Complete: widest QRS ≥120 ms. Incomplete: about 110–120 ms."
+  },
+  {
+    "q": "RBBB vs LBBB patterns?",
+    "a": "RBBB: terminal QRS vector right and anterior, rSR′ in V1 and qRS in V6. LBBB: wide QS in V1 and entirely positive R in V6, septal activation right to left."
+  },
+  {
+    "q": "Secondary vs primary ST-T changes?",
+    "a": "Secondary: caused by altered depolarization sequence (bundle branch block, pacing); T wave opposite to the last QRS deflection. Primary: altered myocardial electrical properties (ischemia, electrolytes, digoxin)."
+  },
+  {
+    "q": "Axis in left anterior and left posterior fascicular block?",
+    "a": "Anterior: more negative than −45° (the commonest cause of marked left axis deviation). Posterior: more rightward than +110–120°; extremely rare as an isolated finding."
+  },
+  {
+    "q": "Transmural vs subendocardial ischemia on the ECG?",
+    "a": "Transmural: ST vector outward, ST elevation (hyperacute T waves early). Subendocardial: ST vector toward the cavity, ST depression in overlying leads with ST elevation in aVR."
+  },
+  {
+    "q": "Which leads show which wall?",
+    "a": "Anterior: V1–V6, I, aVL. Inferior: II, III, aVF. Posterior: reciprocal ST depression V1–V3. Right ventricle: ST elevation in right-sided chest leads (V3R–V6R)."
+  },
+  {
+    "q": "Evolution of an acute infarct on the ECG?",
+    "a": "ST elevation, then within hours to days evolving T-wave inversion and often Q waves in the same leads. Vasospasm may cause transient ST elevation without Q waves."
+  },
+  {
+    "q": "What do deep T-wave inversions in V1–V4 with chest pain suggest?",
+    "a": "Typically severe obstruction of the left anterior descending coronary artery (Wellens T wave sign)."
+  },
+  {
+    "q": "Name six causes of ST-segment elevation besides acute infarction.",
+    "a": "Acute pericarditis, myocarditis, normal variants (early repolarization), LVH or LBBB (V1–V2), pulmonary embolism, Brugada pattern, hyperkalemia, hypercalcemia, hypothermia (Table 247-1)."
+  },
+  {
+    "q": "ECG sequence of rising potassium?",
+    "a": "Tall peaked (tented) T waves, then AV conduction disturbance, smaller P waves and a wide QRS, then sine-wave pattern and asystole."
+  },
+  {
+    "q": "Which disturbances prolong or shorten the QT?",
+    "a": "Prolong: hypokalemia, hypocalcemia, class 1A and III drugs, hypothermia, intracranial bleeds. Shorten: hypercalcemia, digitalis (scooped ST-T)."
+  },
+  {
+    "q": "Definition of low QRS voltage and its serious causes?",
+    "a": "≤5 mm peak-to-trough in the limb leads and/or ≤10 mm in the chest leads. Pericardial or pleural effusion, COPD, cardiac amyloid, anasarca."
+  },
+  {
+    "q": "Total vs repolarization electrical alternans?",
+    "a": "Total (P-QRS-T) alternans with sinus tachycardia is a relatively specific sign of pericardial effusion, usually with tamponade. ST-T or U-wave alternans signals electrical instability and may precede ventricular tachyarrhythmias."
+  },
+  {
+    "q": "What is the 14-parameter ECG read?",
+    "a": "Calibration/technical features, rhythm, rate, PR/AV conduction, QRS interval, QT/QTc, mean QRS axis, P waves, QRS voltages, R-wave progression, abnormal Q waves, ST segments, T waves, U waves; compare with previous ECGs."
+  }
+]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Electrocardiography">
+[
+  {
+    "q": "Consecutive R waves of a regular rhythm are 3 large squares apart at 25 mm/s. What is the heart rate?",
+    "options": [
+      "75 beats/min",
+      "100 beats/min",
+      "150 beats/min",
+      "60 beats/min"
+    ],
+    "answer": 1,
+    "explain": "300 ÷ 3 = 100 beats/min. 75 would need 4 large squares and 60 needs 5; 150 is the trap of using 300 ÷ 2."
+  },
+  {
+    "q": "A man has a QT of 400 ms at a heart rate of 100 beats/min (RR 600 ms). By the Framingham formula, what is the QTc and how does it compare with the proposed upper limit?",
+    "options": [
+      "400 ms; no correction is needed",
+      "About 554 ms; far above the limit",
+      "About 338 ms; below the limit",
+      "About 462 ms; above the 450 ms limit for men"
+    ],
+    "answer": 3,
+    "explain": "QTc = 400 + 0.154 × (1000 – 600) = 400 + 61.6 ≈ 462 ms, above 450 ms in men. 400 ms ignores that QT varies inversely with rate; 338 ms subtracts the correction instead of adding it."
+  },
+  {
+    "q": "In V1 the QRS is rSR′ and in V6 it is qRS, with a QRS of 130 ms. Which diagnosis fits?",
+    "options": [
+      "Left bundle branch block",
+      "Left anterior fascicular block",
+      "Right bundle branch block",
+      "Left ventricular hypertrophy"
+    ],
+    "answer": 2,
+    "explain": "With right bundle branch block the terminal QRS vector points right and anteriorly (rSR′ in V1, qRS in V6) and the QRS is ≥120 ms when complete. LBBB gives a QS in V1 and an R in V6; fascicular blocks do not widen the QRS substantially."
+  },
+  {
+    "q": "A patient with left bundle branch block shows T waves opposite in polarity to the last QRS deflection in V5–V6. How should this be interpreted?",
+    "options": [
+      "Primary repolarization abnormality, so ischemia is certain",
+      "Expected secondary change from the altered sequence of depolarization",
+      "A sign of hyperkalemia",
+      "An artefact of lead reversal"
+    ],
+    "answer": 1,
+    "explain": "In bundle branch block the T wave is typically discordant to the QRS because repolarization sequence changes with depolarization. Ischemia, electrolytes and digoxin cause primary changes, which can coexist; right precordial T inversions in LBBB are the ones that raise concern."
+  },
+  {
+    "q": "A 62-year-old has ST elevation in II, III and aVF and ST depression in V1–V3. The best interpretation is:",
+    "options": [
+      "Anterior subendocardial ischemia alone",
+      "Early repolarization",
+      "Acute pericarditis",
+      "Inferior wall ischemia with reciprocal changes, possibly posterior involvement"
+    ],
+    "answer": 3,
+    "explain": "Inferior or posterolateral infarcts may give reciprocal ST depression in V1 to V3; posterior ischemia is almost always with inferior or lateral involvement. Isolated anterior subendocardial ischemia would not elevate II, III and aVF."
+  },
+  {
+    "q": "A dialysis patient develops narrow, tall “tented” T waves. Hours later the P waves flatten and the QRS widens. What does this progression predict if untreated?",
+    "options": [
+      "Sine-wave pattern, cardiac arrest and asystole",
+      "Stabilization",
+      "Isolated QT shortening",
+      "Appearance of U waves"
+    ],
+    "answer": 0,
+    "explain": "Hyperkalemia progresses from T-wave peaking to AV conduction disturbance, small P waves and QRS widening, then a sine-wave pattern and asystole unless emergency therapy is given. U waves go with hypokalemia."
+  },
+  {
+    "q": "Which cause of right axis deviation is spurious rather than a true change in the heart?",
+    "options": [
+      "Left pneumothorax",
+      "Dextrocardia",
+      "Reversal of the left and right arm electrodes",
+      "Left posterior fascicular block"
+    ],
+    "answer": 2,
+    "explain": "Arm-electrode reversal produces a spurious right axis deviation. The others are real causes: left posterior fascicular block is a true conduction cause, and pneumothorax and dextrocardia change the heart’s position."
+  },
+  {
+    "q": "A patient with ischemic chest pain has deep T-wave inversions in V1–V4 and no ST elevation. Which lesion do these findings typically indicate?",
+    "options": [
+      "Severe obstruction of the left anterior descending artery",
+      "Right ventricular infarction",
+      "Hypokalemia",
+      "Acute cor pulmonale"
+    ],
+    "answer": 0,
+    "explain": "Deep precordial T inversions (the Wellens T wave sign), with or without enzyme elevation, typically indicate severe left anterior descending obstruction. Right ventricular ischemia gives ST elevation in right-sided leads."
+  },
+  {
+    "q": "A patient with sinus tachycardia, low limb-lead voltage and beat-to-beat alternation of QRS amplitude in V3–V4 most likely has:",
+    "options": [
+      "Pericardial effusion, usually with tamponade",
+      "Hypothermia",
+      "Left ventricular hypertrophy",
+      "Digitalis effect"
+    ],
+    "answer": 0,
+    "explain": "This is the classic triad for pericardial effusion with tamponade: highly suggestive but of limited sensitivity, so its absence does not exclude the diagnosis. Hypothermia gives Osborn waves and bradycardia."
+  },
+  {
+    "q": "A 21-year-old athlete’s ECG gives S in V1 of 20 mm and R in V5 of 18 mm, with no symptoms. How should the voltage be read?",
+    "options": [
+      "Definite LVH, since the sum exceeds 35 mm",
+      "A technical error",
+      "Right ventricular hypertrophy",
+      "A voltage criterion is met, but prominent precordial voltage is a common normal variant in athletic or young people"
+    ],
+    "answer": 3,
+    "explain": "20 + 18 = 38 mm exceeds 35 mm, but the ECG has false positives and limited utility for enlargement; echocardiography or MRI gives definitive information. RVH would show a tall R in V1."
+  },
+  {
+    "q": "A patient with prolonged chest pain has a normal first ECG. What does the book advise?",
+    "options": [
+      "A normal ECG excludes infarction",
+      "Dismiss the chest pain as noncardiac",
+      "A single normal ECG does not exclude infarction, though a normal ECG throughout an acute infarct is distinctly uncommon; search for noncoronary causes",
+      "Ignore the ECG and rely on the computer interpretation"
+    ],
+    "answer": 2,
+    "explain": "The ECG has limited sensitivity: a single normal tracing does not exclude ischemia, but prolonged chest pain without diagnostic changes should prompt a careful search for noncoronary causes. Automated interpretations need clinician review."
+  },
+  {
+    "q": "Which finding is most characteristic of hypothermia?",
+    "options": [
+      "Peaked T waves",
+      "A distinctive convex elevation of the J point (Osborn wave) with bradycardia",
+      "Short QT with scooped ST",
+      "Wide QRS with sine wave"
+    ],
+    "answer": 1,
+    "explain": "Systemic hypothermia prolongs repolarization with an Osborn wave at the J point and bradycardia. Peaked T waves go with hyperkalemia, scooping with digitalis, a sine wave with severe hyperkalemia."
+  },
+  {
+    "q": "The ECG shows a QT of 480 ms (QTc 500 ms) with a long, flat ST segment and a normal QRS. Which disturbance is most likely?",
+    "options": [
+      "Hypercalcemia",
+      "Digitalis effect",
+      "Hypocalcemia",
+      "Hypothermia"
+    ],
+    "answer": 2,
+    "explain": "Hypocalcemia typically prolongs the QT interval through the ST portion (Figure 247-16). Hypercalcemia and digitalis shorten it. Hypothermia prolongs repolarization but is recognized by the Osborn wave and bradycardia."
+  },
+  {
+    "q": "Which statement about the P wave is correct?",
+    "options": [
+      "A sinus P wave is negative in lead II and positive in aVR",
+      "A retrograde P wave from the AV junction is negative in II and positive in aVR",
+      "A normal V1 P wave is always entirely upright",
+      "Right atrial overload produces a broad notched P wave"
+    ],
+    "answer": 1,
+    "explain": "Sinus P waves are positive in II and negative in aVR; a low atrial or junctional pacemaker reverses this. V1 may be biphasic, and the broad notched P wave is the left atrial pattern."
+  }
+]
+</script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

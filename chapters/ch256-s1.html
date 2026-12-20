@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en" data-part="6">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 256 · Paroxysmal Supraventricular Tachycardias — Harrison’s 22e · Part 6</title>
+<meta name="description" content="Mechanisms, ECG clues and management of AVNRT, junctional tachycardia, accessory pathways, Wolff-Parkinson-White syndrome and preexcited tachycardias.">
+<meta name="theme-color" content="#f3ede1">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch256-s1.js"></script>
+<style>
+#w-ap-location .w-q,#w-mgmt .w-q,#w-psvt-walk .w-q{font-weight:650;margin:.5rem 0 .7rem;color:var(--ink)}
+#w-ap-location .w-choices,#w-mgmt .w-choices,#w-psvt-walk .w-choices{display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem}
+#w-ap-location .w-choices button,#w-mgmt .w-choices button,#w-psvt-walk .w-choices button{text-align:left;white-space:normal}
+#w-ap-location .w-nav,#w-mgmt .w-nav,#w-psvt-walk .w-nav,#w-mechanism .w-nav{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+#w-mechanism .mech-row,#w-drugs .drug-row{border-top:1px solid var(--line);padding:.7rem 0;min-width:0}
+#w-mechanism .mech-clue{margin:0 0 .5rem}
+#w-mechanism .w-select{max-width:100%}
+#w-mechanism .mech-fb,#w-drugs .mech-fb{margin:.5rem 0 0;padding:.5rem .7rem;border-left:4px solid var(--line-strong);background:var(--surface-2);color:var(--ink)}
+#w-mechanism .mech-fb.ok,#w-drugs .mech-fb.ok{border-left-color:var(--green)}
+#w-mechanism .mech-fb.no,#w-drugs .mech-fb.no{border-left-color:var(--coral)}
+#w-mechanism .mech-score,#w-drugs .mech-score{font-weight:650;margin:.6rem 0 0}
+#w-drugs .drug-name{display:block;font-weight:650;margin-bottom:.4rem}
+#w-rr .rhythm-strip{margin:.8rem 0 0}
+</style>
+
+</head>
+<body data-ch="256" data-section="ch256-s1" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="256">
+    <p class="eyebrow">Part 6 · Chapter 256 · Page 1 of 1</p>
+    <h1>Paroxysmal Supraventricular Tachycardias</h1>
+    <p class="authors">Paroxysmal Supraventricular Tachycardias · William H. Sauer, Paul C. Zei</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~35 min</span>
+      <span class="chip">6 figures</span>
+      <span class="chip">0 tables</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">A regular narrow-complex tachycardia is one of the commonest rhythm emergencies you will treat, and the right move depends on whether the circuit runs through the AV node alone or also through an accessory pathway. The drug that terminates AVNRT can be dangerous in preexcited atrial fibrillation, so this page trains you to tell the mechanisms apart before you treat.</p>
+    <div class="hero-trace" aria-hidden="true">
+      <svg viewBox="0 0 1200 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+        <path d="M0 44 H70 l8-9 9 9 H150 l6 2 5-24 9 52 7-40 5 10 H330 l8-10 9 10 H430 l6 2 5-24 9 52 7-40 5 10 H620 l8-10 9 10 H720 l6 2 5-24 9 52 7-40 5 10 H920 l8-10 9 10 H1020 l6 2 5-24 9 52 7-40 5 10 H1200"/>
+      </svg>
+    </div>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Distinguish AVNRT, junctional tachycardia, orthodromic and antidromic AVRT from the P-wave position and QRS width</li>
+    <li>Locate an accessory pathway from the delta wave and lead V1, and recognise the infarction mimics</li>
+    <li>Identify preexcited atrial fibrillation and name the drugs that are contraindicated and the ones that are appropriate</li>
+    <li>Choose the acute treatment of stable and unstable narrow-complex PSVT and of wide-complex tachycardia</li>
+    <li>Decide who with an accessory pathway needs an electrophysiology study and catheter ablation</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>AVNRT is the commonest PSVT (~60% of ablation referrals): the P wave is buried in the QRS, and slow-pathway ablation is curative in &gt;95%.</li>
+      <li>In orthodromic AVRT the P wave always follows the QRS, and AV or VA block terminates the tachycardia.</li>
+      <li>Preexcitation means a short P-R interval (&lt;0.12 s), a delta wave and a wide QRS; WPW syndrome adds episodes of PSVT.</li>
+      <li>In preexcited AF, AV nodal–blocking agents are contraindicated; use cardioversion, intravenous procainamide or ibutilide.</li>
+      <li>Treat stable PSVT with vagal maneuvers then adenosine, unstable PSVT with cardioversion, and wide-complex tachycardia as VT until proven otherwise.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="overview" data-toc="Overview">
+    <h2>Overview</h2>
+    <p class="lead-label">Four AV node–dependent groups</p>
+    <p>In this chapter, sustained supraventricular tachycardias (SVTs) dependent on the atrioventricular (AV) node are discussed. These include AV nodal reentry tachycardia (AVNRT), junctional tachycardia, AV reciprocating tachycardia (AVRT) utilizing an accessory pathway, and a group of additional various SVTs that involve an accessory pathway, termed preexcited tachycardias.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">1</span><h4><a href="#atrioventricular-nodal-reentry">AVNRT</a></h4><p>Reentry involving the AV node and the perinodal atrium.</p></div>
+      <div class="card"><span class="tag">2</span><h4><a href="#junctional-tachycardia">Junctional tachycardia</a></h4><p>Automaticity within the AV node.</p></div>
+      <div class="card"><span class="tag">3</span><h4><a href="#atrioventricular-reciprocating">AVRT</a></h4><p>AV reciprocating tachycardia utilizing an accessory pathway.</p></div>
+      <div class="card"><span class="tag">4</span><h4><a href="#preexcited-tachycardias">Preexcited tachycardias</a></h4><p>Additional SVTs that involve an accessory pathway.</p></div>
+    </div>
+    <p>The term SVT encompasses a broad group of tachyarrhythmias based on anatomic origin and technically includes sinus tachycardia, atrial tachycardia (AT), atrial flutter, and atrial fibrillation; however, for the purposes of describing an organized approach to diagnosis and treatment of SVT, a separate discussion for these non-AV nodal–dependent SVTs are discussed elsewhere.</p>
+    <div class="reveal" data-q="Sinus tachycardia, atrial tachycardia, atrial flutter and atrial fibrillation are technically SVTs too. Which SVTs does this chapter describe, and where are the others discussed?"><p>This chapter covers the SVTs that depend on the AV node. The non-AV nodal–dependent SVTs are discussed elsewhere in the book. (Atrial fibrillation and flutter come back later on this page only when an accessory pathway conducts them to the ventricles.)</p></div>
+  </section>
+
+  <section class="sec" id="atrioventricular-nodal-reentry" data-toc="AVNRT">
+    <h2>Atrioventricular Nodal Reentry Tachycardia</h2>
+    <p class="lead-label">The commonest PSVT</p>
+    <div class="stats"><div class="stat"><span class="n">~60%</span><span class="l">of cases referred for catheter ablation are AVNRT</span></div><div class="stat"><span class="n">&gt;95%</span><span class="l">cured by catheter ablation</span></div><div class="stat"><span class="n">&lt;1%</span><span class="l">need a pacemaker for AV block after ablation</span></div></div>
+    <div class="tabs"><div class="tab" data-label="Who and how bad"><ul><li>AVNRT is the most common form of paroxysmal supraventricular tachycardia (PSVT), representing ~60% of cases referred for catheter ablation.</li><li>It most commonly manifests in the second to fourth decades of life, more often in women.</li><li>It is usually well tolerated, but rapid tachycardia, particularly in the elderly, may cause angina, pulmonary edema, hypotension, or syncope.</li><li>It is not usually associated with structural heart disease.</li><li>In patients without associated heart disease, AVNRT is not a life-threatening arrhythmia; however, it may cause significant symptoms.</li></ul></div><div class="tab" data-label="The circuit"><p>The mechanism is reentry involving the AV node and the perinodal atrium, made possible by the existence of multiple pathways for conduction from the atrium into the AV node that are capable of conduction in two directions (Fig. 256-1).</p><ol class="steps"><li><b>The slow pathway</b>Most forms of AVNRT utilize a slowly conducting AV nodal pathway (right inferior extension) that extends from the compact AV node near the His bundle, inferiorly along the tricuspid valve annulus to the floor of the coronary sinus.</li><li><b>Up the slow, out the fast</b>The reentry wavefront propagates up this slowly conducting pathway to the compact AV node and then exits from the fast pathway at the top of the AV node.</li><li><b>The way back</b>The path back to the slow pathway probably involves the left atrial septum, which has connections to the coronary sinus musculature.</li><li><b>Unusual forms</b>More unusual forms of AVNRT utilize a left inferior extension that connects to the compact AV node through the roof of the coronary sinus or, in extremely rare cases, directly from the mitral valve annulus avoiding the coronary sinus musculature altogether.</li></ol></div><div class="tab" data-label="The P wave"><div class="compare"><div><h4>Typical forms</h4><ul><li>In typical forms, the conduction time from the compact AV node region to the atrium is similar to that from the compact node to the His bundle and ventricles, such that atrial activation occurs at about the same time as ventricular activation.</li><li>The P wave is therefore inscribed during, slightly before, or slightly after the QRS and can be difficult to discern.</li><li>Often the P wave is seen at the end of the QRS complex as a pseudo-r′ in lead V1 and pseudo-S waves in leads II, III, and aVF (Fig. 256-2).</li></ul></div><div><h4>More unusual forms</h4><ul><li>More unusual forms of AVNRT have P waves falling later, anywhere between QRS complexes, in which case, an inverted P wave is seen in the inferior limb leads with the inverted P wave seen in the subsequent T wave.</li></ul></div></div></div><div class="tab" data-label="Bedside clues"><ul><li>The rate can vary with sympathetic tone through its effect on the conduction time of AV nodal tissues.</li><li>Simultaneous atrial and ventricular contraction results in atrial contraction against a closed tricuspid valve, producing a cannon A wave visible in the jugular venous pulse often perceived as a fluttering sensation in the neck.</li><li>Elevated venous pressures may also lead to release of natriuretic peptides that cause post-tachycardia diuresis.</li><li>In contrast to ATs, maneuvers or medications that produce AV nodal block terminate the arrhythmia.</li></ul></div><div class="tab" data-label="Therapy"><ol class="steps"><li><b>Acute treatment and the decision to treat</b>Acute treatment is the same as for other forms of PSVT (discussed below). Whether ongoing therapy is warranted depends on the severity of symptoms and frequency of episodes.</li><li><b>Teach the patient</b>Reassurance and instruction as to how to perform the Valsalva maneuver or other vagal nerve–stimulating maneuvers to terminate episodes are sufficient for many patients.</li><li><b>At the onset of an episode</b>Administration of an oral beta blocker, verapamil, or diltiazem at the onset of an episode can be used to facilitate termination.</li><li><b>If prophylaxis is needed</b>Chronic therapy with these medications or flecainide is an option if prophylactic therapy is needed.</li><li><b>Catheter ablation</b>Catheter ablation of the slow AV nodal pathway is recommended for patients with recurrent or severe episodes or when drug therapy is ineffective, not tolerated, or not desired by the patient. Catheter ablation is curative in &gt;95% of patients. The major risk is AV block requiring permanent pacemaker implantation, which occurs in &lt;1% of patients.</li></ol></div></div>
+        <figure class="fig" id="fig-256-1">
+      <img src="../assets/img/ch256/fig256-1.png" alt="Two panels. A shows rhythm strips of leads II and V1 with a &quot;P waves&quot; label and arrows pointing to the P waves at the end of each QRS complex. B is an anatomic drawing of the AV nodal region in the triangle of Koch, showing the slow and fast pathways (in yellow) with the labels &quot;Inferior AV node extension: Slow pathway&quot;, &quot;Compact AV node: Fast pathway&quot;, &quot;CS&quot;, and &quot;Tricuspid valve&quot;." width="1048" height="593">
+      <figcaption><b>Figure 256-1</b> Atrioventricular (AV) node reentry. A. Leads II and V1 are shown. P waves are visible at the end of the QRS complex and are negative in lead II and may give the impression of S waves in the inferior limb leads II, III, and aVF and an R′ in lead V1. B. Stylized version of the AV nodal reentry circuit within the triangle of Koch (see Fig. 254-1) that involves AV node and its extensions along with perinodal atrial tissue. CS, coronary sinus.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Panel A: look at the end of each QRS in leads II and V1 for the P wave (arrows). Panel B: the slow pathway runs along the inferior AV node extension, the fast pathway is the compact AV node, both inside the triangle of Koch next to the coronary sinus (CS) and the tricuspid valve.</p></aside>
+    </figure>
+        <figure class="fig" id="fig-256-2">
+      <img src="../assets/img/ch256/fig256-2.png" alt="Two 12-lead ECG panels side by side, each showing leads I, II, III, aVR, aVL, aVF, V1–V6 in four rows with a V1 rhythm strip along the bottom. The left panel shows a rapid regular narrow-complex tachycardia; the right panel shows the same leads after adenosine, at a much slower rate." width="1448" height="416">
+      <figcaption><b>Figure 256-2</b> Atrioventricular nodal reentry tachycardia with retrograde P waves before and after adenosine termination.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Left panel: rapid regular narrow-complex tachycardia with retrograde P waves. Right panel: the same leads after adenosine termination, at a much slower rate.</p></aside>
+    </figure>
+    <div class="reveal" data-q="In typical AVNRT the P wave is hard to see. Why, and where should you look for it on the ECG?"><p>Atrial activation occurs at about the same time as ventricular activation, so the P wave is buried in or just beside the QRS. Look at the end of the QRS: a pseudo-r&prime; in lead V1 and pseudo-S waves in leads II, III and aVF.</p></div>
+    <div class="reveal" data-q="A patient with AVNRT describes a fluttering sensation in the neck and passing a lot of urine after the episode. What produces each?"><p>Simultaneous atrial and ventricular contraction means the atrium contracts against a closed tricuspid valve, producing a cannon A wave in the jugular venous pulse. Elevated venous pressures may also release natriuretic peptides that cause post-tachycardia diuresis.</p></div>
+  </section>
+
+  <section class="sec" id="junctional-tachycardia" data-toc="Junctional tachycardia">
+    <h2>Junctional Tachycardia</h2>
+    <p class="lead-label">Automaticity, not reentry</p>
+    <div class="compare">
+      <div><h4>Junctional ectopic tachycardia (JET)</h4><ul><li>Junctional ectopic tachycardia (JET) is due to automaticity within the AV node.</li><li>It is rare in adults and more frequently encountered as an incessant tachycardia in children, often in the perioperative period of surgery for congenital heart disease.</li><li>It presents as a narrow QRS tachycardia, often with ventriculoatrial (VA) block, such that AV dissociation is present.</li><li>JET can occur as a manifestation of increased adrenergic tone and may be seen after administration of isoproterenol, particularly after catheter ablation in the perinodal region.</li><li>It may also occur for a short period of time after ablation for AVNRT.</li></ul></div>
+      <div><h4>Accelerated junctional rhythm</h4><ul><li>Accelerated junctional rhythm is a junctional automatic rhythm between 50 and 100 beats/min.</li><li>Initiation may occur with gradual acceleration in rate, suggesting an automatic focus, or after a premature ventricular contraction, suggesting a focus of triggered automaticity.</li><li>VA conduction is usually present, with P-wave morphology and timing such that it resembles AVNRT at a slow rate.</li><li>It can be related to increased sympathetic tone and may produce palpitations.</li><li>It usually does not require specific therapy.</li></ul></div>
+    </div>
+    <div class="reveal" data-q="A child has an incessant narrow QRS tachycardia soon after surgery for congenital heart disease, with VA block and AV dissociation. What is the mechanism?"><p>Junctional ectopic tachycardia: automaticity within the AV node, more frequently encountered in children, often in the perioperative period. It can reflect increased adrenergic tone and may follow isoproterenol or ablation in the perinodal region.</p></div>
+  </section>
+
+  <section class="sec" id="accessory-pathways" data-toc="Accessory pathways and WPW">
+    <h2>Accessory Pathways and the Wolff-Parkinson-White Syndrome</h2>
+    <p class="lead-label">Preexcitation in sinus rhythm</p>
+    <div class="stats"><div class="stat"><span class="n">1 in 1500–2000</span><span class="l">people have an accessory pathway</span></div></div>
+    <p>Accessory pathways (APs) occur in 1 in 1500–2000 people and are associated with a variety of arrhythmias including narrow-complex PSVT, wide-complex tachycardias, and, rarely, sudden death. Most patients have structurally normal hearts, but APs are associated with Ebstein’s anomaly of the tricuspid valve and forms of hypertrophic cardiomyopathy including PRKAG2 mutations, Danon’s disease, and Fabry’s disease (Fig. 256-3).</p>
+    <h3>What an accessory pathway is</h3>
+    
+    <ul><li>APs are abnormal connections that allow conduction between the atrium and ventricles across the AV ring.</li><li>They are present from birth and are due to failure of complete partitioning of atrium and ventricle by the fibrous AV rings.</li><li>They occur across either an AV valve annulus or the septum, most frequently between the left atrium and free wall of the left ventricle, followed by posteroseptal, right free wall, and anteroseptal locations.</li></ul>
+        <figure class="fig" id="fig-256-3">
+      <img src="../assets/img/ch256/fig256-3.png" alt="Three panels. A is an ECG in sinus rhythm showing a short P-R interval, a delta wave, and a widened QRS complex. B shows ECG rhythm strips of orthodromic AV reentry with arrows marking P waves in the ST segment. C shows three heart diagrams, each paired with a small QRS sketch and a heading: &quot;Sinus rhythm—antegrade AP conduction&quot; (delta wave), &quot;Orthodromic AV reentry—retrograde AP conduction&quot; (P waves marked after the QRS), and &quot;Antidromic AV reentry—antegrade AP conduction&quot;." width="718" height="1397">
+      <figcaption><b>Figure 256-3</b> Wolff-Parkinson-White (WPW) syndrome. A. A 12-lead electrocardiogram in sinus rhythm (SR) of a patient with WPW demonstrating short P-R interval, delta waves, and widened QRS complex. This patient had an anteroseptal location of the accessory pathway (AP). B. Orthodromic atrioventricular (AV) reentry in a patient with WPW syndrome using a posteroseptal AP. Note the P waves in the ST segment (arrows) seen in lead III and normal appearance of QRS complex. C. Three most common rhythms associated with WPW syndrome: sinus rhythm demonstrating antegrade conduction over the AP and AV node; orthodromic AV reentry tachycardia (AVRT) using retrograde conduction over the AP and antegrade conduction over the AV node; and antidromic AVRT using retrograde conduction over the AV node and antegrade conduction over the AP.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Panel A: sinus rhythm with a short P-R interval, delta waves and a wide QRS. Panel B: orthodromic AV reentry; the arrows mark P waves in the ST segment in lead III and the QRS is normal. Panel C: the three common rhythms, sinus rhythm (antegrade over the AP and AV node), orthodromic AVRT (retrograde over the AP) and antidromic AVRT (antegrade over the AP).</p></aside>
+    </figure>
+    <h3>What preexcitation looks like</h3>
+    <p>If the impulse from the sinus node conducts through the AP to the ventricle (antegrade) before the impulse conducts through the AV node and His bundle, then the ventricles are preexcited during sinus rhythm, and the electrocardiogram (ECG) shows a short P-R interval (&lt;0.12 s), slurred initial portion of the QRS (delta wave), and prolonged QRS duration produced by slow conduction through direct activation of ventricular myocardium over the AP.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">P-R</span><h4>Short interval</h4><p>Short P-R interval (&lt;0.12 s).</p></div>
+      <div class="card"><span class="tag">QRS start</span><h4>Delta wave</h4><p>Slurred initial portion of the QRS.</p></div>
+      <div class="card"><span class="tag">QRS</span><h4>Wide QRS</h4><p>Prolonged QRS duration produced by slow conduction through direct activation of ventricular myocardium over the AP.</p></div>
+    </div>
+    <div class="reveal" data-q="Why does the delta wave and QRS shape differ from one patient with WPW to another?"><p>The morphology of the QRS and delta wave is determined by the AP location and associated site of earliest ventricular activation, and the degree of fusion between the excitation wavefronts from conduction over the AV node and conduction over the AP (Fig. 256-4).</p></div>
+    <h3>Location changes the QRS</h3>
+    <div class="tabs"><div class="tab" data-label="Right-sided"><p>Right-sided pathways preexcite the right ventricle, producing a left bundle branch block–like configuration in lead V1, and often create marked preexcitation because of their relatively close proximity of the AP to the sinus node (Fig. 256-4).</p></div><div class="tab" data-label="Left-sided"><p>Left-sided pathways preexcite the left ventricle and may produce a right bundle branch–like configuration in lead V1 and a negative delta wave in aVL, indicating initial depolarization of the lateral portion of the left ventricle that can mimic Q waves of lateral wall infarction (Fig. 256-4). Because of the relatively large distance between the sinus node and left free wall APs, preexcitation may be minimal or absent on 12-lead ECG.</p></div><div class="tab" data-label="Diaphragmatic surface"><p>Preexcitation due to an AP at the diaphragmatic surface of the heart, typically in the paraseptal region, produces delta waves that are negative in leads III and aVF, mimicking the Q waves of inferior wall infarction (Fig. 256-4).</p></div></div>
+    <p>Preexcitation can be intermittent and disappear during exercise as conduction over the AV node accelerates and may take over ventricular activation completely.</p>
+        <figure class="fig" id="fig-256-4">
+      <img src="../assets/img/ch256/fig256-4.png" alt="A heart viewed from the atrial aspect with the four valves labelled (PV, AV, TV, MV) and the coronary sinus (CS) labelled. Arrows fan out to ECG sketches above and below: &quot;Left lateral&quot; (lead aVL) and &quot;Right free wall&quot; (lead V1) above, and &quot;Postero septal&quot; (leads II, aVF, and III) below." width="709" height="847">
+      <figcaption><b>Figure 256-4</b> Potential locations for accessory pathways in patients with Wolff-Parkinson-White syndrome and typical QRS appearance of delta waves that can mimic underlying structural heart disease such as myocardial infraction of bundle branch block. AV, aortic valve; MV, mitral valve; PV, pulmonary valve; TV, tricuspid valve.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Each arrow links a pathway location on the heart seen from the atrial aspect to its typical QRS sketch: left lateral (lead aVL), right free wall (lead V1) and posteroseptal (leads II, aVF and III). The delta waves can mimic infarction or bundle branch block.</p></aside>
+    </figure>
+    <div class="widget" id="w-ap-location">
+      <div class="w-head"><span class="w-badge">Lead tool</span><h4>Where is the pathway?</h4></div>
+      <div class="w-body"></div>
+    </div>
+    
+    <h3>WPW syndrome and its variants</h3>
+    <aside class="callout def"><p class="callout-title">Definition</p><p>Wolff-Parkinson-White (WPW) syndrome is defined as a preexcited QRS during sinus rhythm and episodes of PSVT.</p></aside>
+    <p>There are a number of variations of APs that may not cause preexcitation and/or arrhythmias.</p>
+    <div class="cards"><div class="card"><span class="tag">Variant</span><h4>Concealed APs</h4><p>Concealed APs allow only retrograde conduction, from ventricle to atrium, so no preexcitation is present during sinus rhythm, but SVT can occur.</p></div></div>
+    <p>Other unusual forms of APs exist.</p>
+    <div class="cards two">
+      <div class="card"><span class="tag">Variant</span><h4>Fasciculoventricular</h4><p>Fasciculoventricular connections between the His bundle and ventricular septum produce preexcitation but do not cause arrhythmia, probably because the circuit is too short to promote reentry.</p></div>
+      <div class="card"><span class="tag">Variant</span><h4>Atriofascicular (Mahaim)</h4><p>Atriofascicular pathways, also known as Mahaim fibers, probably represent a duplicate AV node and His-Purkinje system that connect the right atrium to fascicles of the right bundle branch and produce a wide-complex tachycardia having a left bundle branch block configuration.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="atrioventricular-reciprocating" data-toc="AVRT">
+    <h2>Atrioventricular Reciprocating Tachycardia</h2>
+    <p class="lead-label">The commonest tachycardia caused by an AP</p>
+    <p>The most common tachycardia caused by an AP is the PSVT designated orthodromic AV reciprocating tachycardia.</p>
+    <p>The circulating reentry wavefront propagates from the atrium anterogradely over the AV node and His-Purkinje system to the ventricles and then reenters the atria via retrograde conduction over the AP.</p>
+    <ul><li>The QRS is narrow or may have typical right or left bundle branch block, but without preexcitation during tachycardia.</li><li>Because excitation through the AV node and AP are necessary, AV or VA block results in tachycardia termination.</li><li>During sinus rhythm, preexcitation is seen if the pathway also allows anterograde conduction.</li></ul>
+    <div class="tabs"><div class="tab" data-label="Usual: short R-P"><ul><li>Most commonly, during tachycardia, the R-P interval is shorter than the P-R interval and can resemble AVNRT.</li><li>Unlike typical AVNRT, P waves always follow the QRS and are never simultaneous with a narrow QRS complex because the ventricles must be activated before the reentry wavefront reaches the AP and conducts back to the atrium.</li><li>The morphology of the P wave during tachycardia is determined by the pathway location, but it can be difficult to assess because it is usually inscribed during the ST segment.</li><li>The P wave in posteroseptal APs is negative in leads II, III, and aVF, similar to that in AV nodal reentry, but P-wave morphology will differ from AV nodal reentry for pathways in other locations.</li></ul></div><div class="tab" data-label="Long R-P: PJRT"><ul><li>Occasionally, an AP conducts extremely slowly in the retrograde direction, resulting in tachycardia with a long R-P interval, similar to most ATs.</li><li>These pathways are usually located in the septal region and have negative P waves in leads II, III, and aVF.</li><li>Slow AP conduction facilitates reentry, often leading to nearly incessant tachycardia, known as permanent junctional reciprocating tachycardia (PJRT).</li><li>Tachycardia-induced cardiomyopathy can occur.</li><li>Without an invasive electrophysiology study, it may be difficult to distinguish this form of orthodromic AV reentry from atypical AV nodal reentry or AT.</li></ul></div></div>
+    <div class="reveal" data-q="Why can the P wave never be simultaneous with the narrow QRS in orthodromic AVRT, unlike typical AVNRT?"><p>The ventricles must be activated first. Only then does the reentry wavefront reach the AP and conduct back to the atrium, so the P wave always follows the QRS.</p></div>
+    <div class="reveal" data-q="Which interruptions terminate orthodromic AVRT, and why?"><p>AV block or VA block terminates the tachycardia, because excitation through both the AV node and the AP is necessary for the circuit.</p></div>
+  </section>
+
+  <section class="sec" id="preexcited-tachycardias" data-toc="Preexcited tachycardias">
+    <h2>Preexcited Tachycardias</h2>
+    <p class="lead-label">The ventricles are driven over the AP</p>
+    <p>Preexcited tachycardia occurs when the ventricles are activated by antegrade conduction over the AP.</p>
+    <div class="compare">
+      <div><h4>Antidromic AV reciprocating tachycardia</h4><ul><li>The most common mechanism is antidromic AV reciprocating tachycardia in which activation propagates from atrium to ventricle via the AP and then conducts retrogradely to the atria via the His-Purkinje system and the AV node (or rarely a second AP).</li><li>The wide QRS complex is produced entirely via ventricular excitation over the AP because there is no contribution of ventricular activation over more rapidly conducting specialized His-Purkinje fibers.</li><li>This tachycardia is often indistinguishable from monomorphic ventricular tachycardia.</li><li>The presence of preexcitation in sinus rhythm suggests the diagnosis.</li></ul></div>
+      <div><h4>Bystander AP conduction</h4><ul><li>Preexcited tachycardia also occurs if an AP allows antegrade conduction to the ventricles during AT, atrial flutter, atrial fibrillation (AF), or AV nodal reentry, otherwise known as bystander AP conduction.</li><li>AF and atrial flutter are potentially life-threatening if the AP allows very rapid repetitive conduction (Fig. 256-5).</li></ul></div>
+    </div>
+        <figure class="fig" id="fig-256-5">
+      <img src="../assets/img/ch256/fig256-5.png" alt="A 12-lead ECG with two long rhythm strips below, showing a rapid, irregular wide-complex tachycardia, with a small inset heart diagram in the upper left showing conduction over a left lateral accessory pathway. The ECG footer reads &quot;25mm/s 10mm/mV 150Hz 9.0.9 12SL 243 CID: 0&quot;." width="1401" height="1128">
+      <figcaption><b>Figure 256-5</b> Preexcited atrial fibrillation (AF) due to conduction over a left free wall accessory pathway (AP). The electrocardiogram shows rapid irregular QRS complexes that represent fusion between conduction over the atrioventricular node and left free wall AP. Shortest R-R intervals between preexcited QRS complexes of &lt;250 ms, as in this case, indicate a risk of sudden death with this arrhythmia.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Rapid, irregular, wide QRS complexes in a 12-lead ECG with two rhythm strips. The inset marks conduction over a left lateral accessory pathway. The shortest R-R intervals between preexcited QRS complexes are below 250 ms.</p></aside>
+    </figure>
+    <h3>Preexcited atrial fibrillation</h3>
+    <div class="stats"><div class="stat"><span class="n">~25%</span><span class="l">of APs causing preexcitation allow R-to-R intervals &lt;250 ms during AF</span></div></div>
+    <p>Approximately 25% of APs causing preexcitation allow minimum R-to-R intervals of &lt;250 ms during AF and are associated with a higher risk of inducing ventricular fibrillation and sudden death.</p>
+    <ul><li>Preexcited AF presents as a wide-complex, very irregular rhythm.</li><li>During AF, the ventricular rate is determined by the conduction properties of the AP and AV node.</li><li>The QRS complex can appear quite bizarre and change on a beat-to-beat basis due to the variability in the degree of fusion from activation over the AV node and AP, or all beats may be due to conduction over the AP.</li></ul>
+    <div class="widget" id="w-rr">
+      <div class="w-head"><span class="w-badge">Lead tool</span><h4>How short is too short? The R–R interval</h4></div>
+      <div class="w-body"></div>
+    </div>
+    <div class="reveal" data-q="You give intravenous verapamil to a patient in preexcited AF. What happens to AP conduction and the ventricular rate, and why?"><p>Ventricular activation from the Purkinje system may depolarize the ventricular aspect of the AP and prevent atrial wavefront conduction over the AP. Slowing AV nodal conduction without slowing AP conduction can thereby facilitate AP conduction and dangerously accelerate the ventricular rate.</p></div>
+    <aside class="callout pitfall"><p class="callout-title">Contraindicated</p><p>Administration of AV nodal–blocking agents, including oral or intravenous verapamil, diltiazem, beta blockers, intravenous adenosine, and intravenous amiodarone, is contraindicated during preexcited AF.</p></aside>
+    <aside class="callout key"><p class="callout-title">What to use</p><p>Rapid preexcited tachycardia should be treated with electrical cardioversion or intravenous procainamide or ibutilide, which may terminate the arrhythmia or slow the ventricular rate.</p></aside>
+    <div class="widget" id="w-drugs">
+      <div class="w-head"><span class="w-badge">Sorter</span><h4>Preexcited AF: contraindicated or appropriate?</h4></div>
+      <div class="w-body"></div>
+    </div>
+    <div class="widget" id="w-mechanism">
+      <div class="w-head"><span class="w-badge">Classifier</span><h4>Name the tachycardia</h4></div>
+      <div class="w-body"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="management" data-toc="Managing patients with APs">
+    <h2>Management of Patients with Accessory Pathways</h2>
+    <p class="lead-label">Who needs an electrophysiology study and ablation</p>
+    <h3>First evaluation</h3>
+    <p>Acute management of orthodromic AV reentry is discussed below for PSVT. Patients with WPW syndrome may have wide-complex tachycardia due to antidromic AV reentry, orthodromic AV with bundle branch block, or a preexcited tachycardia, and treatment depends on the underlying rhythm.</p>
+    <ul><li>Initial patient evaluation should include assessment for aggravating factors, including intercurrent illness and factors that increase sympathetic tone.</li><li>Examination should focus on excluding underlying heart disease.</li><li>An echocardiogram is reasonable to exclude Ebstein’s anomaly, forms of hypertrophic cardiomyopathy that can be associated with APs, or tachycardia-mediated cardiomyopathy.</li></ul>
+    <h3>Preexcitation with symptoms</h3>
+    <div class="stats"><div class="stat"><span class="n">2 per 1000</span><span class="l">risk of cardiac arrest in adults with symptomatic preexcitation (likely greater in children)</span></div><div class="stat"><span class="n">~95%</span><span class="l">efficacy of catheter ablation, depending on AP location</span></div><div class="stat"><span class="n">&lt;3%</span><span class="l">serious complications</span></div><div class="stat"><span class="n">&lt;1 in 1000</span><span class="l">procedure mortality</span></div></div>
+    <p>Patients with preexcitation who have symptoms of arrhythmia are at risk for developing AF and sudden death if they have an AP that allows rapid antegrade conduction. The risk of cardiac arrest is in the range of 2 per 1000 patients in adults but is likely greater in children.</p>
+    <ol class="steps">
+      <li><b>Assess the pathway</b>An invasive electrophysiology study is recommended to assess whether the pathway can support dangerously rapid heart rates if AF were to occur, and it is usually combined with potentially curative catheter ablation.</li>
+      <li><b>Ablate when drugs fail</b>Catheter ablation is warranted for recurrent arrhythmias when drugs are ineffective, not tolerated, or not desired by the patient. Efficacy is in the range of 95% depending on the location of the AP.</li>
+      <li><b>Know the complications</b>Serious complications occur in &lt;3% of patients but can include AV block, cardiac tamponade, thromboembolism, coronary artery injury, and vascular access complications. The risk of AV block is higher when the AP is located near the AV node and/or His bundle, in the so-called anteroseptal or mid-septal locations. Procedure mortality is &lt;1 in 1000 patients.</li>
+    </ol>
+    <p>Ambulatory monitoring or exercise testing is often used to gain reassurance that the AP is not high risk, evaluating for abrupt loss of conduction (preexcitation) at physiologic heart rates consistent with a low-risk pathway, but this is not completely reliable.</p>
+    <div class="reveal" data-q="Preexcitation fades gradually during exercise as sympathetic tone rises. Can you call the pathway low risk?"><p>Gradual loss of AP conduction with increased sympathetic tone does not reliably indicate low risk since this can occur as AV nodal conduction time shortens, and therefore, the possibility of rapid antegrade AP conduction is not excluded definitively.</p></div>
+    <div class="widget" id="w-mgmt">
+      <div class="w-head"><span class="w-badge">Decide</span><h4>Preexcitation: what next?</h4></div>
+      <div class="w-body"></div>
+    </div>
+    <h3>Concealed or known low-risk APs</h3>
+    <ul><li>For patients with concealed APs or known low-risk APs causing orthodromic AVRT, chronic therapy is guided by symptoms and frequency of events.</li><li>Vagal maneuvers may terminate episodes, as may a dose of beta blocker, verapamil, or diltiazem taken at the onset of an episode.</li><li>Chronic therapy with these agents or flecainide can reduce the frequency of episodes in some patients.</li></ul>
+    <h3>Preexcitation without arrhythmia symptoms</h3>
+    <div class="stats"><div class="stat"><span class="n">1 per 1000 patient-years</span><span class="l">sudden death risk in adults with preexcitation and no arrhythmia symptoms</span></div><div class="stat"><span class="n">~2 per 1000 patient-years</span><span class="l">sudden death risk in children</span></div></div>
+    <ul><li>Adults who have preexcitation but no arrhythmia symptoms have a risk of sudden death estimated to be 1 per 1000 patient-years.</li><li>Electrophysiology study is usually advised for people in occupations for which an arrhythmia occurrence would place them or others at risk, such as police, military, and pilots, or for individuals who desire evaluation for risk.</li><li>Routine follow-up without therapy is reasonable in others.</li></ul>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>Children are at greater risk of sudden death, ~2 per 1000 patient-years.</p></aside>
+  </section>
+
+  <section class="sec" id="treatment" data-toc="Treatment">
+    <h2>Treatment</h2>
+    <p class="lead-label">Acute management of PSVT</p>
+    <h3>Unstable or stable?</h3>
+    <ol class="steps">
+      <li><b>Monitor</b>Acute management of narrow QRS PSVT is guided by the clinical presentation. Continuous ECG monitoring should be implemented, and a 12-lead ECG should always be obtained when possible, since this may be useful in determining the mechanism.</li>
+      <li><b>Unstable</b>In the presence of hypotension with unconsciousness or respiratory distress, QRS-synchronous direct current cardioversion is warranted, but this is rarely needed, because intravenous adenosine works promptly in most situations (see below).</li>
+      <li><b>Stable</b>For stable individuals, initial therapy takes advantage of the fact that most PSVTs are dependent on AV nodal conduction (AV nodal reentry or orthodromic AV reentry) and, therefore, likely to respond to sympatholytic and vagotonic maneuvers and drugs.</li>
+      <li><b>Keep recording</b>As these are administered, the ECG should be continuously recorded because the response can establish the diagnosis. AV block with only transient slowing of tachycardia may expose ongoing P waves, indicating AT or atrial flutter as the mechanism (Fig. 256-6).</li>
+    </ol>
+    <div class="reveal" data-q="During your maneuver the tachycardia slows only transiently, with AV block, and P waves appear. What does that tell you?"><p>The AV block exposes ongoing P waves, which indicates atrial tachycardia or atrial flutter as the mechanism rather than an AV node–dependent reentry.</p></div>
+        <figure class="fig" id="fig-256-6">
+      <img src="../assets/img/ch256/fig256-6.png" alt="A treatment flowchart. A &quot;Regular narrow-complex tachycardia&quot; box leads down to a &quot;Hemodynamic instability&quot; node; &quot;No&quot; leads to &quot;Vagal reflex/adenosine&quot;, then &quot;Non-DHP CCB and/or Beta-blocker&quot;, then &quot;Antiarrhythmic therapy&quot;, while &quot;Yes&quot; leads to &quot;Cardioversion&quot;. &quot;Recurrent&quot;, &quot;Ineffective&quot;, and &quot;Recurrent or incessant&quot; branches converge on &quot;Catheter ablation&quot;." width="693" height="723">
+      <figcaption><b>Figure 256-6</b> Treatment algorithm for patients presenting with hemodynamically stable paroxysmal supraventricular tachycardia. CCB, calcium channel blocker; DHP, dihydropyridine.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Start at the top with a regular narrow-complex tachycardia. Hemodynamic instability, Yes: cardioversion. No: vagal reflex or adenosine, then a non-DHP calcium channel blocker and/or beta-blocker, then antiarrhythmic therapy. Catheter ablation is the exit for recurrent, ineffective or recurrent or incessant episodes.</p></aside>
+    </figure>
+    <h3>Vagal maneuvers</h3>
+    <ul><li>Carotid sinus massage is reasonable provided the risk of carotid vascular disease is low, as indicated by absence of carotid bruits and no prior history of stroke.</li><li>A Valsalva maneuver should be attempted in cooperative individuals, and if effective, the patient can be taught to perform this maneuver as needed.</li></ul>
+    <h3>Adenosine and the AV nodal blockers</h3>
+    <div class="compare">
+      <div><h4>Intravenous adenosine</h4><ul><li>If vagal maneuvers fail or cannot be performed, intravenous adenosine will terminate the vast majority of PSVT episodes by transiently blocking conduction in the AV node.</li><li>Adenosine may produce transient chest pain, dyspnea, and anxiety.</li><li>It is contraindicated in patients with prior cardiac transplantation due to potential hypersensitivity due to surgical sympathetic denervation.</li><li>It can theoretically aggravate bronchospasm.</li><li>Adenosine precipitates AF, which is usually brief, in up to 15% of patients, so it should be used cautiously in patients with WPW syndrome in whom AF may produce hemodynamic instability.</li></ul></div>
+      <div><h4>IV beta blockers and calcium channel blockers</h4><ul><li>Intravenous beta blockers and calcium channel blockers (verapamil or diltiazem) are also effective but may cause hypotension before and after arrhythmia termination and have a longer duration of action.</li><li>These agents can also be given orally and can be taken by the patient on an as-needed basis to slow ventricular rate and facilitate termination by Valsalva maneuver.</li></ul></div>
+    </div>
+    <div class="reveal" data-q="Why is adenosine contraindicated after cardiac transplantation, and what is the concern in WPW?"><p>After transplantation there is potential hypersensitivity due to surgical sympathetic denervation. In WPW, adenosine precipitates AF in up to 15% of patients (usually brief) and the AF may produce hemodynamic instability.</p></div>
+    <div class="widget" id="w-psvt-walk">
+      <div class="w-head"><span class="w-badge">Decide</span><h4>Choose the next step: acute PSVT</h4></div>
+      <div class="w-body"></div>
+    </div>
+    <h3>Wide-complex tachycardia</h3>
+    <p>The differential diagnosis of wide-complex tachycardia includes ventricular tachycardia, PSVT with bundle branch block aberrancy, and preexcited tachycardia (see above).</p>
+    <ol class="steps">
+      <li><b>Default assumption</b>In general, these should be managed as ventricular tachycardia until proven otherwise.</li>
+      <li><b>Regular and stable</b>If the tachycardia is regular and the patient is stable, a trial of intravenous adenosine is reasonable.</li>
+      <li><b>Very irregular</b>Very irregular wide-complex tachycardia is most likely preexcited AF or flutter (see above) and should be managed with cardioversion, intravenous procainamide, or ibutilide.</li>
+      <li><b>Unequivocal PSVT with aberrancy</b>If the diagnosis of PSVT with aberrancy is unequivocal, as may be the case in patients with prior episodes, treatment for PSVT with vagal maneuvers and adenosine is reasonable.</li>
+      <li><b>Always</b>In all cases, continuous ECG monitoring should be implemented, and emergency cardioversion and defibrillation should be available.</li>
+    </ol>
+    <aside class="callout pitfall"><p class="callout-title">Do not treat a wide irregular rhythm like PSVT</p><p>A very irregular wide-complex tachycardia is most likely preexcited AF or flutter: no AV nodal–blocking agents (see Preexcited Tachycardias above).</p></aside>
+    <h3>Outside the acute setting</h3>
+    <p>For management of PSVT outside of the acute setting, most patients with recurrent episodes are candidates for catheter ablation (see above).</p>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Brugada J et al: 2019 ESC Guidelines for the management of patients with supraventricular tachycardia. The task force for the management of patients with supraventricular tachycardia of the European Society of Cardiology (ESC) Developed in collaboration with the Association for European Paediatric and Congenital Cardiology (AEPC). Eur Heart J 41:655, 2020.</li>
+      <li>Callans DJ: Josephson’s Clinical Cardiac Electrophysiology: Techniques and Interpretations, 7th ed. Philadelphia, Wolters Kluwer, 2024.</li>
+      <li>Jalife J, Stevenson W (eds): Zipes and Jalife’s Cardiac Electrophysiology: From Cell to Bedside, 8th ed. Philadelphia, Elsevier, 2022.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Paroxysmal Supraventricular Tachycardias">
+[
+  {
+    "q": "What is the commonest form of PSVT, and what share of ablation referrals does it make up?",
+    "a": "AV nodal reentry tachycardia (AVNRT), ~60% of cases referred for catheter ablation."
+  },
+  {
+    "q": "Typical age and sex of presentation of AVNRT?",
+    "a": "Second to fourth decades of life, more often in women."
+  },
+  {
+    "q": "In typical AVNRT, where is the P wave?",
+    "a": "Inscribed during, slightly before, or slightly after the QRS, often at the end of the QRS as a pseudo-r&prime; in V1 and pseudo-S waves in II, III and aVF."
+  },
+  {
+    "q": "Which limb of the AVNRT circuit is the slow pathway in most forms?",
+    "a": "The right inferior extension of the AV node, from the compact AV node near the His bundle along the tricuspid annulus to the floor of the coronary sinus."
+  },
+  {
+    "q": "Why do patients with AVNRT feel a fluttering in the neck?",
+    "a": "Atrial contraction against a closed tricuspid valve produces a cannon A wave in the jugular venous pulse."
+  },
+  {
+    "q": "Why may there be diuresis after an episode of AVNRT?",
+    "a": "Elevated venous pressures may release natriuretic peptides, causing post-tachycardia diuresis."
+  },
+  {
+    "q": "Result and main risk of slow-pathway ablation in AVNRT?",
+    "a": "Curative in &gt;95%; the major risk is AV block needing a permanent pacemaker, in &lt;1%."
+  },
+  {
+    "q": "What is junctional ectopic tachycardia (JET) and who gets it?",
+    "a": "Tachycardia from automaticity within the AV node; rare in adults, more often incessant in children, often perioperatively after congenital heart surgery."
+  },
+  {
+    "q": "Rate range of accelerated junctional rhythm?",
+    "a": "50 to 100 beats/min; it usually does not require specific therapy."
+  },
+  {
+    "q": "How common are accessory pathways?",
+    "a": "1 in 1500–2000 people."
+  },
+  {
+    "q": "Which conditions are associated with accessory pathways?",
+    "a": "Ebstein’s anomaly of the tricuspid valve and forms of hypertrophic cardiomyopathy including PRKAG2 mutations, Danon’s disease and Fabry’s disease."
+  },
+  {
+    "q": "What are the three ECG features of preexcitation in sinus rhythm?",
+    "a": "Short P-R interval (&lt;0.12 s), slurred initial QRS (delta wave) and prolonged QRS duration."
+  },
+  {
+    "q": "How does a right-sided pathway look in lead V1?",
+    "a": "A left bundle branch block–like configuration, often with marked preexcitation."
+  },
+  {
+    "q": "How does a left-sided pathway look?",
+    "a": "Right bundle branch–like V1 and a negative delta wave in aVL that can mimic lateral infarction; preexcitation may be minimal or absent."
+  },
+  {
+    "q": "Delta waves negative in III and aVF suggest what location?",
+    "a": "An AP at the diaphragmatic surface, typically paraseptal; it mimics inferior wall infarction Q waves."
+  },
+  {
+    "q": "How is WPW syndrome defined?",
+    "a": "A preexcited QRS during sinus rhythm together with episodes of PSVT."
+  },
+  {
+    "q": "What is a concealed accessory pathway?",
+    "a": "One that conducts only retrograde (ventricle to atrium), so there is no preexcitation in sinus rhythm, but SVT can occur."
+  },
+  {
+    "q": "What are Mahaim fibers?",
+    "a": "Atriofascicular pathways, probably a duplicate AV node and His-Purkinje system from the right atrium to right bundle branch fascicles, causing a wide-complex tachycardia with left bundle branch block configuration."
+  },
+  {
+    "q": "In orthodromic AVRT, which way does the circuit run?",
+    "a": "Atrium to ventricle over the AV node and His-Purkinje system, back to the atrium over the AP; the QRS is narrow (or has bundle branch block) with no preexcitation during tachycardia."
+  },
+  {
+    "q": "Why is the P wave never simultaneous with a narrow QRS in orthodromic AVRT?",
+    "a": "The ventricles must be activated before the wavefront reaches the AP and conducts back to the atrium."
+  },
+  {
+    "q": "What is PJRT?",
+    "a": "Permanent junctional reciprocating tachycardia: a slowly conducting retrograde AP gives a long R-P, nearly incessant tachycardia, negative P waves in II, III, aVF, and possible tachycardia-induced cardiomyopathy."
+  },
+  {
+    "q": "What produces the wide QRS in antidromic AVRT?",
+    "a": "Ventricular excitation entirely over the AP, with no contribution from the faster His-Purkinje fibers; it is often indistinguishable from monomorphic VT."
+  },
+  {
+    "q": "What is bystander AP conduction?",
+    "a": "An AP conducting antegrade to the ventricles during AT, atrial flutter, AF or AV nodal reentry."
+  },
+  {
+    "q": "What R-R interval marks high risk in preexcited AF?",
+    "a": "Minimum R-to-R intervals of &lt;250 ms (~25% of preexcitation APs): higher risk of VF and sudden death."
+  },
+  {
+    "q": "Why are AV nodal blockers dangerous in preexcited AF?",
+    "a": "Slowing AV nodal conduction without slowing AP conduction can facilitate AP conduction and dangerously accelerate the ventricular rate."
+  },
+  {
+    "q": "Which drugs are contraindicated in preexcited AF?",
+    "a": "Oral or IV verapamil, diltiazem, beta blockers, IV adenosine and IV amiodarone."
+  },
+  {
+    "q": "How do you treat rapid preexcited tachycardia?",
+    "a": "Electrical cardioversion, or IV procainamide or ibutilide."
+  },
+  {
+    "q": "Sudden death risk in adults with asymptomatic preexcitation?",
+    "a": "About 1 per 1000 patient-years; ~2 per 1000 patient-years in children."
+  },
+  {
+    "q": "Who is usually advised an EP study despite no symptoms?",
+    "a": "People in occupations where an arrhythmia would endanger them or others, such as police, military and pilots, and those who want risk evaluation."
+  },
+  {
+    "q": "Which AP locations carry a higher AV block risk at ablation?",
+    "a": "Anteroseptal or mid-septal, near the AV node and/or His bundle."
+  },
+  {
+    "q": "First step in unstable PSVT (hypotension with unconsciousness or respiratory distress)?",
+    "a": "QRS-synchronous direct current cardioversion."
+  },
+  {
+    "q": "When is carotid sinus massage reasonable?",
+    "a": "When carotid vascular disease risk is low: no carotid bruits and no prior stroke."
+  },
+  {
+    "q": "Adverse effects and cautions of IV adenosine?",
+    "a": "Transient chest pain, dyspnea and anxiety; contraindicated after cardiac transplantation; may theoretically aggravate bronchospasm; precipitates brief AF in up to 15%, so use cautiously in WPW."
+  },
+  {
+    "q": "How should wide-complex tachycardia be managed?",
+    "a": "As ventricular tachycardia until proven otherwise; if regular and stable, a trial of IV adenosine is reasonable."
+  }
+]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Paroxysmal Supraventricular Tachycardias">
+[
+  {
+    "q": "A 28-year-old woman has recurrent regular narrow-complex tachycardia. During an episode there is a pseudo-r&prime; in V1 and pseudo-S waves in II, III and aVF. Which mechanism is most likely?",
+    "options": [
+      "Orthodromic AVRT using a posteroseptal accessory pathway",
+      "AV nodal reentry tachycardia",
+      "Junctional ectopic tachycardia",
+      "Atrial flutter with 2:1 conduction"
+    ],
+    "answer": 1,
+    "explain": "Atrial and ventricular activation occur together in typical AVNRT, so the P wave appears at the end of the QRS. In orthodromic AVRT the P wave always follows the QRS (in the ST segment), and JET shows AV dissociation, so those are the tempting wrong answers."
+  },
+  {
+    "q": "Which statement about catheter ablation of the slow AV nodal pathway is correct?",
+    "options": [
+      "It cures about 60% of patients, with stroke as the major risk",
+      "It is curative in &gt;95%, with tamponade as the major risk",
+      "It is curative in about 50% and AV block occurs in over 10%",
+      "It is curative in &gt;95%, and the major risk is AV block needing a permanent pacemaker, in &lt;1%"
+    ],
+    "answer": 3,
+    "explain": "Ablation is curative in &gt;95% and the major risk is AV block needing a pacemaker (&lt;1%). The 60% figure is AVNRT’s share of ablation referrals, not the cure rate; tamponade is a risk of AP ablation."
+  },
+  {
+    "q": "Which finding separates orthodromic AVRT from typical AVNRT?",
+    "options": [
+      "P waves always follow the QRS and are never simultaneous with a narrow QRS",
+      "The QRS is always wide",
+      "Adenosine never terminates it",
+      "Preexcitation is present during tachycardia"
+    ],
+    "answer": 0,
+    "explain": "In orthodromic AVRT the ventricles must be activated before the wavefront reaches the AP, so the P wave always follows the QRS. The QRS is narrow and there is no preexcitation during the tachycardia."
+  },
+  {
+    "q": "Sinus-rhythm ECG shows a short P-R interval, a delta wave and wide QRS, with delta waves negative in III and aVF that mimic inferior infarction. The pathway is most likely:",
+    "options": [
+      "On the right free wall",
+      "On the left lateral free wall",
+      "At the diaphragmatic surface of the heart, typically paraseptal",
+      "An atriofascicular pathway"
+    ],
+    "answer": 2,
+    "explain": "Delta waves negative in III and aVF come from an AP at the diaphragmatic surface. A right free wall pathway gives a left bundle branch block–like V1, and a left lateral one a negative delta in aVL."
+  },
+  {
+    "q": "A patient with WPW syndrome is in rapid, very irregular, wide-complex AF with hypotension. What is the best treatment?",
+    "options": [
+      "Intravenous verapamil",
+      "Electrical cardioversion",
+      "Intravenous adenosine",
+      "Intravenous amiodarone"
+    ],
+    "answer": 1,
+    "explain": "Rapid preexcited tachycardia is treated with electrical cardioversion or IV procainamide or ibutilide. Verapamil, adenosine and amiodarone are AV nodal–blocking agents, contraindicated in preexcited AF."
+  },
+  {
+    "q": "Why can AV nodal–blocking drugs be dangerous in preexcited AF?",
+    "options": [
+      "They cause AV nodal reentry",
+      "They shorten the AP refractory period directly",
+      "They convert AF to flutter",
+      "Slowing the AV node without slowing the AP can facilitate AP conduction and accelerate the ventricular rate"
+    ],
+    "answer": 3,
+    "explain": "Ventricular activation from the Purkinje system may block the AP; slowing the AV node removes that effect and can dangerously speed the ventricular rate."
+  },
+  {
+    "q": "In preexcited AF the shortest R-R interval is 220 ms. This indicates:",
+    "options": [
+      "A higher risk of ventricular fibrillation and sudden death",
+      "A low-risk pathway",
+      "That the AV node, not the AP, is conducting",
+      "That adenosine is the best treatment"
+    ],
+    "answer": 0,
+    "explain": "Minimum R-R intervals of &lt;250 ms are found in ~25% of such APs and are associated with a higher risk of VF and sudden death."
+  },
+  {
+    "q": "A stable cooperative patient has a regular narrow-complex tachycardia; no carotid bruits, no prior stroke, and vagal maneuvers failed. Next step?",
+    "options": [
+      "Oral flecainide",
+      "Synchronized cardioversion",
+      "Intravenous adenosine",
+      "Intravenous amiodarone"
+    ],
+    "answer": 2,
+    "explain": "If vagal maneuvers fail, IV adenosine terminates the vast majority of PSVT episodes by transiently blocking AV nodal conduction. Cardioversion is for hypotension with unconsciousness or respiratory distress."
+  },
+  {
+    "q": "Which patient should not receive adenosine?",
+    "options": [
+      "An elderly patient with AVNRT and angina",
+      "A patient with prior cardiac transplantation",
+      "A patient with a carotid bruit",
+      "A patient with known past AVNRT episodes"
+    ],
+    "answer": 1,
+    "explain": "Adenosine is contraindicated after cardiac transplantation because of potential hypersensitivity from surgical sympathetic denervation. A carotid bruit matters for carotid sinus massage, not adenosine."
+  },
+  {
+    "q": "A stable patient has a regular wide-complex tachycardia of unknown cause. The appropriate approach is:",
+    "options": [
+      "Treat as PSVT with aberrancy using oral verapamil",
+      "Diltiazem infusion without monitoring",
+      "Observe without treatment",
+      "Manage as ventricular tachycardia until proven otherwise; a trial of IV adenosine is reasonable"
+    ],
+    "answer": 3,
+    "explain": "Wide-complex tachycardia is managed as VT until proven otherwise; if regular and stable, a trial of IV adenosine is reasonable. Verapamil and diltiazem are AV nodal–blocking agents, which are contraindicated if the rhythm is preexcited AF."
+  },
+  {
+    "q": "An asymptomatic adult police officer has preexcitation on an ECG. What does the chapter advise?",
+    "options": [
+      "Always catheter ablation without testing",
+      "Always routine follow-up only",
+      "Electrophysiology study is usually advised for occupations where an arrhythmia would endanger them or others",
+      "Intravenous procainamide"
+    ],
+    "answer": 2,
+    "explain": "EP study is usually advised for police, military and pilots; routine follow-up without therapy is reasonable in others."
+  },
+  {
+    "q": "Preexcitation fades gradually as sympathetic tone rises during exercise. What can you conclude?",
+    "options": [
+      "It does not reliably indicate low risk, since AV nodal conduction time shortens and rapid antegrade AP conduction is not excluded",
+      "The pathway is definitely low risk",
+      "The pathway is concealed",
+      "AF cannot occur"
+    ],
+    "answer": 0,
+    "explain": "Gradual loss can occur as AV nodal conduction time shortens; only abrupt loss at physiologic rates is consistent with low risk, and even that is not completely reliable."
+  },
+  {
+    "q": "A child after surgery for congenital heart disease has an incessant narrow QRS tachycardia with VA block and AV dissociation. The mechanism is:",
+    "options": [
+      "AV nodal reentry",
+      "Orthodromic AVRT",
+      "Automaticity within the AV node (junctional ectopic tachycardia)",
+      "Antidromic AVRT"
+    ],
+    "answer": 2,
+    "explain": "JET is due to automaticity in the AV node and is more common as an incessant tachycardia in children, often perioperatively. AVNRT and orthodromic AVRT are reentry circuits, not automaticity."
+  }
+]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

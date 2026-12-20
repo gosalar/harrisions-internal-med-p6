@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en" data-part="6">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 247 · Reading the Electrocardiogram — Harrison’s 22e · Part 6</title>
+<meta name="description" content="Sample section page for Part 6: the ECG paper, rate and rhythm, the QRS axis, intervals and the six-step read.">
+<meta name="theme-color" content="#f3ede1">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/_sample.js"></script>
+</head>
+<body data-ch="247" data-section="ch247-s1" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="247">
+    <p class="eyebrow">Part 6 · Chapter 247 · Sample page</p>
+    <h1>Reading the Electrocardiogram</h1>
+    <p class="authors">Electrocardiography · Part 6 theme sample</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~9 min</span>
+      <span class="chip">1 figure</span>
+      <span class="chip">1 table</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">The ECG is the most repeated test in cardiology, and most of its information is read from four things: rate, rhythm, axis and intervals. This sample page shows the Part 6 components and the paper-and-trace theme builders work from.</p>
+    <div class="hero-trace" aria-hidden="true">
+      <svg viewBox="0 0 1200 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+        <path d="M0 44 H70 l8-9 9 9 H150 l6 2 5-24 9 52 7-40 5 10 H330 l8-10 9 10 H430 l6 2 5-24 9 52 7-40 5 10 H620 l8-10 9 10 H720 l6 2 5-24 9 52 7-40 5 10 H920 l8-10 9 10 H1020 l6 2 5-24 9 52 7-40 5 10 H1200"/>
+      </svg>
+    </div>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Convert paper squares into time and voltage</li>
+    <li>Estimate rate from the R–R interval</li>
+    <li>Place the QRS axis on the hexaxial circle</li>
+    <li>Check the PR, QRS and QT intervals</li>
+    <li>Read any tracing with the six-step routine</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>The grid is the scale: 1 small square = 40 ms and 1 mm = 0.1 mV at the standard calibration.</li>
+      <li>Rate is 300 divided by the large squares between R waves when the rhythm is regular.</li>
+      <li>Lead I and aVF place the axis; normal is −30° to +90°.</li>
+      <li>ST elevation in contiguous leads is injury until proven otherwise — find the reciprocal change.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="paper">
+    <h2>The paper is the instrument</h2>
+    <p class="lead-label">Lead II · calibration 10 mm/mV · 25 mm/s</p>
+    <p>Every measurement on the ECG comes from counting squares, so the first thing to check is that the paper is printed at the standard <dfn data-tip="25 mm per second horizontally, 10 mm per millivolt vertically.">calibration</dfn>. At 25 mm/s a small square is 40 ms and a large square is 200 ms; at 10 mm/mV a 10 mm tall calibration pulse is 1 mV.</p>
+
+    <aside class="paper paper-card">
+      <p><span class="paper-lead">On the paper</span>A standard ECG page is 250 mm wide, so at 25 mm/s one page holds 10 seconds of rhythm. The grid is the ruler: count it before you trust any interval.</p>
+    </aside>
+
+    <div class="stats">
+      <div class="stat"><span class="n">25</span><span class="l">mm per second — the standard paper speed</span></div>
+      <div class="stat"><span class="n">40</span><span class="l">ms in one small square (1 mm)</span></div>
+      <div class="stat"><span class="n">200</span><span class="l">ms in one large square (5 mm)</span></div>
+    </div>
+
+    <figure class="rhythm-strip" aria-label="One normal beat on ECG paper">
+      <span class="rm-label">Lead II · one normal beat · 25 mm/s</span>
+      <svg viewBox="0 0 900 150" role="img" aria-label="A P wave, QRS complex and T wave drawn on a grid, with the QT interval marked">
+        <g class="rm-grid">
+          <path d="M0 10H900M0 30H900M0 50H900M0 70H900M0 90H900M0 110H900M0 130H900"/>
+          <path d="M10 0V150M30 0V150M50 0V150M70 0V150M90 0V150M110 0V150M130 0V150M150 0V150M170 0V150M190 0V150M210 0V150M230 0V150M250 0V150M270 0V150M290 0V150M310 0V150M330 0V150M350 0V150M370 0V150M390 0V150M410 0V150M430 0V150M450 0V150M470 0V150M490 0V150M510 0V150M530 0V150M550 0V150M570 0V150M590 0V150M610 0V150M630 0V150M650 0V150M670 0V150M690 0V150M710 0V150M730 0V150M750 0V150M770 0V150M790 0V150M810 0V150M830 0V150M850 0V150M870 0V150M890 0V150"/>
+        </g>
+        <path class="trace" d="M40 100 H210 l16-22 22 22 H300 l10 4 8-42 16 92 12-70 8 16 H470 l-10 12 q20-40 44 0 l10 8 H700 l18-8 18 8 H860"/>
+        <g class="rm-text" font-size="40">
+          <text x="198" y="52">P</text>
+          <text x="310" y="46">QRS</text>
+          <text x="504" y="52">T</text>
+          <text x="572" y="132">QT</text>
+        </g>
+        <path class="rm-mark" d="M300 120 H560"/>
+      </svg>
+      <figcaption>One beat: atrial depolarisation (P), ventricular depolarisation (QRS) and repolarisation (T), drawn on the 1 mm grid. The dashed line marks the QT, from QRS onset to the end of the T wave.</figcaption>
+    </figure>
+    <p class="beat-row" aria-label="Rhythm legend">
+      <span class="beat" data-kind="nodal">Sinus beat — a P wave before every QRS</span>
+      <span class="beat" data-kind="calibration">Calibration pulse — 1 mV, 10 mm tall</span>
+      <span class="beat" data-kind="warning">Ectopic beat — no preceding P wave</span>
+    </p>
+
+    <blockquote class="quote">Read the ECG in the same order every time; the eye finds what it is looking for, and misses what it is not. <cite>Harrison’s, Chap. 247 (sample text)</cite></blockquote>
+
+    <div class="reveal" data-q="The paper runs at 50 mm/s instead of 25 mm/s. What happens to every interval you measure, and what does the tracing look like?">
+      <p>Every horizontal interval is doubled in printing: one small square now represents 20 ms, not 40 ms. A normal QRS is drawn twice as wide as usual and looks like a bundle branch block, and the rate looks half as fast. Always read the calibration mark before measuring.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="rate-rhythm">
+    <h2>Rate and rhythm</h2>
+    <p>Count large squares between two R waves and divide 300 by that number. The method assumes a regular rhythm; an irregular rhythm needs a 10-second strip, where the number of QRS complexes times six gives the rate.</p>
+
+    <div class="widget" id="w-rate">
+      <div class="w-head"><span class="w-badge">Lead tool</span><h4>Rate from the R–R interval</h4></div>
+      <div class="w-body"></div>
+    </div>
+
+    <div class="tabs">
+      <div class="tab" data-label="Regular rhythm">
+        <p>Use the large-square rule. A rate of 60–100 per minute at rest is normal sinus rhythm in an adult; below 60 is bradycardia and above 100 is tachycardia.</p>
+      </div>
+      <div class="tab" data-label="Irregular rhythm">
+        <p>When the R–R interval varies, the large-square rule misleads. Count the complexes in a 10-second rhythm strip and multiply by six. A totally irregular rhythm with absent P waves is atrial fibrillation.</p>
+      </div>
+    </div>
+
+    <div class="compare">
+      <div>
+        <h4>Sinus rhythm</h4>
+        <ul>
+          <li>P before every QRS, same P morphology</li>
+          <li>Regular R–R, rate 60–100</li>
+          <li>PR constant at 120–200 ms</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Atrial fibrillation</h4>
+        <ul>
+          <li>No discrete P waves, fibrillatory baseline</li>
+          <li>Irregularly irregular R–R</li>
+          <li>Rate varies with AV conduction</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>In atrial fibrillation the book lists aspirin among the options for stroke prevention in some patients.</p>
+    <aside class="beyond" data-kind="correction" data-date="2023-11" data-label="Correction · 2023">
+      <p>The book lists <span class="book-as-printed">aspirin</span> among the options for stroke prevention in atrial fibrillation; the 2023 ACC/AHA/ACCP/HRS guideline recommends anticoagulation for eligible patients and does not recommend aspirin monotherapy for this purpose.</p>
+      <a class="source" href="https://doi.org/10.1161/CIR.0000000000001193">2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation, Circulation, 2024</a>
+    </aside>
+
+    <div class="reveal" data-q="Why does a rate of 150 with a regular R–R suggest atrial flutter rather than sinus tachycardia?">
+      <p>Flutter typically conducts with a fixed 2:1 block, so the atrial rate of about 300 is halved to a ventricular rate near 150. Sinus tachycardia at 150 is possible but usually has a visible cause and a varying rate; a perfectly regular 150 should prompt a search for flutter waves.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="axis">
+    <h2>The axis is a vector</h2>
+    <p>The QRS axis is the mean direction of ventricular depolarisation, read in the frontal plane from the limb leads. Lead I looks from the left and aVF from below; the pair places the vector in one quadrant of the hexaxial circle.</p>
+
+    <div class="widget" id="w-axis">
+      <div class="w-head"><span class="w-badge">Lead tool</span><h4>QRS axis calculator</h4></div>
+      <div class="w-body"></div>
+    </div>
+
+    <figure class="fig" id="fig-0-1">
+      <img src="../assets/img/_sample/fig0-1.svg" alt="A single P-QRS-T complex drawn on ECG paper with the PR, QRS and QT intervals bracketed and labelled" width="900" height="520">
+      <figcaption><b>Figure 0-1</b> The intervals of one cardiac cycle on the ECG paper: PR, QRS and QT. (Sample figure for the Part 6 theme.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Read left to right. The PR interval starts at the P wave and ends at the QRS onset; the QT starts at the QRS onset and ends where the T wave returns to the baseline. A U wave, if present, is not part of the QT.</p></aside>
+    </figure>
+
+    <details class="more">
+      <summary>Why the axis matters <span class="hint">deep dive</span></summary>
+      <div class="body">
+        <p>Left axis deviation beyond −30° suggests left anterior fascicular block, inferior infarction or left ventricular hypertrophy. Right axis deviation suggests right ventricular hypertrophy, lateral infarction or left posterior fascicular block. An extreme axis with both lead I and aVF negative is a classic sign of ventricular tachycardia or arm-lead reversal.</p>
+      </div>
+    </details>
+
+    <div class="reveal" data-q="Lead I is positive and aVF is negative. Is the axis normal, and which lead decides?">
+      <p>It is either normal or left axis deviation. Lead II decides: if lead II is positive the axis is still normal (−30° to 0°); if lead II is negative the axis has passed −30° into left axis deviation.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="intervals">
+    <h2>Intervals, the QT, and what they map to</h2>
+    <p>Each interval is a window on conduction. The PR measures atrial depolarisation and AV nodal delay, the QRS ventricular depolarisation, and the QT the whole of ventricular depolarisation and repolarisation.</p>
+
+    <div class="cycle">
+      <span data-tone="nodal" style="--w:2"><b>P</b>Atrial depolarisation</span>
+      <span data-tone="pressure" style="--w:1"><b>PR segment</b>AV nodal delay</span>
+      <span data-tone="venous" style="--w:2"><b>QRS</b>Ventricular depolarisation</span>
+      <span data-tone="warning" style="--w:4"><b>ST–T</b>Repolarisation; the QT ends with the T wave</span>
+    </div>
+
+    <div class="table-block" id="table-0-1">
+      <p class="table-cap"><span class="t-label">Table 0-1</span><span class="t-title">Normal ECG intervals at 25 mm/s</span></p>
+      <table class="data">
+        <thead><tr><th scope="col">Interval</th><th scope="col">Normal</th><th scope="col">Squares at 25 mm/s</th><th scope="col">What it measures</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">PR</th><td>120–200 ms</td><td>3–5 small</td><td>Atrium to ventricle through the AV node</td></tr>
+          <tr><th scope="row">QRS</th><td>&lt; 120 ms</td><td>&lt; 3 small</td><td>Ventricular depolarisation</td></tr>
+          <tr><th scope="row">QT</th><td>Rate dependent</td><td>~10 small or less</td><td>Depolarisation plus repolarisation</td></tr>
+          <tr><th scope="row">QTc (Bazett)</th><td>≤ 440 ms men</td><td>—</td><td>QT corrected to 60/min</td></tr>
+          <tr><th scope="row">QTc (Bazett)</th><td>≤ 460 ms women</td><td>—</td><td>QT corrected to 60/min</td></tr>
+        </tbody>
+      </table>
+      <p class="table-note">QTc = QT / √RR, with RR in seconds. Bazett over-corrects at fast rates and under-corrects at slow rates.</p>
+    </div>
+
+    <div class="hbars" aria-label="QTc upper limits">
+      <div class="hbar"><span class="lab">QTc, men</span><span class="track"><span class="fill" style="--v:88%"></span><span class="val">440</span></span></div>
+      <div class="hbar"><span class="lab">QTc, women</span><span class="track"><span class="fill" style="--v:92%"></span><span class="val">460</span></span></div>
+      <div class="hbar"><span class="lab">High-risk QTc</span><span class="track"><span class="fill" style="--v:100%"></span><span class="val">500</span></span></div>
+    </div>
+
+    <div class="widget" id="w-qt-check">
+      <div class="w-head"><span class="w-badge">Checklist</span><h4>Before you call a QT long</h4></div>
+      <div class="w-body"></div>
+    </div>
+
+    <div class="acronym">
+      <div><span class="letter">P</span><div class="body"><b>P wave</b>Atrial depolarisation; absent in atrial fibrillation.</div></div>
+      <div><span class="letter">Q</span><div class="body"><b>QRS</b>Ventricular depolarisation; wide when conduction is slow.</div></div>
+      <div><span class="letter">T</span><div class="body"><b>T wave</b>Ventricular repolarisation; its end closes the QT.</div></div>
+    </div>
+
+    <ol class="timeline">
+      <li><span class="when">0 ms</span>Atrial depolarisation begins at the sinus node and spreads through the atria (P wave).</li>
+      <li><span class="when">~120 ms</span>The impulse crosses the AV node and enters the ventricles (end of the PR interval).</li>
+      <li><span class="when">~200 ms</span>Ventricular depolarisation is complete (end of the QRS).</li>
+      <li><span class="when">~400 ms</span>Ventricular repolarisation ends (end of the T wave, closing the QT).</li>
+    </ol>
+
+    <div class="reveal" data-q="A patient with a rate of 60 has a QT of 400 ms. Is the QTc normal?">
+      <p>Yes. At 60 per minute RR = 1.0 s, so QTc = 400 / √1.0 = 400 ms, below both the male and female upper limits.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="ischemia">
+    <h2>Ischemia and the six-step read</h2>
+    <p>Read every tracing in the same order. The routine protects you from finding one dramatic abnormality and missing the quiet ones.</p>
+
+    <ol class="steps">
+      <li><b>Rate</b>Count large squares between R waves, or complexes in 10 seconds.</li>
+      <li><b>Rhythm</b>Is every QRS preceded by a P wave, and is the rhythm regular?</li>
+      <li><b>Axis</b>Lead I and aVF place the vector.</li>
+      <li><b>Intervals</b>PR, QRS and QT, corrected for rate.</li>
+      <li><b>Hypertrophy</b>Voltage criteria in the limb and chest leads.</li>
+      <li><b>Ischemia and infarction</b>ST segment, T waves and Q waves in contiguous leads.</li>
+    </ol>
+
+    <div class="cards">
+      <div class="card"><span class="tag">Injury</span><h4>ST elevation</h4><p>Elevation in two contiguous leads suggests acute transmural injury and, with the right history, STEMI.</p></div>
+      <div class="card"><span class="tag">Ischemia</span><h4>ST depression</h4><p>Horizontal or downsloping depression suggests subendocardial ischemia; look for the lead showing reciprocal elevation.</p></div>
+      <div class="card"><span class="tag">Old</span><h4>Q waves</h4><p>Pathological Q waves mark myocardium already lost, not an acute occlusion.</p></div>
+    </div>
+
+    <aside class="callout pearl"><p class="callout-title">Clinical pearl</p><p>In an inferior STEMI, always look at leads I and aVL. Reciprocal depression there confirms the inferior injury and helps separate it from pericarditis, where depression is usually absent.</p></aside>
+
+    <aside class="callout pitfall"><p class="callout-title">Pitfall</p><p>Do not give sublingual nitroglycerin to a patient with an inferior STEMI and hypotension until you have excluded right ventricular infarction: reducing preload can drop the blood pressure further.</p></aside>
+
+    <aside class="callout case">
+      <p class="callout-title">Case</p>
+      <p>A 62-year-old man has 40 minutes of crushing chest pain. The ECG shows 3 mm ST elevation in II, III and aVF with reciprocal depression in I and aVL. Blood pressure is 88/60 mmHg and the pulse is 48/min. What is the next step?</p>
+      <div class="w-choices" id="case-choices" role="group" aria-label="Choose the next step">
+        <button type="button" data-choice="a">Start a nitroglycerin infusion</button>
+        <button type="button" data-choice="b">Reperfuse now and treat the bradycardia</button>
+        <button type="button" data-choice="c">Give an oral beta-blocker</button>
+      </div>
+      <div class="w-feedback" id="case-feedback" aria-live="polite" hidden></div>
+    </aside>
+
+    <aside class="callout evidence"><p class="callout-title">Evidence</p><p>Primary percutaneous coronary intervention restores flow faster and more completely than fibrinolysis when it can be delivered promptly; the choice between them turns on time from first medical contact and access to a catheter laboratory.</p></aside>
+
+    <div class="flip-grid">
+      <div class="flip"><div class="front">ST elevation</div><div class="back">Transmural injury. In two contiguous leads it defines STEMI in the right clinical setting.</div></div>
+      <div class="flip"><div class="front">Reciprocal change</div><div class="back">ST depression in the leads opposite the injury; it supports the diagnosis of acute infarction.</div></div>
+      <div class="flip"><div class="front">Pathological Q wave</div><div class="back">A deep, wide Q wave marking established myocardial necrosis.</div></div>
+      <div class="flip"><div class="front">Wellens pattern</div><div class="back">Deeply inverted or biphasic T waves in V2–V3 with a recent pain-free interval; it warns of a critical proximal LAD lesion.</div></div>
+    </div>
+
+    <aside class="callout def"><p class="callout-title">Definition</p><p>A contiguous lead pair means neighbouring leads on the same territory — for example II, III and aVF for the inferior wall, or V1–V4 for the anterior wall.</p></aside>
+
+    <aside class="callout key"><p class="callout-title">Key point</p><p>ST elevation is injury until proven otherwise. Find the reciprocal change, then act on the history, the blood pressure and the time from symptom onset.</p></aside>
+
+    <aside class="callout note"><p class="callout-title">Note</p><p>This sample page exists to show the Part 6 components and widget language; its clinical text is illustrative, not a substitute for the book’s chapter.</p></aside>
+
+    <div class="reveal" data-q="Why does an inferior STEMI so often come with bradycardia and hypotension?">
+      <p>The right coronary artery supplies the inferior wall and, in most people, the sinus and AV nodes. Occlusion can therefore produce sinus bradycardia or AV block at the same time as right ventricular involvement, which makes the circulation preload dependent.</p>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Reading the ECG">
+      [
+        {"q": "At 25 mm/s, what does one small square represent?", "a": "40 ms (0.04 s). One large square (5 mm) is 200 ms."},
+        {"q": "How do you estimate the rate of a regular rhythm?", "a": "300 divided by the number of large squares between R waves, or 1500 divided by small squares."},
+        {"q": "Which two limb leads place the QRS axis?", "a": "Lead I (left) and aVF (down)."},
+        {"q": "What axis range is normal?", "a": "−30° to +90°."},
+        {"q": "Lead I is positive and aVF is negative. What axis is this?", "a": "Left axis deviation if lead II is negative; normal if lead II is still positive."},
+        {"q": "What is the normal PR interval?", "a": "120–200 ms."},
+        {"q": "What is the normal QRS duration?", "a": "Less than 120 ms."},
+        {"q": "How is QTc calculated by Bazett’s formula?", "a": "QTc = QT / √RR, with RR in seconds."},
+        {"q": "What are the upper limits of normal QTc?", "a": "About 440 ms in men and 460 ms in women."},
+        {"q": "ST elevation in II, III and aVF indicates what?", "a": "Acute inferior injury; look for reciprocal depression in I and aVL."},
+        {"q": "Which leads usually show reciprocal change in an inferior STEMI?", "a": "Leads I and aVL."},
+        {"q": "What is the first step of the six-step ECG read?", "a": "Rate — then rhythm, axis, intervals, hypertrophy and ischemia."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Reading the ECG">
+      [
+        {"q": "At the standard paper speed of 25 mm/s, one large square represents:", "options": ["40 ms", "200 ms", "400 ms", "20 ms"], "answer": 1, "explain": "A large square is 5 mm, and 5 × 40 ms = 200 ms. 40 ms is one small square; the other values are common misreadings of the scale."},
+        {"q": "A regular rhythm has four large squares between R waves. The rate is:", "options": ["50/min", "60/min", "100/min", "75/min"], "answer": 3, "explain": "300 ÷ 4 = 75/min. 60/min would be five large squares and 100/min three; 50/min is the trap of dividing 200 by 4 instead of 300."},
+        {"q": "Lead I and aVF are both positive. The axis is:", "options": ["Normal", "Left axis deviation", "Right axis deviation", "Extreme axis"], "answer": 0, "explain": "A positive lead I points left and a positive aVF points down, which is the normal quadrant. Left deviation needs a negative aVF; extreme axis needs both leads negative."},
+        {"q": "A QT of 400 ms is recorded at a rate of 60/min. The QTc is:", "options": ["300 ms", "350 ms", "400 ms", "440 ms"], "answer": 2, "explain": "At 60/min RR = 1.0 s, so QTc = 400 / √1.0 = 400 ms. The other values wrongly apply a rate correction to an RR of one second."},
+        {"q": "A patient with an inferior STEMI becomes hypotensive after sublingual nitroglycerin. The best next step is:", "options": ["Repeat the nitroglycerin", "Give intravenous furosemide", "Give oral metoprolol", "Stop the nitrate and support preload while arranging reperfusion"], "answer": 3, "explain": "Right ventricular involvement makes the circulation preload dependent, so the nitrate should be stopped and volume supported while reperfusion is arranged. More nitrate or a diuretic would worsen the hypotension, and a beta-blocker is not the first move in a hypotensive patient."},
+        {"q": "Which finding indicates a prolonged QT interval?", "options": ["QTc 410 ms in a man", "QTc 470 ms in a woman", "QRS 100 ms", "PR 180 ms"], "answer": 1, "explain": "The upper limit is about 460 ms in women, so 470 ms is prolonged. A QTc of 410 ms in a man is normal; QRS and PR measure different parts of the cycle."}
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

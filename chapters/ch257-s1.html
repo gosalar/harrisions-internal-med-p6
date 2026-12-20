@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en" data-part="6">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 257 · Common Atrial Flutter and Macroreentrant and Multifocal Atrial Tachycardias — Harrison’s 22e · Part 6</title>
+<meta name="description" content="Typical and atypical atrial flutter, macroreentrant atrial tachycardia and multifocal atrial tachycardia: ECG recognition, the cavotricuspid isthmus circuit and stepwise management.">
+<meta name="theme-color" content="#f3ede1">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch257-s1.js"></script>
+<style>
+#w-sort .ws-item { font-size: 1.05rem; font-weight: 600; margin: 4px 0 12px; }
+#w-sort .ws-count, #w-next .wn-count { font: 700 12px/1 var(--mono); color: var(--muted); letter-spacing: .06em; text-transform: uppercase; margin-bottom: 8px; }
+#w-next .wn-opts { display: grid; gap: 8px; margin: 10px 0; }
+#w-next .wn-opts button { text-align: left; white-space: normal; height: auto; min-height: 44px; padding: 10px 14px; line-height: 1.35; }
+#w-sort button[hidden], #w-next button[hidden] { display: none; }
+#w-sort .btn, #w-next .btn.primary { white-space: normal; }
+#w-conduction .w-big { display: inline-block; }
+</style>
+</head>
+<body data-ch="257" data-section="ch257-s1" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="257">
+    <p class="eyebrow">Part 6 · Chapter 257 · Page 1 of 1</p>
+    <h1>Common Atrial Flutter and Macroreentrant and Multifocal Atrial Tachycardias</h1>
+    <p class="authors">Common Atrial Flutter and Macroreentrant and Multifocal Atrial Tachycardias · William H. Sauer, Jorge E. Romero, Paul C. Zei</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~10 min</span>
+      <span class="chip">5 figures</span>
+      <span class="chip">0 tables</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">A regular tachycardia at 140–150 beats/min may be atrial flutter hiding in a 2:1 block, and managing it follows the same stepwise approach as atrial fibrillation: anticoagulation first, then rate and rhythm control, with catheter ablation first-line. Multifocal atrial tachycardia in a sick patient with lung disease needs a very different response, because cardioversion is ineffective and beta-blockers are often poorly tolerated.</p>
+    <div class="hero-trace" aria-hidden="true">
+      <svg viewBox="0 0 1200 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+        <path d="M0 44 H70 l8-9 9 9 H150 l6 2 5-24 9 52 7-40 5 10 H330 l8-10 9 10 H430 l6 2 5-24 9 52 7-40 5 10 H620 l8-10 9 10 H720 l6 2 5-24 9 52 7-40 5 10 H920 l8-10 9 10 H1020 l6 2 5-24 9 52 7-40 5 10 H1200"/>
+      </svg>
+    </div>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Recognise typical (counterclockwise) and reverse typical flutter from the flutter waves in leads II, III, aVF and V<sub>1</sub>.</li>
+    <li>Explain why the cavotricuspid isthmus is the ablation target, and tell typical from atypical flutter.</li>
+    <li>Predict the ventricular rate from the atrial rate and the AV conduction ratio.</li>
+    <li>Choose the next step in atrial flutter: anticoagulation, rate control, cardioversion, drugs or ablation.</li>
+    <li>Distinguish multifocal atrial tachycardia from atrial fibrillation and choose its therapy.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>Typical flutter is a counterclockwise loop around the tricuspid annulus, with negative sawtooth waves in II, III and aVF and positive P waves in V<sub>1</sub>.</li>
+      <li>The loop passes through the cavotricuspid isthmus, so catheter ablation there is first-line therapy (&gt;95% success).</li>
+      <li>A 2:1 block gives a regular tachycardia at 140–150 beats/min; more AV block makes the flutter waves obvious.</li>
+      <li>Manage flutter like AF: anticoagulate by CHA<sub>2</sub>DS<sub>2</sub>-VASc before conversion (unless unstable), then rate and rhythm control.</li>
+      <li>Atypical flutters avoid the isthmus and are almost universally associated with atrial scar, often after surgery or left atrial ablation.</li>
+      <li>MAT has at least three P-wave morphologies and isoelectric intervals; treat the underlying disease, and cardioversion is ineffective.</li>
+    </ol>
+  </div>
+
+      <section class="sec" id="overview">
+    <h2>Overview</h2>
+    <p class="lead-in"><b>Flutter is one big loop; MAT is many small foci.</b> Learn the typical circuit and its weak point first, then the variants.</p>
+
+    <h3 id="typical-flutter">Typical (common) right atrial flutter</h3>
+    <p>Macroreentrant atrial tachycardia is characterized by a large anatomic reentry circuit, often associated with areas of atrial scar tissue with slow conduction. Common or typical right atrial flutter is attributed to a wavefront of electrical propagation encircling the tricuspid valve annulus, bounded anteriorly by the annulus and posteriorly by the inferior vena cava and the Eustachian ridge. The wavefront passes between the inferior vena cava and the tricuspid valve annulus, known as the sub-Eustachian or cavotricuspid isthmus, where it is susceptible to interruption by catheter ablation. Thus, common atrial flutter is also known as cavotricuspid isthmus-dependent atrial flutter.</p>
+    <div class="reveal" data-q="Why is the cavotricuspid isthmus the target for catheter ablation?">
+      <p>The wavefront has to pass between the inferior vena cava and the tricuspid valve annulus (the sub-Eustachian or cavotricuspid isthmus). It is susceptible to interruption there by catheter ablation, which is why common flutter is also called cavotricuspid isthmus-dependent atrial flutter.</p>
+    </div>
+
+    <p><b>Which way does the circuit turn?</b> Open each tab.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Counterclockwise (typical)">
+        <p>This circuit most commonly revolves in a counterclockwise direction (as viewed looking toward the tricuspid annulus from the ventricular apex), which produces the characteristic negative sawtooth flutter waves in leads II, III, and aVF and positive P waves in lead V<sub>1</sub>.</p>
+      </div>
+      <div class="tab" data-label="Clockwise (reverse typical)">
+        <p>When the direction is reversed, clockwise rotation produces the opposite P-wave vector in those leads and is called “reverse typical atrial flutter.”</p>
+      </div>
+    </div>
+    <p>The atrial rate is typically 240–300 beats/min but may be slower in the presence of atrial disease or antiarrhythmic drugs. It often conducts to the ventricles with 2:1 atrioventricular (AV) block, creating a regular tachycardia at 140–150 beats/min, with flutter waves that may be difficult to discern from the T wave.</p>
+    <div class="widget" id="w-conduction">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Atrial rate, AV conduction and the ventricular rate</h4></div>
+      <div class="w-body"></div>
+    </div>
+    <p>Maneuvers that increase AV nodal block will typically expose flutter waves, allowing diagnosis. AV nodal disease or AV nodal–blocking agents may render the conduction ratio between atrium and ventricle higher, resulting in more obvious flutter waves (Fig. 257-1). However, controlling ventricular rates during atrial flutter with AV nodal–blocking agents is frequently challenging.</p>
+    <div class="reveal" data-q="A patient has a regular tachycardia at 140–150 beats/min and you cannot see clear P waves. What should you think of, and what can you do to prove it?">
+      <p>Think of atrial flutter conducting with 2:1 AV block, in which flutter waves may be difficult to discern from the T wave. Maneuvers that increase AV nodal block will typically expose flutter waves, allowing diagnosis. Controlling the ventricular rate afterwards is frequently challenging.</p>
+    </div>
+
+    <figure class="fig" id="fig-257-1">
+      <img src="../assets/img/ch257/fig257-1.png" alt="Top, a 12-lead electrocardiogram (leads I, II, III, aVR, aVL, aVF, and V1–V6) with a lead II rhythm strip, showing sawtooth flutter waves and 4:1 atrioventricular conduction. Bottom, two right-atrial electroanatomic activation maps labelled “Typical CTI-Dependent Counterclockwise Atrial Flutter” and “CTI-Dependent Counterclockwise Atrial Flutter”, each centred on the tricuspid valve annulus, with a colour-coded activation pattern and a curved arrow marking the circuit direction." width="1432" height="1470">
+      <figcaption><b>Figure 257-1</b> A 12-lead electrocardiogram (ECG) of typical or common atrial flutter (counterclockwise activation) is shown. Note the sawtooth pattern of atrial activation, with negative flutter (F) waves in inferior limb lead and positive flutter waves in lead V<sub>1</sub>, as well as 4:1 atrioventricular (AV) conduction during flutter. CTI, cavotricuspid isthmus.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Start with the lead II rhythm strip and count the flutter (F) waves between QRS complexes: the caption names 4:1 AV conduction here, so the sawtooth is easy to see. Then check the polarity: negative F waves in the inferior limb leads and positive flutter waves in lead V<sub>1</sub> mark counterclockwise typical flutter. The lower maps show the same counterclockwise circuit around the tricuspid valve annulus.</p></aside>
+    </figure>
+    <h3 id="flutter-and-af">Flutter and atrial fibrillation</h3>
+    <p>Common or typical right atrial flutter often occurs alongside atrial fibrillation and is frequently associated with atrial scarring from senescence or prior cardiac surgery. Nonetheless, the onset of typical atrial flutter has been proposed to be preceded by atrial fibrillation, indicating a potential transition from atrial fibrillation to atrial flutter due to a line of functional block or the coalescence of fibrillatory wavelets surrounding anatomic barriers such as the crista terminalis and eustachian valve.</p>
+    <aside class="callout pearl"><p class="callout-title">Antiarrhythmic drugs can unmask flutter</p><p>Interestingly, some patients with atrial fibrillation treated with antiarrhythmic drugs, particularly flecainide, propafenone, or amiodarone, may present with atrial flutter rather than atrial fibrillation, because these agents slow atrial conduction velocity and can promote reentry, in addition to suppressing ectopic atrial triggers. This mechanism highlights the complex interplay between atrial fibrillation and atrial flutter, as well as the influence of antiarrhythmic medications on arrhythmia presentation.</p></aside>
+    <div class="reveal" data-q="A patient with AF on flecainide now presents with a regular tachycardia that looks like flutter. Why might the drug have changed the rhythm?">
+      <p>Flecainide, propafenone and amiodarone slow atrial conduction velocity and can promote reentry, in addition to suppressing ectopic atrial triggers, so atrial flutter may appear instead of atrial fibrillation.</p>
+    </div>
+
+
+    <h3 id="atypical-flutter">Atypical flutter: macroreentry that avoids the isthmus</h3>
+    <p>Macroreentrant atrial tachycardias (ATs) that are not dependent on conduction through the cavotricuspid isthmus are referred to as atypical atrial flutters, also known as “non-cavotricuspid isthmus–dependent” atrial flutters. They can occur in either atrium and are almost universally associated with areas of atrial scar.</p>
+    <div class="cards two">
+      <div class="card"><span class="tag">Right atrium</span><h4>After an atriotomy</h4><p>Right atrial atypical flutter often occurs after cardiac surgery if an atriotomy is performed in the right atrium as part of the surgery.</p></div>
+      <div class="card"><span class="tag">Left atrium</span><h4>After LA ablation or mitral surgery</h4><p>Left atrial flutter and perimitral left atrial flutter are commonly seen after extensive left atrial ablation for atrial fibrillation or mitral valve surgery (Fig. 257-2).</p></div>
+    </div>
+    <p>While the clinical presentation resembles common atrial flutter, it exhibits different P-wave morphologies. They can be difficult to distinguish from focal AT, and in most cases, the underlying mechanism can only be confirmed by an electrophysiology study (Fig. 257-3).</p>
+    <figure class="fig" id="fig-257-2">
+      <img src="../assets/img/ch257/fig257-2.png" alt="Five schematic diagrams of the right and left atria with blue arrows marking the reentry circuits: Typical flutter (counterclockwise around the tricuspid annulus), Reverse typical flutter (clockwise around the annulus), Scar MRT (circuit around a right-atrial scar, with an ablation-lesion line), Lower loop Fl, and LA MRT (circuit around the mitral annulus)." width="1292" height="996">
+      <figcaption><b>Figure 257-2</b> Types of atrial flutter and macroreentrant atrial tachycardia. The typical, reverse typical, and lower-loop flutter circuits all involve the low right atrial isthmus. Additionally, other forms of macroreentrant flutters encompass scar-mediated reentrant tachycardia and left atrial mitral isthmus flutter. Fl, flutter; LA, left atrium; MRT, macroreentrant. (Reprinted with permission Circulation. 149:e1-e156, 2024. ©2023 American Heart Association, Inc.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Each heart drawing is one circuit. Typical, reverse typical and lower-loop flutter all pass through the low right atrial isthmus (CTI-dependent). Scar MRT (right-atrial scar) and LA MRT (around the mitral annulus) do not.</p></aside>
+    </figure>
+    <figure class="fig" id="fig-257-3">
+      <img src="../assets/img/ch257/fig257-3.png" alt="Three panels on a black background: left, a colour-coded activation map with a local activation time (LAT) scale and intracardiac electrogram traces below; middle, activation maps of the atria with a vector arrow and a colour scale from early to late activation; right, a transparent atrial shell with a line of red radiofrequency ablation tags and electrogram traces showing the arrhythmia terminating." width="1446" height="625">
+      <figcaption><b>Figure 257-3</b> Electroanatomic mapping of typical atrial flutter. Electroanatomic maps reveal counterclockwise (more common) cavotricuspid isthmus (CTI)–dependent atrial flutter. These maps depict the electrical activation pattern during flutter, obtained during electrophysiologic study and catheter ablation. Colors refer to local activation time where “early meets late” (red-purple). In the left panel, electrograms display atrial flutter with a cycle length of 260 ms. The middle panel shows an activation map with vector integration, while the right panel illustrates termination of the atrial flutter into sinus rhythm by delivering radiofrequency ablation lesions in the CTI.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Left: electrograms with a cycle length of 260 ms. Middle: the activation map, where “early meets late” (red-purple) marks the circuit. Right: radiofrequency lesions across the cavotricuspid isthmus terminate the flutter into sinus rhythm.</p></aside>
+    </figure>
+    <div class="widget" id="w-sort">
+      <div class="w-head"><span class="w-badge">Sort</span><h4>Typical flutter, atypical flutter or MAT?</h4></div>
+      <div class="w-body"></div>
+    </div>
+  </section>
+
+    <section class="sec" id="atrial-flutter">
+    <h2>Atrial Flutter</h2>
+    <p>Initial management of atrial flutter is similar to that for atrial fibrillation, discussed in more detail in Chap. 258.</p>
+    <p><b>Management runs in four steps.</b></p>
+    <ol class="steps">
+      <li><b>1. Anticoagulate</b>Anticoagulation therapy plays a pivotal role in preventing thromboembolic events in this population and should be determined based on individual thromboembolic risk profiles with the CHA<sub>2</sub>DS<sub>2</sub>-VASc scoring system and bleeding risk assessment. Nonetheless, anticoagulation is crucial before considering conversion to sinus rhythm, unless electrical cardioversion is warranted for hemodynamic instability or severe symptoms.</li>
+      <li><b>2. Rate control</b>Rate control can be achieved with administration of AV nodal–blocking agents. However, achieving optimal rate control in atrial flutter may be more challenging compared to atrial fibrillation.</li>
+      <li><b>3. Rhythm control</b>Once rate control is achieved or the patient is hemodynamically stable, consideration is given to rhythm control strategies for restoring and maintaining sinus rhythm. Antiarrhythmic drug therapy such as sotalol, dofetilide, disopyramide, ibutilide, and amiodarone may be considered, but &gt;70% of patients experience recurrences.</li>
+      <li><b>4. Catheter ablation</b>Therefore, catheter ablation is recognized as first-line therapy due to its high success rate (i.e., &gt;95%), low risk of complications, and low recurrence rates.</li>
+    </ol>
+
+    <div class="stats">
+      <div class="stat"><span class="n">&gt;70%</span><span class="l">of patients on antiarrhythmic drugs experience recurrences</span></div>
+      <div class="stat"><span class="n">&gt;95%</span><span class="l">success rate of catheter ablation (first-line therapy)</span></div>
+      <div class="stat"><span class="n">Up to half</span><span class="l">of patients after cavotricuspid isthmus ablation go on to develop atrial arrhythmias</span></div>
+    </div>
+    <div class="reveal" data-q="Antiarrhythmic drugs are available. Why does the book still call catheter ablation first-line?">
+      <p>More than 70% of patients on antiarrhythmic drug therapy experience recurrences, whereas ablation has a high success rate (&gt;95%), low risk of complications and low recurrence rates.</p>
+    </div>
+
+    <aside class="callout evidence"><p class="callout-title">After ablation: atrial fibrillation often follows</p><p>However, up to half of the patients undergoing cavotricuspid isthmus ablation go on to develop atrial arrhythmias, with atrial fibrillation being the most common among them. While prophylactic cavotricuspid isthmus ablation may not be beneficial in patients with atrial fibrillation, a recent study suggested that treating atrial flutter with pulmonary vein isolation as first-line therapy can prevent recurrent atrial flutter, in addition to reducing the risk of new-onset atrial fibrillation.</p></aside>
+    <div class="widget" id="w-next">
+      <div class="w-head"><span class="w-badge">Decide</span><h4>Choose the next step</h4></div>
+      <div class="w-body"></div>
+    </div>
+    <figure class="fig" id="fig-257-4">
+      <img src="../assets/img/ch257/fig257-4.png" alt="A management flowchart starting from Typical Atrial Flutter and branching into Anticoagulation, Rate control, and Rhythm control pathways, with boxes for antiarrhythmic drugs, cardioversion, catheter ablation (CTI or PVI), and anticoagulation decisions after ablation according to the presence of known AF and the thromboembolic risk profile." width="1437" height="966">
+      <figcaption><b>Figure 257-4</b> Approach to the patient with atrial flutter. AAD, antiarrhythmic drug; AF, atrial fibrillation; AFL, atrial flutter; CTI, cavotricuspid isthmus; PVI, pulmonary vein isolation; TE, thromboembolic event. (Modified from JA Joglar et al: 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation. 149:e1, 2024.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Read from the top: typical atrial flutter splits into three parallel tracks, anticoagulation, rate control and rhythm control. In the rate-control track the boxes list amiodarone, beta blocker, calcium channel blocker and digoxin, followed by "Poor response". In the rhythm-control track, antiarrhythmic drugs carry &gt;70% chances of failure, cardioversion is for hemodynamically unstable patients or severe symptoms, and catheter ablation (CTI or PVI) is first-line with a high success rate. The bottom-left branch decides on anticoagulation after a successful typical AFL ablation: known AF follows the same risk profile as AF; no known AF with a high-risk TE profile means considering anticoagulation if there are high-risk features for development of AF (2b); a low-risk TE profile means monitoring off anticoagulation.</p></aside>
+    </figure>
+    <p>In summary, the management of atrial flutter involves a stepwise approach beginning with anticoagulation for thromboembolic prevention, followed by rate control to manage symptoms and hemodynamic stability and, more importantly, rhythm control to maintain sinus rhythm. Catheter ablation is increasingly favored as the first-line therapy for achieving long-term rhythm control and improving quality of life in these patients. More importantly, additional studies are needed to substantiate a more effective ablation strategy aimed at preventing the recurrence of atrial flutter and reducing the incidence of new-onset atrial fibrillation episodes. Lastly, postablation anticoagulation remains a subject of controversy, contingent upon the likelihood of developing atrial fibrillation (Fig. 257-4).</p>
+    <div class="reveal" data-q="Why is postablation anticoagulation controversial?">
+      <p>It is contingent upon the likelihood of developing atrial fibrillation. Up to half of patients after cavotricuspid isthmus ablation go on to develop atrial arrhythmias, with atrial fibrillation the most common. In Figure 257-4, a patient with no known AF and a low-risk TE profile is monitored off anticoagulation.</p>
+    </div>
+
+  </section>
+
+    <section class="sec" id="multifocal-atrial-tachycardia">
+    <h2>Multifocal Atrial Tachycardia</h2>
+    <p><b>MAT is an irregular rhythm with three or more P-wave shapes, not a circuit.</b></p>
+    <p>Multifocal AT (MAT) is characterized by a rhythm with at least three distinct P-wave morphologies, with rates typically from 100 to 150 beats/min.</p>
+    <aside class="callout key"><p class="callout-title">MAT versus atrial fibrillation</p><p>Unlike atrial fibrillation, MAT exhibits clear isoelectric intervals between P waves, and the atrial rate tends to be slower.</p></aside>
+    <p>The underlying mechanism is often attributed to triggered automaticity originating from multiple atrial foci. This condition is commonly observed in patients with chronic pulmonary disease and acute illnesses (Fig. 257-5).</p>
+    <figure class="fig" id="fig-257-5">
+      <img src="../assets/img/ch257/fig257-5.png" alt="A single-lead rhythm strip on ECG paper showing an irregular narrow-complex tachycardia, with three downward arrows marking P waves of differing morphology before the QRS complexes." width="1420" height="334">
+      <figcaption><b>Figure 257-5</b> Multifocal atrial tachycardia. Rhythm strip obtained from a patient with severe pulmonary disease during an acute illness. Note the irregularity of the rhythm but with distinct P waves. Arrows note three distinct P-wave morphologies.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Look for three things: an irregular rhythm, a distinct P wave before each QRS, and P waves that do not look alike. The three arrows mark three different P-wave morphologies.</p></aside>
+    </figure>
+    <div class="reveal" data-q="How do you tell MAT from atrial fibrillation on a rhythm strip, since both are irregular?">
+      <p>MAT has distinct P waves with clear isoelectric intervals between them, at least three P-wave morphologies, and a slower atrial rate (typically 100 to 150 beats/min).</p>
+    </div>
+
+    <h3 id="mat-therapy">Therapy for MAT</h3>
+    <div class="cards two">
+      <div class="card"><span class="tag">First</span><h4>Treat the cause</h4><p>Therapy for MAT is directed at treating the underlying disease and correcting any metabolic abnormalities.</p></div>
+      <div class="card"><span class="tag">Avoid</span><h4>Cardioversion</h4><p>Electrical cardioversion is ineffective.</p></div>
+      <div class="card"><span class="tag">Rate</span><h4>Calcium channel blockers</h4><p>Calcium channel blockers such as verapamil or diltiazem may be used to slow the atrial and ventricular rate.</p></div>
+      <div class="card"><span class="tag">Caution</span><h4>Beta-blockers</h4><p>Patients with severe pulmonary disease often do not tolerate beta-blocker therapy well.</p></div>
+      <div class="card"><span class="tag">Limited</span><h4>Amiodarone</h4><p>MAT may respond to amiodarone, but long-term therapy with this agent is usually avoided due to its potential toxicities, particularly pulmonary fibrosis.</p></div>
+      <div class="card"><span class="tag">Risk</span><h4>Thromboembolism</h4><p>The associated risk of thromboembolism in MAT remains unclear but is not considered to be the same as atrial fibrillation or atrial flutter.</p></div>
+    </div>
+    <div class="reveal" data-q="A patient with severe COPD and MAT is breathless and the rate is fast. Which rate-slowing drug class would you reach for, and which would you avoid?">
+      <p>Calcium channel blockers such as verapamil or diltiazem may be used to slow the atrial and ventricular rate. Patients with severe pulmonary disease often do not tolerate beta-blocker therapy well. Electrical cardioversion is ineffective.</p>
+    </div>
+
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Common Atrial Flutter and Macroreentrant and Multifocal Atrial Tachycardias">
+      [
+  {
+    "q": "What circuit produces common (typical) right atrial flutter?",
+    "a": "A wavefront encircling the tricuspid valve annulus, bounded anteriorly by the annulus and posteriorly by the inferior vena cava and the Eustachian ridge."
+  },
+  {
+    "q": "What is the sub-Eustachian isthmus also called, and why does it matter?",
+    "a": "The cavotricuspid isthmus, between the inferior vena cava and the tricuspid annulus. The wavefront passes through it, so catheter ablation there can interrupt the circuit."
+  },
+  {
+    "q": "Why is common flutter also called cavotricuspid isthmus-dependent atrial flutter?",
+    "a": "Its circuit depends on conduction through the cavotricuspid isthmus."
+  },
+  {
+    "q": "What ECG pattern does counterclockwise typical flutter produce?",
+    "a": "Negative sawtooth flutter waves in leads II, III and aVF and positive P waves in lead V<sub>1</sub>."
+  },
+  {
+    "q": "What is reverse typical atrial flutter?",
+    "a": "Clockwise rotation of the same circuit, which produces the opposite P-wave vector in those leads."
+  },
+  {
+    "q": "What is the typical atrial rate in flutter, and when may it be slower?",
+    "a": "240–300 beats/min; it may be slower in the presence of atrial disease or antiarrhythmic drugs."
+  },
+  {
+    "q": "What ventricular rate does 2:1 AV block give in flutter?",
+    "a": "A regular tachycardia at 140–150 beats/min, with flutter waves that may be hard to discern from the T wave."
+  },
+  {
+    "q": "How do you expose flutter waves hidden in a 2:1 block?",
+    "a": "Maneuvers that increase AV nodal block. AV nodal disease or AV nodal–blocking agents raise the conduction ratio and make flutter waves more obvious."
+  },
+  {
+    "q": "Which antiarrhythmic drugs in AF patients may cause flutter to appear instead of AF?",
+    "a": "Flecainide, propafenone and amiodarone: they slow atrial conduction velocity and can promote reentry, as well as suppressing ectopic atrial triggers."
+  },
+  {
+    "q": "What defines atypical (non-CTI-dependent) atrial flutter?",
+    "a": "Macroreentrant AT not dependent on conduction through the cavotricuspid isthmus; it can occur in either atrium and is almost universally associated with atrial scar."
+  },
+  {
+    "q": "When does right atrial atypical flutter often occur?",
+    "a": "After cardiac surgery in which an atriotomy was performed in the right atrium."
+  },
+  {
+    "q": "When are left atrial and perimitral flutter commonly seen?",
+    "a": "After extensive left atrial ablation for atrial fibrillation or mitral valve surgery."
+  },
+  {
+    "q": "How is the mechanism of atypical flutter usually confirmed?",
+    "a": "Only by an electrophysiology study; it can be difficult to distinguish from focal AT."
+  },
+  {
+    "q": "Which score guides anticoagulation in atrial flutter, and when is anticoagulation crucial?",
+    "a": "CHA<sub>2</sub>DS<sub>2</sub>-VASc with bleeding risk assessment. It is crucial before conversion to sinus rhythm, unless cardioversion is needed for hemodynamic instability or severe symptoms."
+  },
+  {
+    "q": "Why is catheter ablation first-line in atrial flutter?",
+    "a": "&gt;95% success rate, low risk of complications and low recurrence rates, whereas &gt;70% of patients on antiarrhythmic drugs have recurrences."
+  },
+  {
+    "q": "What happens in up to half of patients after cavotricuspid isthmus ablation?",
+    "a": "They go on to develop atrial arrhythmias, atrial fibrillation being the most common."
+  },
+  {
+    "q": "What did a recent study suggest about pulmonary vein isolation in flutter?",
+    "a": "PVI as first-line therapy can prevent recurrent atrial flutter and reduce the risk of new-onset atrial fibrillation; prophylactic CTI ablation may not benefit patients with AF."
+  },
+  {
+    "q": "What defines multifocal atrial tachycardia (MAT)?",
+    "a": "At least three distinct P-wave morphologies, rate typically 100 to 150 beats/min, with clear isoelectric intervals between P waves."
+  },
+  {
+    "q": "In which patients is MAT commonly seen, and what is its mechanism?",
+    "a": "Chronic pulmonary disease and acute illness; triggered automaticity from multiple atrial foci."
+  },
+  {
+    "q": "How is MAT treated?",
+    "a": "Treat the underlying disease and correct metabolic abnormalities; verapamil or diltiazem may slow the rate; electrical cardioversion is ineffective."
+  },
+  {
+    "q": "Why are beta-blockers and long-term amiodarone problematic in MAT?",
+    "a": "Severe pulmonary disease often does not tolerate beta-blockers well; amiodarone may work, but long-term use is usually avoided because of toxicities, particularly pulmonary fibrosis."
+  }
+]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Common Atrial Flutter and Macroreentrant and Multifocal Atrial Tachycardias">
+[
+  {
+    "q": "A patient has negative sawtooth waves in II, III and aVF and positive P waves in V<sub>1</sub>. Which circuit is most likely?",
+    "options": [
+      "Clockwise rotation around the mitral annulus",
+      "Counterclockwise rotation around the tricuspid annulus",
+      "Reentry around a right atrial atriotomy scar",
+      "Triggered automaticity from multiple atrial foci"
+    ],
+    "answer": 1,
+    "explain": "This is counterclockwise typical (cavotricuspid isthmus-dependent) flutter. Clockwise rotation would give the opposite P-wave vector (reverse typical), and scar-related or mitral circuits are atypical with different P-wave morphologies."
+  },
+  {
+    "q": "A stable patient has a regular tachycardia at 150 beats/min and no clear P waves. What is the best way to confirm atrial flutter?",
+    "options": [
+      "Electrical cardioversion without anticoagulation",
+      "Start long-term amiodarone",
+      "Wait for the rhythm to become irregular",
+      "A maneuver that increases AV nodal block to expose flutter waves"
+    ],
+    "answer": 3,
+    "explain": "At 2:1 block flutter waves can hide in the T wave; increasing AV nodal block typically exposes them. Cardioversion is not a diagnostic step and is only urgent if unstable; amiodarone and waiting do not make the diagnosis."
+  },
+  {
+    "q": "The atrial flutter rate is 300 beats/min with 4:1 conduction. The ventricular rate is:",
+    "options": [
+      "150 beats/min",
+      "100 beats/min",
+      "75 beats/min",
+      "60 beats/min"
+    ],
+    "answer": 2,
+    "explain": "300 ÷ 4 = 75 beats/min. 150 is the 2:1 answer. A higher conduction ratio also makes flutter waves more obvious, as in the 4:1 tracing of Figure 257-1."
+  },
+  {
+    "q": "A hemodynamically unstable patient has atrial flutter. What should be done?",
+    "options": [
+      "Electrical cardioversion",
+      "Delay conversion until anticoagulation has been established",
+      "Start sotalol",
+      "Schedule elective cavotricuspid isthmus ablation"
+    ],
+    "answer": 0,
+    "explain": "Anticoagulation is crucial before conversion unless electrical cardioversion is warranted for hemodynamic instability or severe symptoms. Waiting is wrong in an unstable patient; drugs and elective ablation are not the emergency answer."
+  },
+  {
+    "q": "A patient with stable typical flutter is rate-controlled and wants to maintain sinus rhythm. Which is the best option?",
+    "options": [
+      "Antiarrhythmic drug alone, because ablation is reserved for failures",
+      "Catheter ablation as first-line therapy",
+      "No rhythm control, as recurrence is rare",
+      "Prophylactic cavotricuspid isthmus ablation only"
+    ],
+    "answer": 1,
+    "explain": "Ablation is first-line (&gt;95% success, low complications, low recurrence), whereas &gt;70% of patients on antiarrhythmic drugs have recurrences. The other options misstate the book’s reasoning."
+  },
+  {
+    "q": "Which statement about atypical flutter is correct?",
+    "options": [
+      "It depends on the cavotricuspid isthmus",
+      "It is rarely related to atrial scar",
+      "Left atrial flutter is commonly seen after extensive left atrial ablation or mitral valve surgery",
+      "It is always distinguishable from focal AT on the surface ECG"
+    ],
+    "answer": 2,
+    "explain": "Atypical flutters avoid the isthmus, are almost universally associated with atrial scar, and are commonly left atrial after LA ablation or mitral surgery. They can be hard to distinguish from focal AT, so an electrophysiology study is usually needed."
+  },
+  {
+    "q": "A man with AF is started on flecainide and later presents with atrial flutter. The most likely explanation is that the drug:",
+    "options": [
+      "Increases atrial conduction velocity",
+      "Causes pulmonary fibrosis",
+      "Converts AF into MAT",
+      "Slows atrial conduction velocity and can promote reentry"
+    ],
+    "answer": 3,
+    "explain": "Flecainide, propafenone and amiodarone slow atrial conduction velocity and can promote reentry, in addition to suppressing ectopic atrial triggers, so flutter may appear instead of AF."
+  },
+  {
+    "q": "An irregular tachycardia at 120 beats/min shows distinct P waves with three different morphologies and isoelectric intervals, in a patient with severe COPD during an acute illness. Which is the best approach?",
+    "options": [
+      "Synchronized electrical cardioversion",
+      "Beta-blocker for rate control",
+      "Treat the underlying disease and correct metabolic abnormalities; verapamil or diltiazem if the rate must be slowed",
+      "Long-term amiodarone"
+    ],
+    "answer": 2,
+    "explain": "This is MAT. Cardioversion is ineffective, severe pulmonary disease often does not tolerate beta-blockers, and long-term amiodarone is usually avoided because of toxicities such as pulmonary fibrosis."
+  },
+  {
+    "q": "After successful cavotricuspid isthmus ablation, the decision on anticoagulation:",
+    "options": [
+      "Remains controversial, contingent on the likelihood of developing atrial fibrillation",
+      "Is settled: always stop",
+      "Is settled: always continue for life",
+      "Does not depend on CHA<sub>2</sub>DS<sub>2</sub>-VASc"
+    ],
+    "answer": 0,
+    "explain": "The book states postablation anticoagulation remains controversial and contingent on the likelihood of developing AF, since up to half of patients go on to develop atrial arrhythmias."
+  }
+]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

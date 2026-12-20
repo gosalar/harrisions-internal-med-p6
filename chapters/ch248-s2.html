@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en" data-part="6">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 248 · PATIENT SAFETY CONSIDERATIONS — Harrison’s 22e · Part 6</title>
+<meta name="description" content="Radiation, contrast and device safety in cardiac imaging, and how to choose stress echocardiography, SPECT, PET, cardiac CT or CMR for coronary artery disease and chest pain.">
+<meta name="theme-color" content="#f3ede1">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch248-s2.js"></script>
+<style>
+#w-radiation .rd-row{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;width:100%;margin:0 0 8px;padding:10px 12px;text-align:left;background:var(--surface);color:var(--ink);border:1px solid var(--line-strong);border-radius:8px;font:inherit;cursor:pointer}
+#w-radiation .rd-row[aria-pressed="true"]{border-color:var(--green);background:var(--surface-2)}
+#w-radiation .rd-name{color:var(--ink);overflow-wrap:anywhere}
+#w-radiation .rd-name b{color:var(--ink);white-space:nowrap}
+#w-radiation .rd-state{color:var(--muted);font-size:.9rem}
+#w-radiation .rd-row[aria-pressed="true"] .rd-state{color:var(--green)}
+#w-radiation .rd-track{position:relative;display:block;height:10px;background:var(--surface-3);border-radius:5px}
+#w-radiation .rd-fill{position:absolute;top:0;bottom:0;background:var(--accent);border-radius:5px;min-width:4px}
+#w-radiation .rd-nat{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--gold)}
+</style>
+</head>
+<body data-ch="248" data-section="ch248-s2" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="248">
+    <p class="eyebrow">Part 6 · Chapter 248 · Page 2 of 3</p>
+    <h1>PATIENT SAFETY CONSIDERATIONS</h1>
+    <p class="authors">Noninvasive Cardiac Imaging - Echocardiography Nuclear Cardiology and Magnetic Resonance- · Marcelo F. DiCarli, Raymond Y. Kwong, Scott D. Solomon</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~40 min</span>
+      <span class="chip">10 figures</span>
+      <span class="chip">1 tables</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">Before you order a cardiac scan you weigh its risks (radiation, contrast, an implanted device) against what the result will change. This page then teaches which test to pick for suspected CAD, known CAD and chest pain in the emergency department.</p>
+    <div class="hero-trace" aria-hidden="true">
+      <svg viewBox="0 0 1200 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+        <path d="M0 44 H70 l8-9 9 9 H150 l6 2 5-24 9 52 7-40 5 10 H330 l8-10 9 10 H430 l6 2 5-24 9 52 7-40 5 10 H620 l8-10 9 10 H720 l6 2 5-24 9 52 7-40 5 10 H920 l8-10 9 10 H1020 l6 2 5-24 9 52 7-40 5 10 H1200"/>
+      </svg>
+    </div>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Compare the effective doses of SPECT, PET, coronary CTA, invasive angiography and natural background, and apply the ALARA principle.</li>
+    <li>Choose the right precautions for iodinated, gadolinium-based and echocardiographic contrast agents, including the risk of nephrogenic systemic fibrosis.</li>
+    <li>Decide when CMR can be done in a patient with a pacemaker or defibrillator.</li>
+    <li>Use pretest probability, sensitivity and specificity (Table 248-3) to judge what a test result means for CAD.</li>
+    <li>Match imaging findings (reversible or fixed defect, LGE pattern, calcium score, FFR<sub>CT</sub>, coronary flow reserve) to their meaning.</li>
+    <li>Choose a first test for patients without known CAD, with known CAD, and with chest pain in the emergency department.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>Every cardiac imaging test carries a risk (radiation, contrast, device interaction), so order a test only when the result is likely to change management.</li>
+      <li>Newer CT technology has cut radiation dose, and group II gadolinium agents have a near-zero NSF incidence; the main contrast risks sit in a GFR &lt;60 mL/min (iodinated agents) and in older group I gadolinium agents (NSF).</li>
+      <li>A test result moves the pretest probability to a posttest probability; the first test&rsquo;s posttest probability is the pretest probability of the second.</li>
+      <li>Each modality has its own strengths and blind spots: stress echo and SPECT/PET find ischemia, coronary CTA excludes CAD, CMR separates ischemia from scar.</li>
+      <li>In patients without known CAD, start with exercise testing if the ECG is normal and they can exercise; use imaging when they cannot, the ECG is abnormal, or likelihood is intermediate-high.</li>
+      <li>In known CAD, stress imaging is preferred; in the emergency department the goal is to exclude ACS, and many patients need no specialised imaging.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="patient-safety-considerations">
+    <h2>Patient Safety Considerations</h2>
+    <aside class="callout key"><p class="callout-title">Key point</p><p>Cardiac imaging is never free of risk: CT and radionuclide tests use ionizing radiation, contrast agents can harm the kidney or provoke reactions, and CMR needs care around implanted devices. Weigh each against what the test will change.</p></aside>
+    <h3>RADIATION EXPOSURE</h3>
+    <p><strong>The point:</strong> doses differ widely between tests and even between protocols for the same test, so know the ranges below.</p>
+    <p>Both cardiac CT and radionuclide imaging expose patients to ionizing radiation. Several recent publications have raised concern regarding the potential harmful effects of ionizing radiation associated with cardiac imaging. The effective dose is a measure used to estimate the biologic effects of radiation and is expressed in millisieverts (mSv). However, measuring the radiation effective dose associated with diagnostic imaging is complex and imprecise and often results in varying estimates, even among experts. The effective dose from a typical myocardial perfusion SPECT scan ranges between ~4 and 11 mSv, depending on the protocol and type of scanner used. The effective dose from a typical myocardial perfusion PET scan is lower, ~2.0–4 mSv. Radiation exposure associated with cardiac CT is variable and, as with radionuclide imaging, also depends on the imaging protocol and scanner used. Although historic radiation doses with cardiac CT have been quite high, the introduction of newer technologies (e.g., x-ray tube modulation, prospective ECG gating) has resulted in a significant dose reduction. The current average radiation dose for a coronary CTA ranges from 3 to 15 mSv and, in selected cases, can be as low as 1 mSv. Imaging laboratories follow the ALARA (as low as reasonably achievable) principle when balancing the clinical need and imaging approach. By comparison, the average dose for invasive coronary angiography is ~7 mSv, whereas exposure to radiation from natural sources in the United States amounts to ~3 mSv annually.</p>
+
+    <div class="widget" id="w-radiation">
+      <div class="w-head"><span class="w-badge">Interactive</span><h4>Radiation budget: add up the tests</h4></div>
+      <div class="w-body"></div>
+    </div>
+
+    <p>The risk of a fatal malignancy from medical imaging–related radiation is difficult to estimate precisely but is likely small and difficult to discern from the background risk of natural malignancies. The small but potential radiation risks from imaging mandate an assessment of the risk-versus-benefit ratio in the individual patient. In this context, one must also consider the risks of missing important diagnostic information by not performing a test (which could potentially influence near-term management and outcomes) for a theoretical concern of a small long-term risk of malignancy. Before ordering any test, especially one associated with ionizing radiation, we must ensure the appropriateness of the study and that the potential benefits outweigh the risks. The likelihood that the study being considered will affect the patient’s clinical management should be addressed before testing is performed. It is also important that “routine” follow-up scans in asymptomatic individuals be avoided.</p>
+
+    <div class="reveal" data-q="Your patient is asymptomatic and asks for a repeat cardiac CT every year &ldquo;to be safe&rdquo;. What does the book say, and what is the opposite error to avoid?">
+      <p>Avoid &ldquo;routine&rdquo; follow-up scans in asymptomatic individuals, and before any test with ionizing radiation ask whether it is appropriate and whether it will affect management. The opposite error is to skip a test that could change near-term management and outcomes because of a theoretical concern about a small long-term risk of malignancy.</p>
+    </div>
+
+    <h3>CONTRAST AGENTS</h3>
+    <p><strong>The point:</strong> each contrast family has its own risk and its own precaution.</p>
+    <p>Contrast agents are commonly used in cardiac CT, CMR, and echocardiography. Although their use significantly enhances the diagnostic information of each of these tests, there are also potential risks from the administration of contrast agents that should be considered.</p>
+    <div class="tabs">
+    <div class="tab" data-label="Iodinated (cardiac CT)">
+    <p>The risk of adverse reactions from iodinated contrast agents used in cardiac CT is well established. The precise pathogenesis of contrast reactions following intravascular administration of iodinated contrast media is not known. The overall incidence of contrast reactions is 0.4–3% with nonionic formulations and higher for ionic formulations. Most contrast adverse reactions are mild and self-limiting. The risk of contrast-induced nephropathy (CIN) in patients with relatively normal renal function (estimated glomerular filtration rate [eGFR] &gt;60 mL/min) is low. In most patients, CIN is self-limited, and renal function usually returns to baseline within 7–10 days, without progressing to chronic renal failure. However, this risk increases in patients with GFR &lt;60 mL/min, especially older diabetic subjects. In such patients, appropriate screening and pre- and postscan hydration are necessary.</p>
+    </div>
+    <div class="tab" data-label="Gadolinium (CMR)">
+    <p>The use of gadolinium-based contrast agents (GBCAs) improves CMR imaging by enhancing myocardial tissue contrast or delineating cardiac or vascular structures. All GBCAs are chelated to render the compounds nontoxic and facilitate renal excretion. Mild reactions from GBCAs, such as skin itchiness or redness, occur in ~1% of patients, but severe or anaphylactic reactions are very rare at approximately one in 200,000 patients. Older generation (group I) linear-structured GBCAs have been associated with a rare but serious condition known as nephrogenic systemic fibrosis (NSF), which is an interstitial inflammatory reaction manifested as fibrosis of tissues or internal organs and even death. Risk factors to developing NSF include high-dose use of group I GBCA in presence of severe renal dysfunction (eGFR &lt;30 mL/min per 1.73 m²), need for hemodialysis, an eGFR &lt;15 mL/min per 1.73 m², acute renal deterioration, and concurrent proinflammatory/systemic illnesses. Newer generation (group II) macrocyclic-structured GBCAs have an excellent safety profile across all patients with chronic kidney dysfunction and indeed are now the standard GBCA of choice in most MRI centers. The American College of Radiology considers using group II agents as safe in patients with severe renal dysfunction or on dialysis. For patients with a clinical indication for MRI, checking the serum eGFR level is no longer recommended before the use of group II GBCA. With the widespread use of group II GBCA, routine pretest screening, and weight-based dosing, a near-zero incidence of NSF has been reported in the past decade.</p>
+    </div>
+    <div class="tab" data-label="Echocardiography">
+    <p>Contrast agents can also be used in echocardiography. Injected agitated saline is used routinely to assess cardiac shunts, because these “bubbles” are too large to traverse the pulmonary circulation. After saline injection, the presence of bubbles in the left side of the heart is indicative of shunt, although the location can sometimes be difficult to determine. The current U.S. Food and Drug Administration (FDA)-approved use of echocardiographic contrast agents is for opacification of left-sided chambers and to improve delineation of left ventricular endocardial border in patients with suboptimal echocardiograms. These agents are either albumin- or lipid-based microspheres filled with inert gases, typically perfluorocarbons. They are considered extremely safe, although they have, in extremely rare instances, been associated with allergic reactions and neurologic events.</p>
+    </div>
+    </div>
+
+    <div class="widget" id="w-contrast">
+      <div class="w-head"><span class="w-badge">Sorter</span><h4>Which contrast agent is this?</h4></div>
+      <div class="w-body"></div>
+    </div>
+
+    <div class="reveal" data-q="A patient with severe renal dysfunction needs CMR with gadolinium. Does the book say to withhold it, and what must you check first?">
+      <p>Not necessarily. Group II (macrocyclic) GBCAs have an excellent safety profile across all patients with chronic kidney dysfunction and are now the standard choice in most MRI centers; the American College of Radiology considers them safe in severe renal dysfunction or dialysis. For a patient with a clinical indication for MRI, checking the serum eGFR is no longer recommended before a group II agent. The risk was with older group I linear agents (NSF), and with routine pretest screening and weight-based dosing a near-zero incidence of NSF has been reported in the past decade.</p>
+    </div>
+
+    <figure class="fig" id="fig-248-8">
+      <img src="../assets/img/ch248/fig248-8.png" alt="Four columns headed Normal, Mild Dysfunction (Impaired Relaxation), Moderate Dysfunction (Pseudo-Normal) and Severe Dysfunction (Restrictive Pattern). Each shows an ECG strip, the printed E/A ratio (&gt;1, &lt;1, &gt;1, &gt;1.5), a schematic of E and A waves, the printed deceleration time (&lt;220, &gt;220, 150–200, &lt;150) and a grey-scale pulsed-wave Doppler recording with a velocity scale in m/s." width="803" height="876">
+      <figcaption><b>Figure 248-8</b> Mitral inflow Doppler waveforms in diastolic dysfunction. Left ventricle diastolic filling patterns (normal, impaired relaxation, pseudonormal, and restrictive filling). See text for details. ECG, electrocardiogram; LV, left ventricle; PW, pulsed wave. (Modified from CY Ho, BE Bulwer: Echocardiographic assessment of diastolic function, in Essential Echocardiography. A Practical Handbook with DVD. CY Ho, BE Bulwer (eds). Totowa, NJ: Humana Press; 2007, p 124.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Read the four columns left to right as worsening diastolic function: normal, impaired relaxation (mild), pseudonormal (moderate) and restrictive (severe). Each column labels an E wave and an A wave. The printed E/A ratio is &gt;1, &lt;1, &gt;1, &gt;1.5 and the deceleration time (DT) is &lt;220, &gt;220, 150–200 and &lt;150 respectively.</p></aside>
+    </figure>
+    <h3>SAFETY CONSIDERATIONS OF CMR IN PATIENTS WITH PACEMAKERS AND DEFIBRILLATORS</h3>
+    <p><strong>The point:</strong> an implanted device is no longer an automatic bar to CMR, but the conditions differ for MRI-conditional and legacy devices.</p>
+    <p>There are now numerous FDA-approved MRI-conditional internal cardiac defibrillators and pacemakers that are safe to undergo an MRI study up to 3T, under well-defined scanning conditions in experienced centers. For non–FDA-approved cardiac devices (legacy devices), collective evidence has also indicated that MRI studies can be safely performed at 1.5T under normal operational settings, in absence of fractured, epicardial, or abandoned leads, and when an experienced staff is available to interrogate the cardiac device before and after MRI study. The Centers for Medicare and Medicaid Services have approved and expanded coverage of MRI studies in patients with an implanted legacy device since April 2018.</p>
+
+    <div class="widget" id="w-device">
+      <div class="w-head"><span class="w-badge">Checklist</span><h4>Can this patient go into the CMR scanner?</h4></div>
+      <div class="w-body"></div>
+    </div>
+
+    <div class="reveal" data-q="A patient has a legacy (non–FDA-approved) pacemaker with an abandoned lead from an earlier system. Can CMR be done under the book&rsquo;s conditions?">
+      <p>No, not under those conditions. For legacy devices the collective evidence supports MRI at 1.5T under normal operational settings only in the absence of fractured, epicardial or abandoned leads, and when experienced staff can interrogate the device before and after the study.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="patient-centered-applications-of-cardiac">
+    <h2>Patient-centered Applications of Cardiac Imaging</h2>
+    <h3>CORONARY ARTERY DISEASE</h3>
+    <p><strong>The point:</strong> an imaging result only means something against the patient&rsquo;s pretest probability.</p>
+    <p>The basis for the diagnostic application of imaging tests in patients with known or suspected CAD should be viewed considering the pretest probability of disease as well as the specific characteristics of imaging tests (i.e., sensitivity and specificity). In symptomatic patients, the prevalence or pretest probability of CAD differs based on the type of symptom (typical angina, atypical angina, noncardiac chest pain), as well as on age, gender, and coronary risk factors. In an individual patient, the results of the initial test inform the posttest likelihood of CAD. In patients undergoing sequential testing (e.g., ECG treadmill testing followed by stress imaging), the posttest probability of disease after the first test becomes the pretest likelihood of disease for the second test. Regardless of the sequence, the expectation is that a test will provide sufficient information to confirm or exclude the diagnosis of CAD and that such information will allow accurate risk stratification to be able to guide management decisions.</p>
+
+    <div class="widget" id="w-bayes">
+      <div class="w-head"><span class="w-badge">Calculator</span><h4>From pretest to posttest probability</h4></div>
+      <div class="w-body"></div>
+    </div>
+
+    <p>Table 248-3 summarizes the relative diagnostic accuracies of cardiac imaging modalities for the diagnosis of CAD. It is important to highlight that most studies included in meta-analyses of the diagnostic accuracy of cardiac imaging modalities for the diagnosis of CAD were retrospective, small, single-center studies, comprising predominantly male patients with a high prevalence of CAD (&gt;50–60%). Multicenter studies assessing the performance of individual modalities or comparing different modalities have consistently resulted in more modest diagnostic accuracies, tracking more closely with how these tests perform in clinical practice.</p>
+    <div class="reveal" data-q="Table 248-3 shows high sensitivities and specificities. Why should you expect lower accuracy in your own clinic?">
+      <p>Most studies in the meta-analyses were retrospective, small, single-center studies of predominantly male patients with a high prevalence of CAD (&gt;50–60%). Multicenter studies assessing individual modalities or comparing them have consistently found more modest diagnostic accuracies, tracking more closely with how these tests perform in clinical practice.</p>
+    </div>
+
+    <h4>Stress Echocardiography</h4>
+    <p><strong>The point:</strong> stress echo reads ischemia as new wall motion abnormality; it is cheap and radiation-free but operator dependent.</p>
+    <p>The hallmark of myocardial ischemia during stress echocardiography is the development of new regional wall motion abnormalities and reduced systolic wall thickening (Video 248-3). Stress echocardiography can be performed in conjunction with exercise or dobutamine stress. Stress echocardiography is best at identifying inducible wall motion abnormalities in previously normally contracting segments. In a patient with wall motion abnormalities at rest, the specificity of stress echocardiography is reduced, and worsening regional function of a previously abnormal segment might reflect worsening contractile function in the setting of increased wall stress rather than new evidence of inducible ischemia.</p>
+    <div class="compare">
+    <div><h4>Advantages</h4>
+    <p>The advantages of stress echocardiography over other stress imaging techniques include its relatively good diagnostic accuracy, widespread availability, no use of ionizing radiation, and relatively low cost.</p></div>
+    <div><h4>Limitations</h4>
+    <p>Limitations of stress echocardiography include (1) the technical challenges associated with image acquisition at peak exercise because of exertional hyperpnea and cardiac excursion, (2) the fact that rapid recovery of wall motion abnormalities can be seen with mild ischemia (especially with one-vessel disease, which limits sensitivity), (3) difficulty detecting residual ischemia within an infarcted territory because of resting wall motion abnormality, (4) high operator dependence for acquisition of echocardiographic data and analysis of images, and (5) the fact that good-quality complete images viewing all myocardial segments occurs in only 85% of patients.</p></div>
+    </div>
+    <p>Newer techniques including second harmonic imaging and the use of intravenous contrast agents improve image quality, but their effect on diagnostic accuracy has not been well documented.</p>
+
+    <div class="reveal" data-q="A patient with one-vessel disease and only mild ischemia has a normal stress echo. Which limitation explains the miss, and which direction does it push accuracy?">
+      <p>Rapid recovery of wall motion abnormalities can be seen with mild ischemia, especially in one-vessel disease, so the abnormality may be gone by the time images are acquired. This limits sensitivity (it produces false negatives).</p>
+    </div>
+    <div class="table-block" id="table-248-3">
+      <p class="table-cap"><span class="t-label">Table 248-3</span><span class="t-title">Comparative Diagnostic Accuracy of Cardiac Imaging Approaches to Coronary Artery Disease</span></p>
+      <table class="data">
+      <thead>
+      <tr><th>IMAGING MODALITY</th><th>PUBLISHED DATA</th><th>SENSITIVITY</th><th>SPECIFICITY</th></tr>
+      </thead>
+      <tbody>
+      <tr><td>Exercise echocardiography</td><td>15 studies (n = 1849 patients)</td><td>84%</td><td>82%</td></tr>
+      <tr><td>Dobutamine echocardiography</td><td>28 studies (n = 2246 patients)</td><td>80%</td><td>84%</td></tr>
+      <tr><td>SPECT MPI</td><td>113 studies (n = 11,212 patients)</td><td>88%</td><td>76%</td></tr>
+      <tr><td>Myocardial perfusion PET</td><td>9 studies (n = 650 patients)</td><td>93%</td><td>81%</td></tr>
+      <tr><td>CMR perfusion</td><td>37 studies (n = 2841 patients)</td><td>91%</td><td>81%</td></tr>
+      <tr><td>CMR wall motion</td><td>14 studies (n = 754 patients)</td><td>83%</td><td>86%</td></tr>
+      <tr><td>Coronary CTA</td><td>18 studies (n = 1286 patients)</td><td>99%</td><td>89%</td></tr>
+      </tbody>
+      </table>
+        <p class="table-note">Labels printed beside this table on the book page (they belong to the perfusion images of Figure 248-9): Stress, Rest, Reversible perfusion defect, Fixed perfusion defect.</p>
+    <p class="table-note">Note: In these studies, the diagnosis of coronary artery disease was based on the presence of a &gt;50% or &gt;70% stenosis on invasive coronary angiography. Abbreviations: CMR, cardiac magnetic resonance; CTA, computed tomography angiography; MPI, myocardial perfusion imaging; PET, positron emission tomography; SPECT, single-photon emission computed tomography.</p>
+    </div>
+    <div class="reveal" data-q="Look at Table 248-3: which modality has the highest sensitivity, and what does a high sensitivity let you do with a negative result?">
+      <p>Coronary CTA, at 99% sensitivity (specificity 89%). Such a sensitive test is a very effective way to exclude CAD (high negative predictive value). By contrast, SPECT MPI has the lowest specificity (76%) and PET the highest sensitivity among the perfusion tests (93%).</p>
+    </div>
+
+    <p>As with nuclear perfusion imaging, stress echocardiography is often used for risk stratification in patients with suspected or known CAD. A negative stress echocardiogram is associated with an excellent prognosis, allowing identification of patients at low risk. Conversely, the risk of adverse events increases with the extent and severity of wall motion abnormalities on stress echocardiography.</p>
+    <figure class="fig" id="fig-248-9">
+      <img src="../assets/img/ch248/fig248-9.png" alt="Two groups of perfusion images, headed &quot;Reversible perfusion defect&quot; and &quot;Fixed perfusion defect&quot;, each with paired Stress and Rest rows and three short-axis, three vertical long-axis, and three horizontal long-axis slices; colour maps run from blue/purple to orange. White arrows mark a defect present on stress but filled in at rest (reversible, left group) and a defect present on both stress and rest (fixed, right group)." width="892" height="619">
+      <figcaption><b>Figure 248-9</b> Selected technetium-99m sestamibi myocardial perfusion single-photon emission computed tomography images of two different patients demonstrating a reversible perfusion defect involving the anterior and septal left ventricular wall, reflecting ischemia in the left anterior descending coronary territory (arrows in left panel), and a fixed perfusion defect involving the inferior and inferolateral walls consistent with myocardial scar in the right coronary territory (arrow in right panel).</figcaption>
+    </figure>
+    <h4>Stress Radionuclide Imaging</h4>
+    <p><strong>The point:</strong> a reversible defect is ischemia, a fixed defect is usually scar, and a normal study carries a very low event rate.</p>
+    <p>SPECT myocardial perfusion imaging is the most common form of stress imaging tests for CAD evaluation. The presence of a reversible myocardial perfusion defect is indicative of ischemia (Fig. 248-9, left panel), whereas a fixed perfusion defect generally reflects prior myocardial infarction (Fig. 248-9, right panel). As discussed above, PET has advantages compared to SPECT, but it is not widely available and is more expensive and, thus, considered an emerging technology in clinical practice.</p>
+    <p>Nuclear perfusion imaging is another robust approach to diagnose obstructive CAD, quantify the magnitude of inducible myocardial ischemia, assess the extent of tissue viability, and guide therapeutic management (i.e., selection of patients for revascularization). One of the most valuable clinical applications of radionuclide perfusion imaging is for risk stratification. It is well established that patients with a normal SPECT or PET study exhibit a low rate of major adverse cardiac events of &lt;1% annually. Importantly, the risks of death and myocardial infarction increase linearly with increasing magnitude of perfusion abnormalities, reflecting the extent and severity of CAD.</p>
+
+    <div class="reveal" data-q="What is the annual rate of major adverse cardiac events after a normal SPECT or PET study, and how does risk behave as perfusion abnormality grows?">
+      <p>Patients with a normal SPECT or PET study have a low rate of major adverse cardiac events, &lt;1% annually. The risks of death and myocardial infarction increase linearly with the magnitude of perfusion abnormalities, reflecting the extent and severity of CAD.</p>
+    </div>
+    <p>Despite the widespread use and clinical acceptance of radionuclide imaging in CAD evaluation, a recognized limitation of this approach is that it often uncovers only coronary territories supplied by the most severe stenoses. Consequently, it is relatively insensitive to accurately delineate the extent of obstructive angiographic CAD, especially in the setting of multivessel disease. The use of quantitative myocardial blood flow and coronary flow reserve with PET can help mitigate this limitation. In patients with so-called “balanced” ischemia or diffuse CAD, measurements of coronary flow reserve uncover areas of myocardium at risk that would generally be missed by performing only relative assessments of myocardial perfusion (Fig. 248-10). Conversely, a normal coronary flow reserve is associated with a very high negative predictive value for excluding high-risk angiographic CAD. These measurements of coronary flow reserve also contribute to risk stratification across the spectrum of ischemic changes, including patients with visually normal myocardial perfusion.</p>
+    <figure class="fig" id="fig-248-10">
+      <img src="../assets/img/ch248/fig248-10.png" alt="Left, two coronary angiographic frames labelled LAD, LM, LCX (top) and RCA (bottom), with white arrows at the left main and circumflex stenoses; right, stress and rest rubidium-82 PET slices in three planes labelled Stress and Rest, below which are stress and rest polar maps annotated Ant, Sep, Lat, and Inf." width="1432" height="943">
+      <figcaption><b>Figure 248-10</b> Coronary angiographic (left panel) and rubidium-82 myocardial perfusion positron emission tomography images (right panel) in an 85-year-old female with diabetes presenting with chest pain. The coronary angiogram demonstrates significant stenoses of the left main and circumflex coronary arteries. However, the perfusion images demonstrate only a reversible lateral wall defect. Quantification of stress and rest myocardial blood flow demonstrated a significant, global reduction on coronary flow reserve (estimated at 1.2, normal value &gt;2.0), reflecting extensive myocardium risk that was underestimated by the semiquantitative estimates of myocardial perfusion. LAD, left anterior descending artery; LCX, left circumflex artery; LM, left main artery; RCA, right coronary artery.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Left, the angiogram shows the left main and circumflex stenoses; right, the PET slices and polar maps (Ant, Sep, Lat, Inf) show only a lateral reversible defect. The mismatch is the lesson: relative perfusion underestimated the myocardium at risk, which quantified flow reserve (1.2, normal &gt;2.0) revealed.</p></aside>
+    </figure>
+
+    <aside class="callout case">
+      <p class="callout-title">Case</p>
+      <p>An 85-year-old woman with diabetes presents with chest pain. Coronary angiography shows significant left main and circumflex stenoses, yet rubidium-82 PET perfusion images show only a reversible lateral wall defect. Which measurement uncovers the extent of myocardium at risk?</p>
+      <div class="w-choices" id="case-a-choices" role="group" aria-label="Choose the measurement">
+        <button type="button" data-choice="a">A repeat visual read of the relative perfusion images</button>
+        <button type="button" data-choice="b">Quantitative myocardial blood flow and coronary flow reserve with PET</button>
+        <button type="button" data-choice="c">A resting wall motion assessment with echocardiography</button>
+      </div>
+      <div class="w-feedback" id="case-a-feedback" aria-live="polite" hidden></div>
+    </aside>
+    <h4>HYBRID CT AND NUCLEAR PERFUSION IMAGING</h4>
+    <p><strong>The point:</strong> perfusion shows obstructive disease only; adding the calcium score shows how much atherosclerosis there is.</p>
+    <p>Because many of the newer generation nuclear medicine scanners integrate CT and a gamma camera in the same acquisition gantry, it is now possible to acquire and quantify myocardial scar and ischemia and CAC scoring from a single dual-modality study (SPECT/CT or PET/CT) (Fig. 248-11). The rationale for this integrated approach is predicated on the fact that the perfusion imaging approach is designed to uncover only obstructive atherosclerosis. Conversely, CAC scoring provides a quantitative measure of the anatomic extent of atherosclerosis. This provides an opportunity to improve the conventional models for risk assessment using nuclear imaging alone, especially in patients without known CAD.</p>
+    <figure class="fig" id="fig-248-11">
+      <img src="../assets/img/ch248/fig248-11.png" alt="Left, a stack of stress and rest rubidium-82 PET slices (short axis, vertical long axis, horizontal long axis) with row labels Stress and Rest; right, two noncontrast gated CT axial images labelled aAo, PA, and dAo, with a red arrowhead pointing to calcified coronary plaque and a boxed &quot;Calcium score: 1330&quot;." width="1404" height="620">
+      <figcaption><b>Figure 248-11</b> Stress and rest rubidium-82 myocardial perfusion positron emission tomography (PET) images (left) and noncontrast gated computed tomography (CT) images (right) delineating the extent and severity of coronary artery calcifications obtained with integrated PET/CT imaging. The images demonstrate extensive atherosclerosis (Agatston coronary calcium score = 1330) without flow-limiting disease based on the normal perfusion study. aAo, ascending aorta; dAo, descending aorta; PA, pulmonary artery.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Left, normal stress and rest PET perfusion; right, noncontrast CT with a calcium score of 1330. Together they show extensive atherosclerosis without flow-limiting disease: two different questions answered in one study.</p></aside>
+    </figure>
+
+    <div class="reveal" data-q="Why add coronary calcium scoring to a perfusion study that is normal?">
+      <p>Perfusion imaging is designed to uncover only obstructive atherosclerosis, whereas CAC scoring gives a quantitative measure of the anatomic extent of atherosclerosis. Combining them improves conventional risk-assessment models that use nuclear imaging alone, especially in patients without known CAD.</p>
+    </div>
+    <h4>Cardiac CT</h4>
+    <p><strong>The point:</strong> a high calcium score points to obstructive CAD but does not prove it, a low one does not exclude it, and coronary CTA is best used to rule disease out.</p>
+    <p>Voluminous plaques are more prone to calcification, and stenotic lesions frequently contain large amounts of calcium. Indeed, there is evidence that high CAC scores are generally predictive of a higher likelihood of obstructive CAD, and the available data support the concept of a threshold phenomenon governing this relationship (i.e., Agatston score &gt;400). However, given the fact that CAC scores are not specific markers of obstructive CAD, one should be cautious in using this information as the basis for referral of patients to coronary angiography, especially in symptomatic patients with low-risk stress tests. Conversely, CAC scores &lt;400, especially in symptomatic patients with intermediate-high likelihood of CAD, as in those with typical angina, may be less effective in excluding CAD, especially in young symptomatic men and women who may have primarily noncalcified atherosclerosis (Fig. 248-12).</p>
+    <figure class="fig" id="fig-248-12">
+      <img src="../assets/img/ch248/fig248-12.png" alt="Top, stress and rest rubidium-82 PET slices in short-axis and long-axis planes with slice numbers and white arrows at an anterior/anteroseptal defect; lower left, a coronary angiogram labelled LM and LAD with a red arrowhead at a proximal LAD stenosis; lower right, an axial noncontrast CT image with cross-hairs through the heart." width="1342" height="967">
+      <figcaption><b>Figure 248-12</b> Stress and rest rubidium-82 myocardial perfusion positron emission tomography images (top), noncontrast gated computed tomography images (lower right), and selected coronary angiographic images obtained on a 59-year-old male patient with atypical angina. Despite the absence of significant coronary calcifications (Agatston calcium score = 0), the perfusion images demonstrated a dense and reversible perfusion defect involving the anterior and anteroseptal walls (arrows), reflecting significant obstructive disease in the left anterior descending coronary artery (LAD), confirmed on angiography. LM, left main artery.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Top, the PET slices show a dense reversible anterior and anteroseptal defect; lower left, the angiogram confirms the LAD stenosis; lower right, the noncontrast CT shows no coronary calcium (Agatston score 0). A zero score therefore did not exclude obstructive disease.</p></aside>
+    </figure>
+
+    <aside class="callout case">
+      <p class="callout-title">Case</p>
+      <p>A 59-year-old man with atypical angina has an Agatston calcium score of 0. Rubidium-82 PET shows a dense, reversible anterior and anteroseptal perfusion defect. Does the zero score exclude obstructive CAD?</p>
+      <div class="w-choices" id="case-b-choices" role="group" aria-label="Choose the interpretation">
+        <button type="button" data-choice="a">Yes: no calcium means no obstructive disease</button>
+        <button type="button" data-choice="b">No: the defect reflects significant LAD disease, so calcium-free atherosclerosis can still obstruct</button>
+        <button type="button" data-choice="c">The scans are discordant and neither should be trusted</button>
+      </div>
+      <div class="w-feedback" id="case-b-feedback" aria-live="polite" hidden></div>
+    </aside>
+    <p>As discussed above, the improved temporal and spatial resolution of modern multidetector CT scanners offers a unique noninvasive approach to delineate the extent and severity of coronary atherosclerosis with coronary CTA. The extremely high sensitivity of this approach offers a very effective means for excluding the presence of CAD (high negative predictive value) (Table 248-3). In the setting of high coronary calcium scores (e.g., &gt;400), however, specificity is reduced because the blooming artifact of calcium does not allow one to evaluate the vessel lumen accurately. Given the high negative predictive value of CTA, a normal scan result effectively excludes obstructive CAD and abolishes the need for further investigation. As discussed below, this may be quite useful in patients with low-intermediate clinical risk presenting to the emergency room for chest pain.</p>
+    <div class="reveal" data-q="Why does a very high calcium score (e.g., &gt;400) lower the specificity of coronary CTA?">
+      <p>Because of the blooming artifact of calcium, which does not allow the vessel lumen to be evaluated accurately. The test remains excellent at excluding disease (high negative predictive value), but a positive result is harder to trust.</p>
+    </div>
+    <p>However, the limited capability of this technique to determine which coronary plaques are flow limiting can make abnormal scan results more difficult to interpret, especially in terms of the possible need of revascularization. There are emerging data suggesting that by adding a stress myocardial perfusion CT evaluation (similar to stress perfusion CMR) (Fig. 248-13, top panel) or an estimated fractional flow reserve (so-called FFR<sub>CT</sub>) (Fig. 248-13, lower panel), one can define the hemodynamic significance of anatomic stenosis. FFR<sub>CT</sub> is beginning to enter routine clinical practice. However, CT myocardial perfusion remains an emerging technology.</p>
+    <figure class="fig" id="fig-248-13">
+      <img src="../assets/img/ch248/fig248-13.png" alt="Top panel, three images side by side: a coronary CT angiogram with red arrows at a stented LAD, a coronary angiogram with a red arrow at the occluded LAD, and a stress perfusion CT axial image with red arrows at a dark rim along the anterior wall. Lower panel, a CT angiographic image with the LAD marked, an invasive angiogram labelled “FFR 0.57”, and a three-dimensional coronary tree coloured by FFRCT (scale 0.7–0.9) labelled “FFRCT0.64”." width="1012" height="648">
+      <figcaption><b>Figure 248-13</b> Examples of novel approaches to the assessment of flow-limiting coronary artery disease (CAD) with cardiac computed tomography (CT). In the top panel, representative views of a coronary CT angiogram (CTA; left), coronary angiogram (middle), and stress myocardial perfusion CT (right) images in a patient with CAD and prior stenting of the left anterior descending coronary artery (LAD) are presented. On the CTA, the stent (arrows) is totally occluded as evidenced by the loss of contrast enhancement distal to the stent. The coronary angiogram demonstrates a concordant total occlusion of the LAD. On the perfusion CT images, there is a black rim (arrows) involving the anterior and anterolateral walls, indicating the lack of contrast opacification during stress consistent with myocardial ischemia. (Images courtesy of CORE 320 investigators.) The lower panel illustrates an example of fractional flow reserve (FFR) estimates with coronary CTA (left) compared to the reference standard of invasive FFR. The FFR reflects the pressure differential between a coronary segment distal to a stenosis and the aorta. In normal coronary arteries, there is no gradient, and FFR is 1. An FFR &lt;0.80 is consistent with a hemodynamically significant stenosis. (Images courtesy of Dr. James Min, Cornell University, New York.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Top: a totally occluded LAD stent on CTA matches the occlusion on angiography, and stress perfusion CT shows a black rim of unopacified myocardium (ischemia). Lower: FFR<sub>CT</sub> is estimated from the CTA and compared with invasive FFR. The colour scale runs from 0.7 (red) to 0.9 (blue); the labelled values are FFR 0.57 invasively and FFR<sub>CT</sub> 0.64, both below the 0.80 cut-off.</p></aside>
+    </figure>
+
+    <div class="reveal" data-q="An abnormal coronary CTA shows a stenosis. What can CTA not tell you, and what two add-ons does the book describe to answer it?">
+      <p>The limited capability of CTA to determine which coronary plaques are flow limiting makes abnormal results harder to interpret, especially for the possible need for revascularization. Emerging data suggest that adding stress myocardial perfusion CT, or an estimated fractional flow reserve (FFR<sub>CT</sub>), can define the hemodynamic significance of an anatomic stenosis; FFR<sub>CT</sub> is beginning to enter routine practice, whereas CT myocardial perfusion remains emerging. An FFR &lt;0.80 is consistent with a hemodynamically significant stenosis.</p>
+    </div>
+    <p>As with invasive coronary angiography, assessments of the extent of CAD by CTA can also provide useful prognostic information. A low 1-year cardiac event rate has been reported for patients without coronary atherosclerosis on CTA. For patients with obstructive CAD, the risk of adverse cardiac events increases proportionally with the extent of angiographically obstructive CAD. There is new evidence that even the presence of nonobstructive atherosclerosis increases the risk of adverse cardiac events.</p>
+    <p>Although CTA can be helpful in assessing patency of bypass grafts, the assessment of stents is somewhat more challenging because the limited spatial resolution of CT and stent diameter (&lt;3 mm being associated with the highest number of partial lumen visualization and nondiagnostic scans) both contribute to limited clinical results.</p>
+    <h4>CMR Imaging</h4>
+    <p><strong>The point:</strong> CMR sees both ischemia (perfusion deficit) and scar (late enhancement) in one study.</p>
+    <ol class="steps">
+      <li><b>Stress</b>Vasodilator or dobutamine infusion, with perfusion or wall motion assessed at rest and during stress.</li>
+      <li><b>GBCA bolus</b>Image as the contrast passes through the chambers into the myocardium; relative perfusion deficits appear black.</li>
+      <li><b>Late gadolinium enhancement</b>Several minutes later, scar appears bright white.</li>
+      <li><b>Compare</b>Hypoperfused versus infarcted regions quantify myocardial ischemia.</li>
+    </ol>
+    <p>CMR evaluates for ischemia from CAD by assessing regional myocardial perfusion or regional wall motion at rest and during pharmacologic stress with an intravenous infusion of vasodilator agent or dobutamine. Myocardial perfusion is evaluated by injecting a GBCA bolus followed by imaging data acquisition as the contrast passes through the cardiac chambers and into the myocardium. Relative perfusion deficits are recognized as regions of low signal intensity (black) within the myocardium (Video 248-4). Several minutes after GBCA injection, LGE imaging allows detection of bright areas of myocardial scar (white), which permits comparison of regions of hypoperfusion and infarction to quantify myocardial ischemia (Fig. 248-14).</p>
+    <figure class="fig" id="fig-248-14">
+      <img src="../assets/img/ch248/fig248-14.png" alt="A single grey-scale late gadolinium enhancement image of the left ventricle in a mid short-axis view, with white arrows marking the anterior/anterolateral wall, which shows no bright white enhancement." width="712" height="748">
+      <figcaption><b>Figure 248-14</b> The image shows the late gadolinium enhancement image of a mid short-axis view. There is no evidence of infarction in the anterior wall, which would be seen as bright white areas, indicating that the stress perfusion defect primarily represents myocardial ischemia. This patient had a significant stenosis of the left anterior descending coronary artery.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>LGE shows scar as bright white. Here the anterior wall is not bright, so the stress perfusion defect in the same territory is ischemia rather than infarction.</p></aside>
+    </figure>
+    <p>With better delineation of the endocardial borders, dobutamine CMR has better diagnostic accuracy than dobutamine echocardiography for detection of CAD, especially in patients with poor acoustic window (Table 248-3). High-dose dobutamine carries the risk of serious ventricular arrhythmias (~1%), but most cases can be prevented with proper monitoring of vital signs and regional cine function. The advantages of stress perfusion CMR over SPECT include its higher spatial resolution, which allows detection of subendocardial ischemia or infarction that may be missed by SPECT. As with other imaging modalities, stress CMR studies also provides robust risk stratification in practice. In a recent randomized controlled trial, a stress CMR-guided strategy was shown to improve the guidance toward the use of invasive investigation and coronary revascularization.</p>
+
+    <div class="reveal" data-q="Give two reasons CMR can outperform other tests in some patients.">
+      <p>Dobutamine CMR has better diagnostic accuracy than dobutamine echocardiography because of better delineation of the endocardial borders, especially in patients with a poor acoustic window. Stress perfusion CMR has higher spatial resolution than SPECT, so it can detect subendocardial ischemia or infarction that SPECT may miss. Caution: high-dose dobutamine carries a risk of serious ventricular arrhythmias (~1%), mostly preventable with proper monitoring.</p>
+    </div>
+
+    <div class="widget" id="w-finding">
+      <div class="w-head"><span class="w-badge">Sorter</span><h4>What does this imaging finding mean?</h4></div>
+      <div class="w-body"></div>
+    </div>
+    <h4>Selecting a Testing Strategy in Patients without Known CAD</h4>
+    <p>As discussed above, there are many options for the evaluation of a patient with suspected CAD presenting with chest pain symptoms. The critical questions to be answered by a testing strategy include the following: (1) Does the chest pain reflect obstructive CAD? (2) What are the short- and long-term risks? (3) Does the patient need to be considered for revascularization?</p>
+    <p>Large-scale clinical trials have demonstrated the benefits of guideline-directed medical therapies where the majority of the patients with stable CAD are at low risk of serious cardiac events on guideline-directed medical therapy alone, and coronary revascularization is best reserved for patients with severe symptoms despite adequate medical therapy. However, imaging will continue to play a significant role in diagnosing the etiology of chest pain and risk assessment of individual patients.</p>
+    <p>For symptomatic patients without a prior history of CAD, the 2021 American College of Cardiology/American Heart Association chest pain guidelines assigned a class I recommendation for stress imaging testing and coronary CTA. Most common stress imaging strategies include stress echocardiography and radionuclide imaging. However, CMR and PET have both been shown to have higher test accuracy than SPECT. In patients with intermediate clinical risk, stress imaging with either SPECT or echocardiography has been shown to reclassify patients accurately who are initially classified as intermediate risk by exercise treadmill testing (ETT) as low or high risk. ETT as the initial testing strategy is still valuable for patients with a normal or nearly normal resting ECG who can exercise.</p>
+
+
+    <p>The use of exercise testing in women presents difficulties that are not seen in men, reflecting the differences in the lower prevalence of obstructive CAD in women and the different accuracy of exercise testing in men and women. Compared with men, the lower pretest probability of disease in women means that more test results are false positive. In some of these patients, a positive ETT may reflect true myocardial ischemia caused by microvascular coronary artery dysfunction (so-called microvascular disease). In addition, the inability of many women to exercise to maximum aerobic capacity, the greater prevalence of mitral valve prolapse and microvascular disease, and possibly other reasons may contribute to the differences with men as well. The difficulties of using exercise testing for diagnosing obstructive CAD in women have led to speculation that stress imaging may be preferred over standard stress testing. However, recent data from the WOMEN study suggest that in symptomatic, low-risk women who can exercise, standard ETT is a very effective initial diagnostic strategy as compared to stress radionuclide imaging. Indeed, the 2-year outcomes were similar in both diagnostic strategies, and the ETT-first approach resulted in 48% lower costs compared to exercise radionuclide imaging.</p>
+    <div class="reveal" data-q="Why does exercise testing give more false-positive results in women, and what did the WOMEN study find in symptomatic, low-risk women who can exercise?">
+      <p>The pretest probability of disease is lower in women than in men, so more test results are false positive. A positive ETT may also reflect true ischemia from microvascular coronary artery dysfunction; many women cannot exercise to maximum aerobic capacity, and mitral valve prolapse and microvascular disease are more prevalent. In the WOMEN study, standard ETT was a very effective initial strategy compared with stress radionuclide imaging: 2-year outcomes were similar and the ETT-first approach cost 48% less.</p>
+    </div>
+    <p>An imaging strategy is the recommended first step for patients who are unable to exercise to an adequate workload and/or those with abnormal resting ECGs (e.g., left ventricular hypertrophy with strain, left bundle branch block). Importantly, the most recent documents regarding appropriate use of imaging also considered that an imaging strategy may be an appropriate first step in patients with intermediate-high likelihood of CAD (e.g., diabetics, renal impairment) due to increased overall sensitivity for diagnosis of CAD and improved risk stratification.</p>
+
+    <div class="reveal" data-q="Which patients are the best candidates to start with exercise treadmill testing, and which should go straight to imaging?">
+      <p>ETT first: patients with a normal or nearly normal resting ECG who can exercise. Imaging first: patients unable to exercise to an adequate workload and/or with abnormal resting ECGs (e.g., left ventricular hypertrophy with strain, left bundle branch block); an imaging strategy may also be appropriate with intermediate-high likelihood of CAD (e.g., diabetics, renal impairment) because of increased overall sensitivity and improved risk stratification.</p>
+    </div>
+    <p>In considering an imaging strategy, the evidence supporting the role of ischemia assessment versus anatomy must be considered. From the discussion above, for patients with atypical chest pain and a low-pretest risk of CAD, a normal coronary CTA is helpful because it effectively excludes the presence of obstructive CAD and the need for further testing, defines a low clinical risk, and makes management decisions regarding referral to coronary angiography straightforward. However, in patients with an intermediate or higher pretest risk, coronary CTA is less effective in excluding obstructive CAD because of its limited accuracy to define stenosis severity and predict ischemia; however, abnormal CTA results are more problematic to interpret and to use as the basis for defining the potential need of invasive coronary angiography and revascularization. In such patients, a follow-up stress test is usually required to determine the possible need of revascularization (Fig. 248-15).</p>
+    <figure class="fig" id="fig-248-15">
+      <img src="../assets/img/ch248/fig248-15.png" alt="Top panel, two coronary CTA images — a curved view of the left main and left anterior descending coronary arteries labelled LM, LAD, LCx, and OM, and a view of the mid right coronary artery labelled RCA with an arrow at a noncalcified plaque. Lower panel, stress and rest rubidium-82 PET slices in three planes labelled Stress and Rest." width="840" height="898">
+      <figcaption><b>Figure 248-15</b> Selected views from coronary computed tomography angiographic (CTA) images (top panel) and stress and rest rubidium-82 myocardial perfusion positron emission tomography images (lower panel) obtained on a 64-year-old male patient with atypical angina. The CTA images demonstrate dense focal calcifications in the left main (LM) and left anterior descending (LAD) coronary arteries and a significant noncalcified plaque in the mid right coronary artery (RCA; arrow). The myocardial perfusion images demonstrated no evidence of flow-limiting stenosis. LCx, left circumflex artery; OM, obtuse marginal branch.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Top, CTA shows dense calcification in the left main and LAD and a noncalcified plaque in the mid RCA; below, the stress and rest PET perfusion images show no flow-limiting stenosis. This is why an abnormal CTA in a patient with intermediate or higher pretest risk is followed by a stress test.</p></aside>
+    </figure>
+
+    <div class="reveal" data-q="In a patient with atypical chest pain and low pretest risk, a normal coronary CTA is very helpful. Why is CTA less useful when the pretest risk is intermediate or higher?">
+      <p>In low pretest risk, a normal CTA effectively excludes obstructive CAD and the need for further testing, defines a low clinical risk and makes decisions about referral to angiography straightforward. With intermediate or higher pretest risk, CTA is less effective at excluding obstructive CAD because of its limited accuracy to define stenosis severity and predict ischemia; abnormal results are harder to interpret, and a follow-up stress test is usually required to decide on revascularization.</p>
+    </div>
+    <p>The justification of stress imaging in testing strategies has hinged on the identification of which patients may benefit from a revascularization strategy by means of noninvasive estimates of jeopardized myocardium rather than angiography-derived anatomic stenoses. However, recent evidence from the ISCHEMIA trial suggests that optimal medical therapy provides comparable prognostic benefit to an early invasive strategy in patients with moderate or severe myocardial ischemia. Coronary revascularization is reserved for patients with very extensive evidence of ischemia by stress imaging and/or inadequate symptom control by optimal medical therapy. While the available data suggest similar diagnostic accuracy for SPECT and echocardiography but higher accuracy for PET and CMR, the choice of strategy depends on availability and local expertise.</p>
+
+    <div class="reveal" data-q="What did the ISCHEMIA trial suggest about patients with moderate or severe ischemia on stress imaging?">
+      <p>Optimal medical therapy provides comparable prognostic benefit to an early invasive strategy. Revascularization is reserved for patients with very extensive evidence of ischemia by stress imaging and/or inadequate symptom control on optimal medical therapy.</p>
+    </div>
+
+    <h4>Selecting a Testing Strategy in Patients with Known CAD</h4>
+    <p><strong>The point:</strong> after infarction or revascularization, prefer stress imaging; CTA is limited.</p>
+    <p>Use and selection of testing strategies in symptomatic patients with established CAD (i.e., prior angiography, prior myocardial infarction, prior revascularization) differ from those in patients without prior CAD. Although standard ETT may help distinguish cardiac from noncardiac chest pain, exercise ECG has several limitations following myocardial infarction and revascularization (especially coronary artery bypass grafting). These patients frequently have rest ECG abnormalities. In addition, there is a clinical need to document both the magnitude and localization of ischemia to be able to direct therapy, especially the potential need for targeted revascularization. Consequently, imaging tests are preferred for evaluating patients with known CAD.</p>
+
+    <p>There are also important differences in the effectiveness of imaging tests in these patients. As discussed above, coronary CTA is limited in patients with prior revascularization. While CTA provides excellent visualization of the bypass grafts, the native circulation tends to get heavily calcified and is generally not a good target for imaging with CTA. Likewise, blooming artifacts from metallic stents also limit the application of coronary CTA in patients with prior percutaneous coronary intervention. If an anatomic strategy is indicated, direct referral to invasive angiography is preferred.</p>
+    <div class="reveal" data-q="Why does coronary CTA work poorly in a patient with prior CABG and stents, and what do you do if an anatomic strategy is needed?">
+      <p>CTA shows bypass grafts well, but the native circulation tends to get heavily calcified and is generally not a good imaging target, and blooming artifacts from metallic stents limit CTA after PCI. If an anatomic strategy is indicated, go directly to invasive angiography.</p>
+    </div>
+    <p>Stress imaging approaches are especially useful and preferred in symptomatic patients with established CAD. As in patients without prior CAD, normal imaging studies in symptomatic patients with established CAD also identify a low-risk cohort. In those with abnormal stress imaging studies, the degree of abnormality relates to posttest risk. In addition, stress imaging approaches can localize and quantify the magnitude of ischemia, thereby assisting in planning targeted revascularization procedures. As in patients without prior CAD, the choice of stress imaging strategy depends on availability and local expertise.</p>
+    <h4>Testing Strategy Considerations in Patients Presenting with Chest Pain to the Emergency Department</h4>
+    <p><strong>The point:</strong> the aim in the emergency department is to exclude ACS and other serious conditions, not to detect CAD.</p>
+    <p>Although acute chest pain is a frequent reason for patient visits to the emergency department (ED), only a small minority of those presentations represent an acute coronary syndrome (ACS). Strategies used in the evaluation of these patients include novel cardiac biomarkers (e.g., serum troponins), conventional stress testing (ETT), and noninvasive cardiac imaging. It is generally accepted that the primary goal of this evaluation is exclusion of ACS and other serious conditions rather than detection of CAD.</p>
+    <p>The routine evaluation of acute chest pain in most centers in the United States includes admission to a chest pain unit to rule out ACS with the use of serial ECGs and cardiac biomarkers. In selected patients, stress testing with or without imaging may be used for further risk stratification. Stress echocardiography and radionuclide imaging are among the most frequently used imaging approaches in these patients. Multiparametric CMR imaging has also been used successfully in patients with acute chest pain (Video 248-5). Due to its ability to probe multiple aspects of myocardial physiology, cardiac anatomy, and tissue characterization with LGE imaging, CMR is useful in diagnosing conditions that mimic ACS (e.g., acute myocarditis, takotsubo cardiomyopathy, pericarditis) (Fig. 248-16).</p>
+    <figure class="fig" id="fig-248-16">
+      <img src="../assets/img/ch248/fig248-16.png" alt="A four-chamber long-axis late gadolinium enhancement image of the heart; white arrows point to linear areas of bright signal along the epicardial (outer) margin of the lateral left ventricular wall." width="706" height="751">
+      <figcaption><b>Figure 248-16</b> A four-chamber long-axis late gadolinium enhancement (LGE) image of a patient with acute myocarditis. Note that the LGE primarily involved the epicardial aspect of the myocardium (arrows), sparing the endocardium, which is a feature that distinguishes myocarditis from myocardial infarction, which affects the endocardium. Also note the multiple foci of LGE in this case affecting the lateral wall of the left ventricle. Viral myocarditis often presents with this pattern.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>On LGE, infarction involves the endocardium. Here the bright signal lies in the epicardial aspect, sparing the endocardium, in several foci along the lateral wall: the pattern of acute (viral) myocarditis rather than myocardial infarction.</p></aside>
+    </figure>
+
+    <div class="reveal" data-q="In the emergency department, what is the primary goal of imaging, and why is CMR useful when the cause of chest pain is not ACS?">
+      <p>The primary goal is exclusion of ACS and other serious conditions rather than detection of CAD. Because CMR probes myocardial physiology, cardiac anatomy and tissue characterization with LGE, it is useful in diagnosing conditions that mimic ACS (e.g., acute myocarditis, takotsubo cardiomyopathy, pericarditis).</p>
+    </div>
+
+    <p>As discussed above, coronary CTA is a rapid and accurate imaging technique to exclude the presence of CAD and is well suited for the evaluation of patients with acute chest pain (Fig. 248-17). Four randomized clinical trials have demonstrated the feasibility, safety, and accuracy of coronary CTA in the ED as compared to usual care (which typically includes stress imaging). Patients in these trials had a very low clinical risk. Overall, there were no deaths and very few myocardial infarctions without differences between the groups. Likewise, there were no differences in postdischarge ED visits or rehospitalizations. These studies showed decreased length of stay with coronary CTA, and most but not all reported cost savings. An observation from a recent meta-analysis was that, compared to usual care, more patients assigned to coronary CTA underwent cardiac catheterization (6.3 vs 8.4%, respectively) and revascularization (2.6 vs 4.6%, respectively). The relative increased frequency in the referral to cardiac catheterization and revascularization after coronary CTA compared to stress imaging testing strategies has also been observed in patients with stable chest pain syndromes. Taken together, the available data clearly suggest that not all patients presenting with acute chest pain require specialized imaging testing. Patients with very low clinical risk and negative biomarkers (especially high-sensitivity troponin assays) can be safely triaged. The use of imaging tests in patients with low-intermediate risk should be carefully considered, especially given the trade-offs discussed above.</p>
+    <figure class="fig" id="fig-248-17">
+      <img src="../assets/img/ch248/fig248-17.png" alt="Three panels lettered A, B, and C. A is a coronary CTA of the right coronary artery labelled RCA with a red arrow at a normal vessel; B is a CTA of the same artery with a red arrow at a mid-vessel stenosis; C is the corresponding invasive angiogram with a red arrow at the stenosis." width="1182" height="413">
+      <figcaption><b>Figure 248-17</b> Representative coronary computed tomography angiographic (CTA) images of two patients presenting to the emergency department with chest pain and negative biomarkers. The patient in A had angiographically normal coronary arteries; the panel shows a representative view of the right coronary artery (RCA). B and C show a corresponding significant stenosis in the mid portion of the RCA on both the CTA (B) and invasive angiographic view (C). (Images used with permission from Dr. Quynh Truong, Massachusetts General Hospital, Boston, MA.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Panel A is a normal RCA on CTA; panels B and C show the same kind of finding, a mid-RCA stenosis, on CTA (B) and invasive angiography (C). CTA can therefore both clear and flag a patient with chest pain and negative biomarkers.</p></aside>
+    </figure>
+
+    <div class="reveal" data-q="In the emergency-department trials, what did coronary CTA change compared with usual care, and what did it not change?">
+      <p>The four randomized trials enrolled patients with very low clinical risk and showed feasibility, safety and accuracy of CTA. There were no deaths and very few myocardial infarctions, without differences between groups, and no differences in postdischarge ED visits or rehospitalizations. Length of stay decreased with CTA, and most but not all trials reported cost savings. The trade-off: more patients assigned to CTA underwent cardiac catheterization (6.3 vs 8.4%) and revascularization (2.6 vs 4.6%).</p>
+    </div>
+
+    <div class="widget" id="w-strategy">
+      <div class="w-head"><span class="w-badge">Walkthrough</span><h4>Choose the first test</h4></div>
+      <div class="w-body"></div>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · PATIENT SAFETY CONSIDERATIONS">
+[
+  {
+    "q": "What unit is the effective dose of radiation expressed in, and what does it estimate?",
+    "a": "Millisieverts (mSv); it estimates the biologic effects of radiation. Measuring it is complex and imprecise, so estimates vary even among experts."
+  },
+  {
+    "q": "What is the effective dose of a typical myocardial perfusion SPECT scan, and of PET?",
+    "a": "SPECT ~4–11 mSv, depending on protocol and scanner; PET is lower, ~2.0–4 mSv."
+  },
+  {
+    "q": "What is the current average radiation dose of a coronary CTA?",
+    "a": "3–15 mSv, and as low as 1 mSv in selected cases. Newer technologies (x-ray tube modulation, prospective ECG gating) have significantly cut the dose."
+  },
+  {
+    "q": "How do invasive coronary angiography and natural background compare in dose?",
+    "a": "Invasive coronary angiography ~7 mSv; natural sources in the United States ~3 mSv annually."
+  },
+  {
+    "q": "What does ALARA mean?",
+    "a": "As low as reasonably achievable: imaging laboratories balance the clinical need and the imaging approach against dose."
+  },
+  {
+    "q": "Which kind of follow-up imaging should be avoided to limit radiation?",
+    "a": "“Routine” follow-up scans in asymptomatic individuals. Before any test with ionizing radiation, confirm appropriateness and that the result will affect management."
+  },
+  {
+    "q": "What is the overall incidence of contrast reactions with nonionic iodinated agents, and what are most of them like?",
+    "a": "0.4–3% (higher with ionic formulations). Most are mild and self-limiting."
+  },
+  {
+    "q": "Who is at higher risk of contrast-induced nephropathy, and what is the precaution?",
+    "a": "Patients with GFR &lt;60 mL/min, especially older diabetic subjects. Screen, and give pre- and postscan hydration. In most patients CIN is self-limited, with renal function back to baseline in 7–10 days."
+  },
+  {
+    "q": "How common are reactions to gadolinium-based contrast agents?",
+    "a": "Mild reactions (itchiness, redness) in ~1%; severe or anaphylactic reactions about one in 200,000."
+  },
+  {
+    "q": "Which gadolinium agents are linked to NSF, and what are the risk factors?",
+    "a": "Older group I linear-structured GBCAs. Risk factors: high-dose group I use with severe renal dysfunction (eGFR &lt;30 mL/min per 1.73 m²), hemodialysis, eGFR &lt;15 mL/min per 1.73 m², acute renal deterioration, and concurrent proinflammatory/systemic illness."
+  },
+  {
+    "q": "Why are group II GBCAs the standard choice, and is eGFR checking needed?",
+    "a": "Group II macrocyclic agents have an excellent safety profile across chronic kidney dysfunction and are considered safe by the ACR even in severe renal dysfunction or dialysis. Checking eGFR before them is no longer recommended in patients with a clinical indication for MRI."
+  },
+  {
+    "q": "Why is agitated saline used in echocardiography, and what does a positive study look like?",
+    "a": "To assess cardiac shunts. The bubbles are too large to cross the pulmonary circulation, so bubbles in the left heart after injection indicate a shunt (location can be hard to determine)."
+  },
+  {
+    "q": "What is the FDA-approved use of echocardiographic contrast agents, and what are they?",
+    "a": "Opacification of left-sided chambers and better delineation of the LV endocardial border in suboptimal studies. They are albumin- or lipid-based microspheres filled with inert gas (typically perfluorocarbons), extremely safe but very rarely linked to allergic reactions and neurologic events."
+  },
+  {
+    "q": "Under what conditions can CMR be done with a pacemaker or ICD?",
+    "a": "MRI-conditional devices: up to 3T, under well-defined scanning conditions in experienced centers. Legacy devices: 1.5T, normal operational settings, no fractured, epicardial or abandoned leads, and experienced staff interrogating the device before and after."
+  },
+  {
+    "q": "How are pretest and posttest probability linked in sequential testing?",
+    "a": "The posttest probability after the first test becomes the pretest likelihood for the second test."
+  },
+  {
+    "q": "Which modality in Table 248-3 has the highest sensitivity, and what are its numbers?",
+    "a": "Coronary CTA: sensitivity 99%, specificity 89% (18 studies, n = 1286)."
+  },
+  {
+    "q": "Give the sensitivity and specificity of SPECT MPI and of myocardial perfusion PET (Table 248-3).",
+    "a": "SPECT MPI 88% and 76%; PET 93% and 81%."
+  },
+  {
+    "q": "Why do published accuracies in Table 248-3 overstate real-world performance?",
+    "a": "Most studies were retrospective, small, single-center, mostly male, with a high CAD prevalence (&gt;50–60%); multicenter studies give more modest accuracies."
+  },
+  {
+    "q": "What is the hallmark of ischemia on stress echocardiography?",
+    "a": "New regional wall motion abnormalities and reduced systolic wall thickening. It is best at identifying inducible abnormalities in previously normally contracting segments."
+  },
+  {
+    "q": "What are the five limitations of stress echocardiography?",
+    "a": "Technical difficulty at peak exercise; rapid recovery of wall motion abnormalities with mild ischemia (one-vessel disease); difficulty detecting residual ischemia in an infarcted territory; high operator dependence; good-quality complete images in only 85% of patients."
+  },
+  {
+    "q": "What do a reversible and a fixed perfusion defect on SPECT indicate?",
+    "a": "Reversible defect: ischemia. Fixed defect: generally prior myocardial infarction (scar)."
+  },
+  {
+    "q": "What is the annual major adverse cardiac event rate after a normal SPECT or PET?",
+    "a": "&lt;1% annually. Death and MI risk rise linearly with the magnitude of perfusion abnormality."
+  },
+  {
+    "q": "What does quantitative PET coronary flow reserve add to relative perfusion?",
+    "a": "It uncovers myocardium at risk in “balanced” ischemia or diffuse CAD (e.g., flow reserve 1.2, normal &gt;2.0). A normal flow reserve has a very high negative predictive value for high-risk angiographic CAD."
+  },
+  {
+    "q": "What coronary calcium threshold is linked to obstructive CAD, and what is its limit?",
+    "a": "Agatston score &gt;400 predicts a higher likelihood, but CAC is not specific for obstruction; scores &lt;400 may not exclude CAD, especially in young symptomatic patients with noncalcified atherosclerosis."
+  },
+  {
+    "q": "What is FFR and which value is significant?",
+    "a": "The pressure differential between a coronary segment distal to a stenosis and the aorta; 1 in normal arteries. FFR &lt;0.80 indicates a hemodynamically significant stenosis (FFR<sub>CT</sub> estimates it from CTA)."
+  },
+  {
+    "q": "What are the CTA limitations after PCI or CABG?",
+    "a": "CTA shows grafts well, but native vessels are heavily calcified and stent blooming artifacts limit lumen assessment; stents &lt;3 mm give most partial or nondiagnostic scans. Prefer direct invasive angiography if an anatomic strategy is needed."
+  },
+  {
+    "q": "How does LGE separate myocarditis from infarction?",
+    "a": "Infarction involves the endocardium; myocarditis shows epicardial LGE sparing the endocardium, often with multiple lateral wall foci."
+  },
+  {
+    "q": "What did the WOMEN study show?",
+    "a": "In symptomatic, low-risk women who can exercise, ETT first had similar 2-year outcomes to exercise radionuclide imaging and 48% lower costs."
+  },
+  {
+    "q": "What did the ISCHEMIA trial suggest?",
+    "a": "Optimal medical therapy gives comparable prognostic benefit to an early invasive strategy in moderate or severe ischemia; revascularization is for very extensive ischemia and/or inadequate symptom control."
+  },
+  {
+    "q": "What was the catheterization and revascularization rate with coronary CTA versus usual care in the ED?",
+    "a": "Catheterization 8.4% versus 6.3% and revascularization 4.6% versus 2.6% (CTA versus usual care)."
+  }
+]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · PATIENT SAFETY CONSIDERATIONS">
+[
+  {
+    "q": "A 38-year-old woman with a low pretest probability of CAD has atypical chest pain. Which result most efficiently ends her work-up?",
+    "options": [
+      "A negative stress echo",
+      "A normal coronary CTA",
+      "A high calcium score on CT",
+      "A reversible defect on SPECT"
+    ],
+    "answer": 1,
+    "explain": "Coronary CTA has very high sensitivity (99%) and negative predictive value, so a normal scan effectively excludes obstructive CAD and abolishes the need for more testing. A high calcium score or a reversible defect is an abnormal finding and would extend the work-up; a negative stress echo is useful but less sensitive (84% for exercise echocardiography)."
+  },
+  {
+    "q": "Which of these has the LOWEST typical effective dose?",
+    "options": [
+      "Myocardial perfusion SPECT (~4–11 mSv)",
+      "Coronary CTA (3–15 mSv)",
+      "Invasive coronary angiography (~7 mSv)",
+      "Myocardial perfusion PET (~2.0–4 mSv)"
+    ],
+    "answer": 3,
+    "explain": "PET is lower than SPECT at ~2.0–4 mSv. Coronary CTA can be as low as 1 mSv in selected cases but its typical range runs to 15 mSv, so it is not the lowest in general."
+  },
+  {
+    "q": "A 60-year-old diabetic with an eGFR of 45 mL/min needs coronary CTA. What does the book advise?",
+    "options": [
+      "Screen and give pre- and postscan hydration",
+      "Proceed without precautions because CIN is rare",
+      "Use gadolinium instead",
+      "Cancel all imaging"
+    ],
+    "answer": 0,
+    "explain": "Contrast-induced nephropathy risk rises when GFR is &lt;60 mL/min, especially in older diabetic subjects, so appropriate screening and pre- and postscan hydration are necessary. CIN is usually self-limited, so cancelling is excessive; gadolinium is not a CT contrast."
+  },
+  {
+    "q": "A patient on hemodialysis needs CMR with contrast. Which statement matches the book?",
+    "options": [
+      "Gadolinium is contraindicated in all dialysis patients",
+      "Only group I linear agents may be used",
+      "Group II macrocyclic agents are considered safe by the ACR in severe renal dysfunction or dialysis",
+      "eGFR must always be checked first"
+    ],
+    "answer": 2,
+    "explain": "Group II agents have an excellent safety profile and are considered safe by the American College of Radiology; the NSF risk belonged to group I agents. Checking eGFR before a group II agent is no longer recommended for patients with a clinical indication for MRI."
+  },
+  {
+    "q": "A patient has bubbles appear in the left heart after agitated saline injection. This indicates:",
+    "options": [
+      "Normal pulmonary transit",
+      "A cardiac shunt",
+      "Allergic reaction to contrast",
+      "Left ventricular thrombus"
+    ],
+    "answer": 1,
+    "explain": "The bubbles are too large to cross the pulmonary circulation, so their presence on the left indicates a shunt, although its location can be hard to determine."
+  },
+  {
+    "q": "A 70-year-old has a legacy pacemaker with an abandoned lead and needs CMR. The best reading of the book is:",
+    "options": [
+      "Proceed at 3T with routine settings",
+      "Proceed at 1.5T because the device is legacy",
+      "Not under the book&rsquo;s conditions: abandoned leads are excluded",
+      "Remove the generator and proceed"
+    ],
+    "answer": 2,
+    "explain": "For legacy devices the evidence supports MRI at 1.5T under normal settings only in the absence of fractured, epicardial or abandoned leads, with experienced staff interrogating the device before and after. 3T applies to MRI-conditional devices."
+  },
+  {
+    "q": "A pretest probability of CAD is 40% and the first test is positive. For the next test, the relevant pretest probability is:",
+    "options": [
+      "Still 40%",
+      "The prevalence in meta-analyses",
+      "The test&rsquo;s sensitivity",
+      "The posttest probability after the first test"
+    ],
+    "answer": 3,
+    "explain": "In sequential testing the posttest probability after the first test becomes the pretest likelihood for the second. Using the original 40% would ignore the first result."
+  },
+  {
+    "q": "Why is stress echocardiography less specific in a patient with resting wall motion abnormalities?",
+    "options": [
+      "Worsening function of an abnormal segment may reflect increased wall stress rather than inducible ischemia",
+      "Contrast cannot be used",
+      "Radiation obscures the images",
+      "Dobutamine cannot be given"
+    ],
+    "answer": 0,
+    "explain": "Stress echo is best at identifying inducible abnormalities in previously normally contracting segments; in a segment already abnormal at rest, worsening may reflect contractile function under increased wall stress."
+  },
+  {
+    "q": "SPECT shows an inferior and inferolateral defect on both stress and rest images in the right coronary territory. The best interpretation is:",
+    "options": [
+      "Reversible ischemia",
+      "Artifact needing repeat",
+      "Fixed defect, consistent with myocardial scar",
+      "Myocarditis"
+    ],
+    "answer": 2,
+    "explain": "A fixed perfusion defect generally reflects prior myocardial infarction (Fig. 248-9, right panel). A reversible defect (present on stress, absent at rest) would indicate ischemia."
+  },
+  {
+    "q": "An 85-year-old diabetic woman has left main and circumflex stenoses at angiography but only a lateral reversible defect on PET. Which measurement explains the discrepancy?",
+    "options": [
+      "Calcium score",
+      "Coronary flow reserve (1.2; normal &gt;2.0)",
+      "Ejection fraction",
+      "Mitral inflow Doppler"
+    ],
+    "answer": 1,
+    "explain": "Quantified myocardial blood flow showed a global reduction in flow reserve, revealing extensive myocardium at risk that semiquantitative relative perfusion underestimated, as in balanced ischemia or diffuse CAD."
+  },
+  {
+    "q": "A 59-year-old man with atypical angina has an Agatston score of 0 and a dense reversible anterior PET defect. The best conclusion is:",
+    "options": [
+      "Obstructive CAD is excluded by the zero score",
+      "The patient needs repeat calcium scoring",
+      "The PET scan is a false positive",
+      "Significant LAD disease is present despite no coronary calcium"
+    ],
+    "answer": 3,
+    "explain": "The LAD stenosis was confirmed on angiography. CAC scores are not specific markers of obstructive CAD, and low scores may be less effective in excluding CAD in symptomatic patients with primarily noncalcified atherosclerosis."
+  },
+  {
+    "q": "Which late gadolinium enhancement pattern favors acute myocarditis over infarction?",
+    "options": [
+      "Epicardial enhancement sparing the endocardium, with multiple lateral foci",
+      "Subendocardial enhancement in one coronary territory",
+      "No enhancement",
+      "Transmural enhancement of the septum only"
+    ],
+    "answer": 0,
+    "explain": "Infarction affects the endocardium; myocarditis primarily involves the epicardial aspect and spares the endocardium, and viral myocarditis often shows this pattern."
+  },
+  {
+    "q": "A 55-year-old man with atypical chest pain has left bundle branch block and cannot walk on a treadmill. What is the recommended first step?",
+    "options": [
+      "Exercise treadmill testing",
+      "No testing",
+      "An imaging strategy",
+      "Calcium scoring alone"
+    ],
+    "answer": 2,
+    "explain": "An imaging strategy is the recommended first step in patients unable to exercise to an adequate workload and/or with abnormal resting ECGs such as left ventricular hypertrophy with strain or left bundle branch block. ETT is best for a normal or nearly normal ECG in patients who can exercise."
+  },
+  {
+    "q": "A symptomatic, low-risk woman can exercise. Based on the WOMEN study:",
+    "options": [
+      "Radionuclide imaging gave better 2-year outcomes",
+      "ETT first is a very effective initial strategy with 48% lower costs than exercise radionuclide imaging",
+      "Coronary CTA is mandatory",
+      "Pharmacologic stress is required"
+    ],
+    "answer": 1,
+    "explain": "The 2-year outcomes were similar in both strategies and the ETT-first approach cost 48% less. The concern about ETT in women is real (more false positives), but the WOMEN data support ETT first in low-risk women who can exercise."
+  },
+  {
+    "q": "A patient with prior CABG and stents has recurrent angina. Which is preferred?",
+    "options": [
+      "Coronary CTA first",
+      "No further testing",
+      "Exercise ECG alone",
+      "Stress imaging, which can localize and quantify ischemia"
+    ],
+    "answer": 3,
+    "explain": "Imaging tests are preferred in known CAD because exercise ECG has limitations after MI and revascularization and imaging localizes and quantifies ischemia to guide targeted revascularization. CTA is limited by calcified native vessels and stent blooming."
+  },
+  {
+    "q": "An ED patient has very low clinical risk and a negative high-sensitivity troponin. The book supports:",
+    "options": [
+      "Safe triage without specialized imaging",
+      "Mandatory coronary CTA",
+      "Admission for stress CMR",
+      "Invasive angiography"
+    ],
+    "answer": 0,
+    "explain": "Not all patients with acute chest pain require specialized imaging; those with very low clinical risk and negative biomarkers can be safely triaged. In the ED the goal is exclusion of ACS and other serious conditions, not detection of CAD."
+  }
+]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>
