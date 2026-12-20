@@ -651,8 +651,19 @@
   }
 
   /* -------------------------------------------------------------------- init */
+  /* tab icon, drawn from the part number and the theme's accent: no extra file, works on every page */
+  function buildIcon() {
+    if ($('link[rel~="icon"]')) return;
+    const cs = getComputedStyle(document.documentElement);
+    const bg = cs.getPropertyValue('--accent').trim() || '#333';
+    const fg = document.documentElement.dataset.theme === 'dark' ? (cs.getPropertyValue('--brand-ink').trim() || '#111') : '#fff';
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="${esc(bg)}"/>`
+      + `<text x="32" y="43" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="30" fill="${esc(fg)}">P${PART.n}</text></svg>`;
+    document.head.append(h('link', { rel: 'icon', type: 'image/svg+xml', href: 'data:image/svg+xml,' + encodeURIComponent(svg) }));
+  }
+
   function init() {
-    buildTopbar();
+    buildTopbar(); buildIcon();
     const main = $('main');
     const sections = $$('main section.sec[id]');
     // Pages without a chapter record (or without sections) have no contents rail: do not leave its column empty.
